@@ -1,15 +1,12 @@
-[38;5;6m INFO[0m [06:42:25] Loaded config from file: ./configs/.env
-[38;5;6m INFO[0m [06:42:25] config overriden ./configs/.dev.env file not found.
-connect error: error.InvalidHostName[38;5;160mERROR[0m [06:42:25] Failed to connect: error.InvalidHostName
-InvalidHostName/opt/zig-x86_64-linux-0.17.0/lib/std/Io/net/HostName.zig:78:51: 0x1409a0e in validate (std.zig)
-                if (!std.ascii.isAlphanumeric(c)) return error.InvalidHostName;
-                                                  ^
-/opt/zig-x86_64-linux-0.17.0/lib/std/Io/net/HostName.zig:128:5: 0x1409356 in init (std.zig)
-    try validate(bytes);
-    ^
-/drone/src/zero/examples/zero-proto/zig-pkg/pg-0.0.0-Wp_7geJVBwDaf2o8erlmelEP5RBEuMESnFWWrNLQneEy/src/stream.zig:154:47: 0x16ba4d9 in connect__func_2642 (pg.zig)
-            const hostname: Io.net.HostName = try .init(host);
-                                              ^
+[38;5;6m INFO[0m [14:02:50] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [14:02:50] config overriden ./configs/.dev.env file not found.
+connect error: error.ConnectionRefused[38;5;160mERROR[0m [14:02:50] Failed to connect: error.ConnectionRefused
+ConnectionRefused/opt/zig-x86_64-linux-0.17.0/lib/std/Io/net/HostName.zig:344:13: 0x1408ce4 in connect (std.zig)
+            return ip_connect_error orelse
+            ^
+/drone/src/zero/examples/zero-proto/zig-pkg/pg-0.0.0-Wp_7geJVBwDaf2o8erlmelEP5RBEuMESnFWWrNLQneEy/src/stream.zig:145:24: 0x16ba5e2 in connect__func_2642 (pg.zig)
+        const stream = try blk: {
+                       ^
 /drone/src/zero/examples/zero-proto/zig-pkg/pg-0.0.0-Wp_7geJVBwDaf2o8erlmelEP5RBEuMESnFWWrNLQneEy/src/stream.zig:24:23: 0x16baf1d in connect (pg.zig)
         const plain = try PlainStream.connect(io, allocator, opts, null);
                       ^
