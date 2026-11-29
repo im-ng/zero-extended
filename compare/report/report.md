@@ -1,6 +1,6 @@
 # zero head-to-head scorecard
 
-> Gate smoke · generated 2026-11-25 04:14 UTC · positioning, not ranking. Every axis names its own winner; losses stay visible.
+> Gate smoke · generated 2026-11-29 03:28 UTC · positioning, not ranking. Every axis names its own winner; losses stay visible.
 
 ## Executive summary
 
@@ -11,22 +11,22 @@
 | fastapi | 0 of 10 |
 | axum | 1 of 10 |
 
-zero leads read-heavy throughput with **8,081 req/s** (6.2× GoFr). Remaining losses are listed in [Where we are behind](#where-we-are-behind-and-what-to-fix).
+zero leads read-heavy throughput with **8,190 req/s** (4.7× GoFr). Remaining losses are listed in [Where we are behind](#where-we-are-behind-and-what-to-fix).
 
 
 ## Honest scorecard (median of runs; raw JSON retained)
 
 | Metric | zero | gofr | fastapi | axum | Best |
 |---|---:|---:|---:|---:|---|
-| p50 [read-heavy] | 3.17 | 19.59 | 526.99 | 50.14 | zero |
-| p95 [read-heavy] | 12.62 | 80.86 | 908.00 | 70.97 | zero |
-| p99 [read-heavy] | 22.02 | 126.56 | 950.96 | 78.63 | zero |
-| rps [read-heavy] | 8081.00 | 1313.25 | 71.90 | 739.36 | zero |
+| p50 [read-heavy] | 3.12 | 14.67 | 540.38 | 49.73 | zero |
+| p95 [read-heavy] | 12.49 | 62.99 | 864.59 | 67.47 | zero |
+| p99 [read-heavy] | 22.09 | 98.45 | 1022.94 | 74.19 | zero |
+| rps [read-heavy] | 8189.91 | 1735.19 | 75.03 | 749.14 | zero |
 | errors [read-heavy] | 0.00 | 0.00 | 0.00 | 0.00 | zero |
-| p50 [balanced] | 6.92 | 20.87 | 46.53 | 63.95 | zero |
-| p95 [balanced] | 128.08 | 91.27 | 1835.99 | 107.79 | gofr |
-| p99 [balanced] | 495.76 | 141.70 | 1929.05 | 132.08 | axum |
-| rps [balanced] | 1218.07 | 1213.32 | 78.91 | 547.07 | zero |
+| p50 [balanced] | 7.19 | 18.20 | 67.24 | 60.36 | zero |
+| p95 [balanced] | 122.34 | 80.38 | 1775.64 | 107.11 | gofr |
+| p99 [balanced] | 339.81 | 133.06 | 1867.75 | 120.23 | axum |
+| rps [balanced] | 1359.81 | 1359.42 | 79.03 | 572.36 | zero |
 | errors [balanced] | 0.00 | 0.00 | 0.00 | 0.00 | zero |
 
 Latency in ms, throughput in req/s, errors as a rate. Percentiles use the steady stage only (warmup/spike excluded; the window is derived from each run's own timestamps, so the 10 s smoke gate and 60 s bench are both correct).
@@ -38,10 +38,10 @@ Latency in ms, throughput in req/s, errors as a rate. Percentiles use the steady
 
 | Framework | Idle MiB | Peak MiB | Cold start s | Binary MiB | Deps | Config lines | App LOC |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| zero | 44.22 | 63.64 | 0.00 | 32.67 | 1 | 22 | 236 |
-| gofr | 33.00 | 53.56 | 0.00 | 55.86 | 101 | 14 | 161 |
-| fastapi | 36.60 | 64.81 | 1.00 | — | 2 | 20 | 87 |
-| axum | 5.22 | 17.16 | 1.00 | 3.30 | 14 | 5 | 151 |
+| zero | 44.18 | 64.84 | 0.00 | 32.78 | 1 | 22 | 238 |
+| gofr | 33.32 | 53.21 | 0.00 | 55.86 | 101 | 14 | 161 |
+| fastapi | 36.37 | 64.65 | 1.00 | — | 2 | 20 | 87 |
+| axum | 5.16 | 16.48 | 1.00 | 3.30 | 14 | 5 | 151 |
 
 ## Run configuration
 
@@ -68,8 +68,8 @@ This CRUD scorecard is dominated by SQLite and JSON encoding. The framework's ow
 
 ## Where we are behind (and what to fix)
 
-- **p95 [balanced]**: best `gofr` (91.27), zero 128.08. See `contract.md` workload notes; investigate before widening the claim.
-- **p99 [balanced]**: best `axum` (132.08), zero 495.76. See `contract.md` workload notes; investigate before widening the claim.
+- **p95 [balanced]**: best `gofr` (80.38), zero 122.34. See `contract.md` workload notes; investigate before widening the claim.
+- **p99 [balanced]**: best `axum` (120.23), zero 339.81. See `contract.md` workload notes; investigate before widening the claim.
 
 ## Reproduce
 
