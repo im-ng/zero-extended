@@ -1,0 +1,42 @@
+[38;5;6m INFO[0m [06:42:25] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [06:42:25] config overriden ./configs/.dev.env file not found.
+connect error: error.InvalidHostName[38;5;160mERROR[0m [06:42:25] Failed to connect: error.InvalidHostName
+InvalidHostName/opt/zig-x86_64-linux-0.17.0/lib/std/Io/net/HostName.zig:78:51: 0x1409a0e in validate (std.zig)
+                if (!std.ascii.isAlphanumeric(c)) return error.InvalidHostName;
+                                                  ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/Io/net/HostName.zig:128:5: 0x1409356 in init (std.zig)
+    try validate(bytes);
+    ^
+/drone/src/zero/examples/zero-proto/zig-pkg/pg-0.0.0-Wp_7geJVBwDaf2o8erlmelEP5RBEuMESnFWWrNLQneEy/src/stream.zig:154:47: 0x16ba4d9 in connect__func_2642 (pg.zig)
+            const hostname: Io.net.HostName = try .init(host);
+                                              ^
+/drone/src/zero/examples/zero-proto/zig-pkg/pg-0.0.0-Wp_7geJVBwDaf2o8erlmelEP5RBEuMESnFWWrNLQneEy/src/stream.zig:24:23: 0x16baf1d in connect (pg.zig)
+        const plain = try PlainStream.connect(io, allocator, opts, null);
+                      ^
+/drone/src/zero/examples/zero-proto/zig-pkg/pg-0.0.0-Wp_7geJVBwDaf2o8erlmelEP5RBEuMESnFWWrNLQneEy/src/conn.zig:179:22: 0x16bc7fa in openWithContext (pg.zig)
+        var stream = try Stream.connect(io, allocator, opts, ssl_ctx);
+                     ^
+/drone/src/zero/examples/zero-proto/zig-pkg/pg-0.0.0-Wp_7geJVBwDaf2o8erlmelEP5RBEuMESnFWWrNLQneEy/src/conn.zig:173:20: 0x16bda18 in open (pg.zig)
+        var conn = try openWithContext(io, allocator, opts, ssl_ctx);
+                   ^
+/drone/src/zero/examples/zero-proto/zig-pkg/pg-0.0.0-Wp_7geJVBwDaf2o8erlmelEP5RBEuMESnFWWrNLQneEy/src/pool.zig:319:9: 0x16c9d54 in newConnection (pg.zig)
+        return err;
+        ^
+/drone/src/zero/examples/zero-proto/zig-pkg/pg-0.0.0-Wp_7geJVBwDaf2o8erlmelEP5RBEuMESnFWWrNLQneEy/src/pool.zig:132:24: 0x197bf38 in init (pg.zig)
+            conns[i] = try newConnection(pool, true);
+                       ^
+/drone/src/zero/src/containers/sql.zig:231:9: 0x1982112 in loadSQL (zero.zig)
+        return err;
+        ^
+/drone/src/zero/src/containers/container.zig:554:5: 0x19c7bfb in create (zero.zig)
+    try sql.loadSQL(c);
+    ^
+/drone/src/zero/src/app.zig:169:17: 0x13abf2d in initBase (zero.zig)
+        else => return e,
+                ^
+/drone/src/zero/src/app.zig:239:17: 0x13b6ebf in new (zero.zig)
+    const app = try initBase(allocator, io, em);
+                ^
+/drone/src/zero/examples/zero-proto/src/main.zig:45:17: 0x13da319 in main (main.zig)
+    const app = try App.new(allocator, init.io, init.environ_map);
+                ^

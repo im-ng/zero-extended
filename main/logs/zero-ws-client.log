@@ -1,59 +1,43 @@
-[38;5;6m INFO[0m [05:04:39] Loaded config from file: ./configs/.env
-[38;5;6m INFO[0m [05:04:39] config loaded from: ./configs/.env
-[38;5;8mDEBUG[0m [05:04:39] database is disabled, as dialect is not provided.
-[38;5;8mDEBUG[0m [05:04:39] redis is disabled, as redis host is not provided.
-[38;5;8mDEBUG[0m [05:04:39] file store is disabled, as FILE_STORE_ROOT is not provided.
-[38;5;8mDEBUG[0m [05:04:39] sqlite is disabled, as sqlite path is not provided.
-[38;5;8mDEBUG[0m [05:04:39] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
-[38;5;8mDEBUG[0m [05:04:39] time-series is disabled, as INFLUXDB_URL is not provided.
-[38;5;8mDEBUG[0m [05:04:39] opentsdb is disabled, as OPENTSDB_URL is not provided.
-[38;5;8mDEBUG[0m [05:04:39] search is disabled, as SOLR_URL is not provided.
-[38;5;8mDEBUG[0m [05:04:39] nosql is disabled, as CONTACT_POINTS are not provided.
-[38;5;8mDEBUG[0m [05:04:39] arangodb is disabled, as ARANGO_HOST is not provided.
-[38;5;8mDEBUG[0m [05:04:39] graph is disabled, as DGRAPH_URL is not provided.
-[38;5;8mDEBUG[0m [05:04:39] pubsub is disabled, as pubsub mode is not provided.
-[38;5;6m INFO[0m [05:04:39] container is created
-[38;5;6m INFO[0m [05:04:39] ws-client-demo app pid 6328
-[38;5;6m INFO[0m [05:04:39] no authentication mode found and disabled.
-[38;5;6m INFO[0m [05:04:39] registered static files from directory ./static
-[38;5;8mDEBUG[0m [05:04:39] metrics server is initialized
-[38;5;8mDEBUG[0m [05:04:39] metrics server started
-error: AddressInUse
-/drone/src/zero/examples/zero-ws-client/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/posix.zig:258:27: 0x144d7e1 in bind (httpz.zig)
-[38;5;6m INFO[0m [05:04:40] Starting server on port: 8080
-            .ADDRINUSE => return error.AddressInUse,
-                          ^
-/drone/src/zero/examples/zero-ws-client/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/httpz.zig:390:17: 0x1509f7e in listen (httpz.zig)
-                try posix.bind(listener, &address.any, socklen);
-                ^
-[38;5;6m INFO[0m [05:04:40] c6bea93382b24940a30ca3c1cf8148cd	 200 0ms GET /.well-known/health
-websocket connected to stream.bybit.com/v5/public/spot[38;5;6m INFO[0m [05:04:40] ETH ETHUSDT last=1645.19
-[38;5;6m INFO[0m [05:04:41] ETH ETHUSDT last=1645.19
-[38;5;6m INFO[0m [05:04:42] ETH ETHUSDT last=1645.18
-[38;5;6m INFO[0m [05:04:42] ETH ETHUSDT last=1645.19
-[38;5;6m INFO[0m [05:04:43] ETH ETHUSDT last=1645.09
-[38;5;6m INFO[0m [05:04:43] ETH ETHUSDT last=1645.01
-[38;5;6m INFO[0m [05:04:43] ETH ETHUSDT last=1645.01
-[38;5;6m INFO[0m [05:04:44] ETH ETHUSDT last=1645.01
-[38;5;6m INFO[0m [05:04:45] ETH ETHUSDT last=1645
-[38;5;6m INFO[0m [05:04:45] ETH ETHUSDT last=1644.92
-[38;5;6m INFO[0m [05:04:45] ETH ETHUSDT last=1644.91
-[38;5;6m INFO[0m [05:04:45] ETH ETHUSDT last=1644.91
-[38;5;6m INFO[0m [05:04:46] ETH ETHUSDT last=1644.85
-[38;5;6m INFO[0m [05:04:46] ETH ETHUSDT last=1644.8
-[38;5;6m INFO[0m [05:04:46] ETH ETHUSDT last=1644.73
-[38;5;6m INFO[0m [05:04:46] ETH ETHUSDT last=1644.73
-[38;5;6m INFO[0m [05:04:47] ETH ETHUSDT last=1644.73
-[38;5;6m INFO[0m [05:04:48] ETH ETHUSDT last=1644.73
-[38;5;6m INFO[0m [05:04:49] ETH ETHUSDT last=1644.78
-[38;5;6m INFO[0m [05:04:49] ETH ETHUSDT last=1644.81
-[38;5;6m INFO[0m [05:04:49] ETH ETHUSDT last=1644.91
-[38;5;6m INFO[0m [05:04:49] ETH ETHUSDT last=1644.91
-[38;5;6m INFO[0m [05:04:50] ETH ETHUSDT last=1644.91
-[38;5;6m INFO[0m [05:04:51] ETH ETHUSDT last=1644.91
-[38;5;6m INFO[0m [05:04:52] ETH ETHUSDT last=1644.91
-[38;5;6m INFO[0m [05:04:54] ETH ETHUSDT last=1644.91
-[38;5;6m INFO[0m [05:04:55] ETH ETHUSDT last=1644.91
-[38;5;6m INFO[0m [05:04:56] server shutting down
-received shutdown signalreceived shutdown signal[38;5;6m INFO[0m [05:04:56] ETH ETHUSDT last=1644.91
-Cannot stop server, .listen() was never called[38;5;6m INFO[0m [05:04:57] ETH ETHUSDT last=1644.91
+[38;5;6m INFO[0m [06:41:45] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [06:41:45] config loaded from: ./configs/.env
+[38;5;8mDEBUG[0m [06:41:45] database is disabled, as dialect is not provided.
+[38;5;8mDEBUG[0m [06:41:45] redis is disabled, as redis host is not provided.
+[38;5;8mDEBUG[0m [06:41:45] file store is disabled, as FILE_STORE_ROOT is not provided.
+[38;5;8mDEBUG[0m [06:41:45] sqlite is disabled, as sqlite path is not provided.
+[38;5;8mDEBUG[0m [06:41:45] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [06:41:45] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [06:41:45] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [06:41:45] search is disabled, as SOLR_URL is not provided.
+[38;5;8mDEBUG[0m [06:41:45] nosql is disabled, as CONTACT_POINTS are not provided.
+[38;5;8mDEBUG[0m [06:41:45] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [06:41:45] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [06:41:45] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [06:41:45] container is created
+[38;5;6m INFO[0m [06:41:45] ws-client-demo app pid 10079
+[38;5;6m INFO[0m [06:41:45] no authentication mode found and disabled.
+[38;5;6m INFO[0m [06:41:45] registered static files from directory ./static
+[38;5;8mDEBUG[0m [06:41:45] metrics server is initialized
+[38;5;8mDEBUG[0m [06:41:45] metrics server started
+[38;5;6m INFO[0m [06:41:45] Starting server on port: 8080
+websocket connected to stream.bybit.com/v5/public/spot[38;5;6m INFO[0m [06:41:45] ETH ETHUSDT last=1651.43
+[38;5;6m INFO[0m [06:41:46] 14958ff8be774633bc35665e64cdf56c	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [06:41:46] ETH ETHUSDT last=1651.3
+[38;5;6m INFO[0m [06:41:46] ETH ETHUSDT last=1651.3
+[38;5;6m INFO[0m [06:41:48] ETH ETHUSDT last=1651.3
+[38;5;6m INFO[0m [06:41:49] ETH ETHUSDT last=1651.3
+[38;5;6m INFO[0m [06:41:50] ETH ETHUSDT last=1651.3
+[38;5;6m INFO[0m [06:41:51] ETH ETHUSDT last=1651.3
+[38;5;6m INFO[0m [06:41:52] ETH ETHUSDT last=1651.24
+[38;5;6m INFO[0m [06:41:52] ETH ETHUSDT last=1651.06
+[38;5;6m INFO[0m [06:41:52] ETH ETHUSDT last=1651.06
+[38;5;6m INFO[0m [06:41:53] ETH ETHUSDT last=1650.96
+[38;5;6m INFO[0m [06:41:53] ETH ETHUSDT last=1650.96
+[38;5;6m INFO[0m [06:41:54] ETH ETHUSDT last=1650.96
+[38;5;6m INFO[0m [06:41:55] ETH ETHUSDT last=1651
+[38;5;6m INFO[0m [06:41:56] ETH ETHUSDT last=1651
+[38;5;6m INFO[0m [06:41:57] ETH ETHUSDT last=1651
+[38;5;6m INFO[0m [06:41:59] ETH ETHUSDT last=1651
+[38;5;6m INFO[0m [06:42:00] ETH ETHUSDT last=1651
+[38;5;6m INFO[0m [06:42:01] ETH ETHUSDT last=1651
+[38;5;6m INFO[0m [06:42:02] server shutting down
+received shutdown signalreceived shutdown signalreceived shutdown signal
