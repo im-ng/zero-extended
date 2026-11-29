@@ -1,0 +1,102 @@
+[38;5;6m INFO[0m [05:03:59] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [05:03:59] config loaded from: ./configs/.env
+[38;5;6m INFO[0m [05:03:59] connected to sqlite at '/drone/src/zero/examples/zero-autocrud/data/autocrud.db' (pool size 4)
+[38;5;6m INFO[0m [05:03:59] container is created
+[38;5;6m INFO[0m [05:03:59] autocrud-demo app pid 5903
+[38;5;6m INFO[0m [05:03:59] no authentication mode found and disabled.
+[38;5;6m INFO[0m [05:03:59] registered static files from directory ./static
+error: AddressInUse
+/drone/src/zero/examples/zero-autocrud/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/posix.zig:258:27: 0x1b738ea in bind (autocrud)
+[38;5;6m INFO[0m [05:04:00] Starting server on port: 8082
+            .ADDRINUSE => return error.AddressInUse,
+                          ^
+/drone/src/zero/examples/zero-autocrud/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/httpz.zig:390:17: 0x1bf547a in listen (autocrud)
+                try posix.bind(listener, &address.any, socklen);
+                ^
+[38;5;6m INFO[0m [05:04:01] 41bebad0ce944e97ba4ce7a3cf617280	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [05:04:01] 91e4a8a6e2954fe19f498cf3c1e62921	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] c0e8548fde6148baad9e47648e6bc64e	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] 5326a394fa714621b29caa3641967b69	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] 118d6b3f15ea4dceb4b5510ec4aed1fe	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] 63f8f3f05ee74d3b95f4df3181adab49	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] d020b92ad2214614ad471032ca401da4	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] 89303779f94d450da637952df89c256a	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] 6e0260ff258141e99e0f3baae9dcc8c6	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] 8b572a2ae56746dcb3cbedf01e0ce84b	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] b995c01dd3b54e4a9c7242c0e603a47b	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] 87a7e22a47fb4dd8ac212df7ec31c68b	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] c4bb53ae437d4336bacf2e595353dbf5	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] f4c58ac28f81409ba34d35ef7ebb3c97	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] 378228d3f1ce4b35a9ef73938d5c89a1	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] d763455fb1a04a759fb4aae00608088a	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] 6a1ee0f9b39c48268f3e451856e80537	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] 3307b6e2d01e49569145f5ced0b474e8	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] 554a8a2f35ba427995ac31089606be4b	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] 46d427601eff44949eff022170a8c859	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] d31e824b44654863bd6595ff3b5441c0	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] 8bcb785021af4db0b02746af3f700585	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] e0478000517d4b6b98fa695288983a11	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] c7c0b9d65b9b49f0a5dfbf354ea78abb	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] 3d1e9f24fa7c41d0aeee65de8798b69d	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] c07b76e571e14f93b212a5672b2960e5	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] f439aea047aa40aba896c65175cf3f84	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] 5a413bec64f04bc1b5802b1b313e9497	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] 97d5ab8dc74847eeaee1dd5cf5037e2a	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] 0a148bb5e8dc4320b636e137ff45aebf	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] 613fb2cd4e3c42808486bf5d57c879d6	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] 7c3fd899dbdd45b1b5578ef001c022e4	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] 3a9f9ec4586049eb9afeef564bff4094	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] c502bf6eacbd4a08a1d4d94f7baa9bbc	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:01] cfeb8c136f2646a197a2ae38848da6c9	 200 0ms GET /users
+... [150957 lines of load/request noise omitted] ...
+...
+[38;5;6m INFO[0m [05:04:16] 4a8c59531bc1488b95861ebe14274a93	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 51263682211f48cfb25786aa3f735568	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 1dda1f9dae67431da3724eca7f690fc5	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] fee3974248c9441fbd93af88944d578d	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 079a68d3708c4ecbbc034b413dc51371	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 83cf1a6dfa5f4d8284a44e7feb6593cd	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 6c42687cdce54c37b0d85c701834e6ff	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 28bc5d6ce2b74f1cb3377fb9c196e229	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] d08c2b15c7254730ad7d55611e0404da	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 154c2efa75674ab691045268b87cf9de	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] d7a97b0ddcd8413685ae0596891ba141	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 9d1a0b7dfbbc4b2083b53b35f68ac9bb	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] c4f86ee3f0904cbcb9fcc482caf54923	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 3962a1854c824a3eb6a08e260e234aa0	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] cfd02d3b435e45e99281f7db2f37ada2	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] a027275d61e241ca9c28982d3eda6a0b	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] ad9b601ba1a34e5d8af74250794a14c3	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] f23c30203eb94645b561f26afb6e7313	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 1a0155e9da8e4361baef2ab60f3d536d	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 2600729e8ca647469892ca06c360cb77	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 63588631182f47578e816468d6a484f0	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] adcd72af7a6841f7b2626f1ae2c50f43	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 9decb8241dfe4b41bfe7426a4247c9e7	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] fa040e8d6ecf4b8aa3bed62ddfb57ec7	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] cb7f60e6c19a4966ae7767d148376529	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 00cfbef115734ffca2a775059368863f	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] eee8a8472ae043708a617af906e39a4b	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 476535f6bc47442cac1409f30e99bebf	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 83535d805eae42d3bbfb3fc0cf21e2d6	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] efc5db00099d4d0bac6821ce80510261	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 911883a7123a4a80bb2a64a39b7b6f22	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 3d6a3ca8fb8b43cd92ab7a144212f1d2	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] a90557dff9de452d87bac60c0f6f0a7a	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] f406472741ba4a3996e05464e6f831d6	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 2b310d7d15514a04aed87d817f58715c	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] b9aa893a3fad40b8b039d7dc53c3e165	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 08745440aeb8466a80a995122f6fce8b	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] f052fd80c97941279f3104be95e0970e	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 8394ef02535241fe9c0becfcff079ac5	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] cf83cad9436e48329cba58ffed7a432e	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 84ec558b6715488f82a43ddf5dc4bf90	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] c91ea32ab178482c91887f484c040d18	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] aa7caa3f98fa47c9858b99352ed1dc3c	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 0319b39d02b2453aa82b0ae6ad4a3f79	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] c8c480b9a15c400ba1d3a3754bb03a80	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 4df21e15341a4c6d82dda584709ffffb	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] eeaa9ba5e6be4545925a1b0190b81a75	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:16] 3d26c1bc2ca54926b137fe49b7f58d83	 200 0ms GET /users
+[38;5;6m INFO[0m [05:04:17] server shutting down
+received shutdown signalreceived shutdown signalCannot stop server, .listen() was never called

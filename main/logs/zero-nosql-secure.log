@@ -1,0 +1,102 @@
+[38;5;6m INFO[0m [05:01:43] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [05:01:43] config loaded from: ./configs/.dev.env
+[38;5;8mDEBUG[0m [05:01:43] database is disabled, as dialect is not provided.
+[38;5;8mDEBUG[0m [05:01:43] redis is disabled, as redis host is not provided.
+[38;5;6m INFO[0m [05:01:43] connected to local file store
+[38;5;8mDEBUG[0m [05:01:43] sqlite is disabled, as sqlite path is not provided.
+[38;5;8mDEBUG[0m [05:01:43] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [05:01:43] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [05:01:43] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [05:01:43] search is disabled, as SOLR_URL is not provided.
+[38;5;6m INFO[0m [05:01:43] connected to cassandra at 'cassandra:9042' (keyspace 'demo') (tls)
+[38;5;8mDEBUG[0m [05:01:43] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [05:01:43] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [05:01:43] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [05:01:43] container is created
+[38;5;6m INFO[0m [05:01:43] nosql-example-overriden app pid 4701
+[38;5;6m INFO[0m [05:01:43] no authentication mode found and disabled.
+[38;5;160mERROR[0m [05:02:03] migration execution error
+[38;5;6m INFO[0m [05:02:03] error.CassandraConnectionFailed
+[38;5;6m INFO[0m [05:02:03] registered static files from directory ./static
+[38;5;8mDEBUG[0m [05:02:03] metrics server is initialized
+[38;5;8mDEBUG[0m [05:02:03] metrics server started
+[38;5;6m INFO[0m [05:02:03] Starting server on port: 8080
+[38;5;6m INFO[0m [05:02:04] 3ab5430aeaeb4b619cecc7cc7d3f42d3	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [05:02:04] 7e118210dc4d4152a347d1a6ec4b38e2	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] 70b9f771ec3a49b4ae2e080b53f76037	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] 49ac8cf2552d4d5fa62b0dae96b64e01	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] 7730d72be0a843bb92cebc7a3a122d44	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] 167c05cd363f467bb82a1e1072dac8f2	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] 9d697e0178514b5c8212f9d3e856cbf8	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] edea6ba2fc68460792cde9e7267b7ec5	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] 06956d5adf6944f0ba14cd1eaea47129	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] db8a25ddb0a34729b5353fd917cec6d0	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] edaf81e4e3294176a6111a5acfb09291	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] 5bee9c7590e943c6a0550cb35caff08f	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] b69cc364acba4538a272c87be165eb3b	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] 3fbc30ce63fa4f3097ae250c04145bc5	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] 2daa65a7dbc645599203b8f1fe489688	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] 9f271303052b4472a42373b4d3f358b4	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] 5cd7a23b8ed749be870cfe70f35b04b9	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] 13640edbeddc4cf986d6467c7b1924c1	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] 8b13b87cf399469084aba968698d36e5	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] b0ecec2b66c44d8b942343783b1d18e8	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] b931c4c7e9254224903b1aca75772c21	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] 879c9aa3f3f84334aa2ad97603e888dc	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] be4a0b5b015246fe804b68445b529640	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] 38a61bbdcefb4ff7a4cf2c86611331e0	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] 875e2f77b61c43a19c9bb4cb8703b297	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] 62ea4a46f512428c844f9968cdeb4886	 200 0ms GET /
+[38;5;6m INFO[0m [05:02:04] 69728840db9d4d8ea0efffa4305e7818	 200 0ms GET /
+... [3704 lines of load/request noise omitted] ...
+...
+[38;5;160mERROR[0m [05:04:04] handler error (correlation=b4254429123f47fd80acd1b8ae3fdff3): error.CassandraConnectionFailed
+[38;5;6m INFO[0m [05:04:04] b4254429123f47fd80acd1b8ae3fdff3	 500 119020ms GET /users
+[38;5;160mERROR[0m [05:04:24] handler error (correlation=b782de93efcd4da3a9b15211e41eb2fa): error.CassandraConnectionFailed
+[38;5;6m INFO[0m [05:04:24] b782de93efcd4da3a9b15211e41eb2fa	 500 139022ms GET /users
+[38;5;160mERROR[0m [05:04:44] handler error (correlation=fd2b26428a7d4222a35e4719e55942ca): error.CassandraConnectionFailed
+[38;5;6m INFO[0m [05:04:44] fd2b26428a7d4222a35e4719e55942ca	 500 20002ms GET /users
+[38;5;160mERROR[0m [05:05:04] handler error (correlation=0e93784ddece4451a0771def5fe670e1): error.CassandraConnectionFailed
+[38;5;6m INFO[0m [05:05:04] 0e93784ddece4451a0771def5fe670e1	 500 179025ms GET /users
+[38;5;160mERROR[0m [05:05:24] handler error (correlation=be2c11ab119c42178e4dcde37eddc0e6): error.CassandraConnectionFailed
+[38;5;6m INFO[0m [05:05:24] be2c11ab119c42178e4dcde37eddc0e6	 500 20002ms GET /users
+[38;5;6m INFO[0m [05:05:24] c8b9466d56034cbbbf77c679930b984d	 200 0ms GET /
+[38;5;160mERROR[0m [05:05:44] handler error (correlation=0a9403f7f15840b3ab2206390800af83): error.CassandraConnectionFailed
+[38;5;6m INFO[0m [05:05:44] 0a9403f7f15840b3ab2206390800af83	 500 218032ms GET /users
+[38;5;160mERROR[0m [05:06:04] handler error (correlation=646b7ea089b24f85a4a3b6735dc8b406): error.CassandraConnectionFailed
+[38;5;6m INFO[0m [05:06:04] 646b7ea089b24f85a4a3b6735dc8b406	 500 238034ms GET /users
+[38;5;6m INFO[0m [05:06:04] a8787bb0c13c42bd8399b0b09e86de82	 200 0ms GET /
+[38;5;160mERROR[0m [05:06:24] handler error (correlation=6022c6cd6c6b46d387c345f1eea14c35): error.CassandraConnectionFailed
+[38;5;6m INFO[0m [05:06:24] 6022c6cd6c6b46d387c345f1eea14c35	 500 258037ms GET /users
+[38;5;6m INFO[0m [05:06:24] 8926bfe02a1f4c0499b7f627cbfaa705	 200 0ms GET /
+[38;5;6m INFO[0m [05:06:24] 1802fc5b47924fe7af2ea305efc8a039	 200 0ms GET /
+[38;5;6m INFO[0m [05:06:24] 162aa582913441f19a7892ba0fd86a56	 200 0ms GET /
+[38;5;6m INFO[0m [05:06:24] b3a3bdc48b6b42b293e65ef79c5904f1	 200 0ms GET /
+[38;5;160mERROR[0m [05:06:44] handler error (correlation=401358097e15417b93f3485abbe9718a): error.CassandraConnectionFailed
+[38;5;6m INFO[0m [05:06:44] 401358097e15417b93f3485abbe9718a	 500 278037ms GET /users
+[38;5;6m INFO[0m [05:06:44] 3147eeff06be41fea8468bf530293a83	 200 0ms GET /
+[38;5;160mERROR[0m [05:07:04] handler error (correlation=761f7504dc8645deb15f5e6564deeac7): error.CassandraConnectionFailed
+[38;5;6m INFO[0m [05:07:04] 761f7504dc8645deb15f5e6564deeac7	 500 297041ms GET /users
+[38;5;160mERROR[0m [05:07:24] handler error (correlation=42e5866a1f6f439c98b0e5afb8c5df5e): error.CassandraConnectionFailed
+[38;5;6m INFO[0m [05:07:24] 42e5866a1f6f439c98b0e5afb8c5df5e	 500 317044ms GET /users
+[38;5;6m INFO[0m [05:07:24] 49689ff1dd2044c99709a9137d8c6895	 200 0ms GET /
+[38;5;160mERROR[0m [05:07:44] handler error (correlation=9b75bb1a30504e81aa66b9be52fac1c0): error.CassandraConnectionFailed
+[38;5;6m INFO[0m [05:07:44] 9b75bb1a30504e81aa66b9be52fac1c0	 500 337047ms GET /users
+[38;5;6m INFO[0m [05:07:44] 066a3956ee784c8db4e80f81c9e9627b	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:44] 6aaf5c6b92ae4eca957312a85d880f8c	 200 0ms GET /
+[38;5;160mERROR[0m [05:08:04] handler error (correlation=6a48bbb8d1df47c3b503e6bf82abb737): error.CassandraConnectionFailed
+[38;5;6m INFO[0m [05:08:04] 6a48bbb8d1df47c3b503e6bf82abb737	 500 357048ms GET /users
+[38;5;160mERROR[0m [05:08:24] handler error (correlation=3525e08874834414a22fb03f61ee6fed): error.CassandraConnectionFailed
+[38;5;6m INFO[0m [05:08:24] 3525e08874834414a22fb03f61ee6fed	 500 377048ms GET /users
+[38;5;160mERROR[0m [05:08:44] handler error (correlation=c7adf3d8ced34b069f42aa8e11051f19): error.CassandraConnectionFailed
+[38;5;6m INFO[0m [05:08:44] c7adf3d8ced34b069f42aa8e11051f19	 500 396056ms GET /users
+[38;5;6m INFO[0m [05:08:44] e291b840d524436491006e1f2e0afa45	 200 0ms GET /
+[38;5;160mERROR[0m [05:09:04] handler error (correlation=196fd26223134010ac9a69496f75c8c8): error.CassandraConnectionFailed
+[38;5;6m INFO[0m [05:09:04] 196fd26223134010ac9a69496f75c8c8	 500 416058ms GET /users
+[38;5;160mERROR[0m [05:09:24] handler error (correlation=7590822e97cd4ff384299bee8c61a4c4): error.CassandraConnectionFailed
+[38;5;6m INFO[0m [05:09:24] 7590822e97cd4ff384299bee8c61a4c4	 500 436054ms GET /users
+[38;5;6m INFO[0m [05:09:24] 78247a5a3cb840ea8023d8f380a5896f	 200 0ms GET /
+[38;5;6m INFO[0m [05:09:24] 414899bc3f2e4b1b9a4af05af3e35048	 200 0ms GET /
+[38;5;160mERROR[0m [05:09:44] handler error (correlation=3acea0edbaf64613be44c936602dce37): error.CassandraConnectionFailed
+[38;5;6m INFO[0m [05:09:44] 3acea0edbaf64613be44c936602dce37	 500 455064ms GET /users
+[38;5;6m INFO[0m [05:09:44] 79cc1fcbce404fd1a3c343d3cbe756ca	 200 0ms GET /

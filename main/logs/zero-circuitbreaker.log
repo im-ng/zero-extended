@@ -1,0 +1,102 @@
+[38;5;6m INFO[0m [05:08:50] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [05:08:50] config overriden ./configs/.dev.env file not found.
+[38;5;8mDEBUG[0m [05:08:50] database is disabled, as dialect is not provided.
+[38;5;8mDEBUG[0m [05:08:50] redis is disabled, as redis host is not provided.
+[38;5;8mDEBUG[0m [05:08:50] file store is disabled, as FILE_STORE_ROOT is not provided.
+[38;5;8mDEBUG[0m [05:08:50] sqlite is disabled, as sqlite path is not provided.
+[38;5;8mDEBUG[0m [05:08:50] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [05:08:50] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [05:08:50] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [05:08:50] search is disabled, as SOLR_URL is not provided.
+[38;5;8mDEBUG[0m [05:08:50] nosql is disabled, as CONTACT_POINTS are not provided.
+[38;5;8mDEBUG[0m [05:08:50] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [05:08:50] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [05:08:50] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [05:08:50] container is created
+[38;5;6m INFO[0m [05:08:50] service-client app pid 8518
+[38;5;6m INFO[0m [05:08:50] no authentication mode found and disabled.
+[38;5;6m INFO[0m [05:08:50] registered static files from directory ./static
+[38;5;8mDEBUG[0m [05:08:50] metrics server is initialized
+[38;5;8mDEBUG[0m [05:08:50] metrics server started
+error: AddressInUse
+/drone/src/zero/examples/zero-service-client/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/posix.zig:258:27: 0x13e2981 in bind (httpz.zig)
+[38;5;6m INFO[0m [05:08:50] Starting server on port: 9090
+            .ADDRINUSE => return error.AddressInUse,
+                          ^
+/drone/src/zero/examples/zero-service-client/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/httpz.zig:390:17: 0x149ef5e in listen (httpz.zig)
+                try posix.bind(listener, &address.any, socklen);
+                ^
+[38;5;6m INFO[0m [05:08:51] 9cfd2f1a6fa44ba7a5575852eaf6d2ed	 503 5ms GET /.well-known/health
+[38;5;6m INFO[0m [05:08:52] e436645e02404292b4569efaf3c603cc	 503 4ms GET /.well-known/health
+[38;5;6m INFO[0m [05:08:53] 0167b633123c46b595f56c001f6feba7	 503 4ms GET /.well-known/health
+[38;5;6m INFO[0m [05:08:54] 92c40f09a3504ec79a900add7821da35	 503 4ms GET /.well-known/health
+[38;5;6m INFO[0m [05:08:55] 2aec4bbce340433196f068abd6731127	 503 4ms GET /.well-known/health
+[38;5;6m INFO[0m [05:08:56] ff4c02ee59d14b989583921d4d6e5214	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:08:57] a9cc60af4d124ca296aae1f801937507	 503 4ms GET /.well-known/health
+[38;5;6m INFO[0m [05:08:58] 33c24abb372a41a59aaa24cd047bea50	 503 4ms GET /.well-known/health
+[38;5;6m INFO[0m [05:08:59] 74479bcebd1d4c379996cbee5acfca48	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:00] 59768dec06c943cfbe02575b2ca18a72	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:01] c4ebd263ae734ac799de530f0dee48c4	 503 4ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:02] 3ed62fb37be44368a67f2d46aa2abaaa	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:03] b5acb8b2adb0482da75301de0a1770ce	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:04] d796abb96c5b4f129cc274cf700c6d82	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:05] e2224d9b8adf4e099fbb8ed2ceae634f	 503 4ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:06] 5a0ea0d7a2dc4809aaa29d51661f3b66	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:07] 205ca8e05ae640f98a58ecf534e9c54b	 503 4ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:08] 36743e85afa040ce949a152f6088df4c	 503 4ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:09] 3884094e17ca4130a9cfa08c024624e3	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:10] d93483c6685841d88ad04d048a443709	 503 4ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:11] 2928f6571a3b49ae9f215ac132a158f0	 503 4ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:13] 3bc2fed2bff94e8eaec24cc6afd3f0ed	 503 4ms GET /.well-known/health
+... [52 lines of load/request noise omitted] ...
+...
+[38;5;6m INFO[0m [05:09:04] c027f01fd1f34f888f9dcecdc95ca779	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:05] b08a6362424d458d92051e4eb79ab10c	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:06] db701601255a4fffa4173cbd06acdd13	 503 2ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:07] 3166e27dbeca4a76b9d7e368e4588b55	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:08] 29c1ff4bdabd4914825f18db8ad121a1	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:09] 282f0f557f3b40eeb304c08e092d663c	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:10] 11a8f4c42978408786bdbfe6b5239de2	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:11] e5cfffd9d1bb4cb5a2c1a3965a5fd7ce	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:13] a9891c91ae43402893cac3068d27e408	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:14] 8b4bac5b906449618df1ff89c67ea74a	 503 2ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:15] 848762ba0d3c42a48f5582959ab9137e	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:16] 4df5c6af0be54ed1a9ba7263f04485e7	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:17] 829c2d635810488bb930b37bc8e91368	 503 2ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:18] 625ac541c22741139062de4b85deee73	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:19] 105cc02e61a645d488a10f0730e47af9	 503 2ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:20] f7471d00dcd14b5c9554d296dc5b5ba5	 503 2ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:21] 46286179e58d42da815e5f94e76457d6	 503 2ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:22] 9b868570586342629dba74bb56efa11b	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:23] f62e8c91ed1f4e6d82999e642ff52c02	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:24] 6daa14ffd65f44ed877dd29ca3f7b0be	 503 2ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:25] 93451378825d41f7a1a434ea0aa7aa36	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:26] 8901b347d61a4812a9671e2171945556	 503 2ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:27] 65a37b6ee91d4fab8766b71b43335ce8	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:28] ebdf61a95dc14dbf9c15be841b2acbb8	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:29] 4f59dcd26a0d4dea9cb2310b508ddd19	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:30] 70c75247b620449787011b3042d24593	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:30] oatuh keys refreshed
+[38;5;6m INFO[0m [05:09:30] completed cron job: zero-jwks-refresher in 5ms
+[38;5;6m INFO[0m [05:09:31] b039fa5d1c3646aea9dfc564531a6938	 503 2ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:32] 8d55660870a745d082ad31653ffcfe9d	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:33] b431a91a08c14942b9ee8ce5f73d6a73	 503 2ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:34] 8f5de778421b4a308a9a248e8914921a	 503 2ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:35] 09f409fbddc24da0a8c9c6347a8710af	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:36] 8fa2a5e6ad4d4d77abf5bf98580e65a5	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:37] c733955b12244df4aa95990c2ee76604	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:38] 636e60ff4340419fb4bed995197bd4c0	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:39] ca37ed110cdd4db180baa201a2fb497a	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:40] 6ab897a21d2144cdae7720417b9ac29e	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:41] a4a7def3f842407eb502147283c6497a	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:42] 160cf317a6004e0286714072df60a763	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:43] bc992b036b7b472eb78120c32d68e4c9	 503 2ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:44] a967f0283c6845c2bd320c074901fb5c	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:45] 726e48785c2349d984727b3fbf9b00d3	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:46] 4f2f93400219476d8ab6811e7078f306	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:47] 8f3b5c3d5ee049a496256cd67e0f633d	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:48] 2a2784fb4f6b4ce683a07bfed67bc542	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:49] e4a67a074d094b8890844ab437923380	 503 3ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:50] 18b2ac9839eb4439a16f6a044fd8d8d3	 503 2ms GET /.well-known/health
+[38;5;6m INFO[0m [05:09:52] server shutting down
+received shutdown signalreceived shutdown signal

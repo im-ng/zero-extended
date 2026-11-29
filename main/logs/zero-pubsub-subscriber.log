@@ -1,0 +1,102 @@
+[38;5;6m INFO[0m [05:06:46] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [05:06:46] config loaded from: ./configs/.env
+[38;5;6m INFO[0m [05:06:46] connected to NATS at 'nats:4222'
+[38;5;6m INFO[0m [05:06:46] container is created
+[38;5;6m INFO[0m [05:06:46] pubsub-publisher app pid 7220
+[38;5;6m INFO[0m [05:06:46] no authentication mode found and disabled.
+[38;5;6m INFO[0m [05:06:46] topic:zero nats subscriber added
+[38;5;6m INFO[0m [05:06:46] registered static files from directory ./static
+[38;5;6m INFO[0m [05:06:46] starting nats subscriptions
+error: AddressInUse
+/drone/src/zero/examples/zero-pubsub-subscriber/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/posix.zig:258:27: 0x1b65aaa in bind (pubsub-subscriber)
+[38;5;6m INFO[0m [05:06:47] Starting server on port: 8080
+            .ADDRINUSE => return error.AddressInUse,
+                          ^
+/drone/src/zero/examples/zero-pubsub-subscriber/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/httpz.zig:390:17: 0x1be763a in listen (pubsub-subscriber)
+                try posix.bind(listener, &address.any, socklen);
+                ^
+[38;5;6m INFO[0m [05:06:47] received on [zero] 2026-11-29T05:05:55
+[38;5;6m INFO[0m [05:06:47] received on [zero] 2026-11-29T05:06:00
+[38;5;6m INFO[0m [05:06:47] received on [zero] 2026-11-29T05:06:05
+[38;5;6m INFO[0m [05:06:47] received on [zero] 2026-11-29T05:06:10
+[38;5;6m INFO[0m [05:06:47] received on [zero] 2026-11-29T05:06:15
+[38;5;6m INFO[0m [05:06:47] received on [zero] 2026-11-29T05:06:20
+[38;5;6m INFO[0m [05:06:47] received on [zero] 2026-11-29T05:06:25
+[38;5;6m INFO[0m [05:06:47] received on [zero] 2026-11-29T05:06:30
+[38;5;6m INFO[0m [05:06:47] received on [zero] 2026-11-29T05:06:35
+[38;5;6m INFO[0m [05:06:47] received on [zero] 2026-11-29T05:06:40
+[38;5;6m INFO[0m [05:06:47] received on [zero] 2026-11-29T05:06:45
+[38;5;6m INFO[0m [05:06:48] d05315a6559d4e81aae8f805f46f247b	 200 0ms GET /.well-known/h[38;5;6m INFO[0m [05:06:50] completed cron job: heartbeat in 0ms
+[38;5;6m INFO[0m [05:06:55] completed cron job: heartbeat in 0ms
+[38;5;6m INFO[0m [05:07:00] completed cron job: heartbeat in 0ms
+[38;5;6m INFO[0m [05:07:04] server shutting down
+received shutdown signalreceived shutdown signalCannot stop server, .listen() was never called] 18b7e1e11a314eedabac2d73bd9ac361	 200 0ms GET /
+[38;5;6m INFO[0m [05:06:48] c48583fc685447b9a7cfb2a3fede97b5	 200 0ms GET /
+[38;5;6m INFO[0m [05:06:48] 5700faf11af94fdcbfbed67b50e0d99e	 200 0ms GET /
+[38;5;6m INFO[0m [05:06:48] c7f5179c1d304c21a1418e00e3016625	 200 0ms GET /
+[38;5;6m INFO[0m [05:06:48] a2e2eaf6feaa4d00bf28ede8972b646e	 200 0ms GET /
+[38;5;6m INFO[0m [05:06:48] c0099881f00d44c0ac30a4f319a64ce6	 200 0ms GET /
+[38;5;6m INFO[0m [05:06:48] 1825f8d0ac4146289305bbe6a99e1182	 200 0ms GET /
+[38;5;6m INFO[0m [05:06:48] 74f9b632f00b456d84ccc732b84d89b9	 200 0ms GET /
+[38;5;6m INFO[0m [05:06:48] 2d2ecbad74004f93b0a923a04b368ca0	 200 0ms GET /
+[38;5;6m INFO[0m [05:06:48] 601d538243d64c2da619a8642184121f	 200 0ms GET /
+[38;5;6m INFO[0m [05:06:48] 7c7d8461f3b2424d9da727117c5ca423	 200 0ms GET /
+[38;5;6m INFO[0m [05:06:48] 9d12798c9c2849b09ff9061b147febdc	 200 0ms GET /
+[38;5;6m INFO[0m [05:06:48] bbb98d7c388842a3b367f2ac0a405fad	 200 0ms GET /
+[38;5;6m INFO[0m [05:06:48] e5855d268c424ea493c45b63e1be857d	 200 0ms GET /
+[38;5;6m INFO[0m [05:06:48] 97f005ca7d18478b8724f950b724b3ef	 200 0ms GET /
+[38;5;6m INFO[0m [05:06:48] cafb3798f36c45fca891f46b19a35a73	 200 0ms GET /
+[38;5;6m INFO[0m [05:06:48] d4539e4c2ffe4b53960fe00bcfce8e49	 200 0ms GET /
+[38;5;6m INFO[0m [05:06:48] f88033f31ecf46b9954f06e2515c74a5	 200 0ms GET /
+... [239952 lines of load/request noise omitted] ...
+...
+[38;5;6m INFO[0m [05:07:03] 62b21f2107974c06a4cb17b9359323a2	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 1d3c13df8f1d4f16893a9d404675afa5	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 1143daaa0c6b4ba397c482fca6bd1422	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] c53153ab9ae4461fba88b5acee435c31	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 2819d395094d44a699dbf9809d610529	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 7d8b0c4d190b4ab29363883d5493cb2d	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] a3b69fa07d5e42e6a88bd80e5212990b	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 176a78d67c6b4af69abf944e253bbf65	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 28a945e9a7334b02a0f1abc69cd3fd30	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] fb4299dcdcba402cb3bab67531552148	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 41b14cf52e944e2ab866a267a9851837	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 193fd7e92e4f4a29a047e90d8d423cfe	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 5d20f148d96a4616bd745ca310010ee8	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] fb73e27320c84c318ffb1cddf8f9b95b	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] bf19ea2537934dceb1ab79a0b33cfa2b	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 2cc54bfe06494e1cb531513c801094ae	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 5cbcf01144194780b28e99078214a758	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] ced0f2a77de14a908c962a8a7fbcfa1a	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 15bbd672ad5b43e380f9e5876efcbf2c	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 139505098ac542a69b90f33af8673758	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] f8189d5141e140bfa894615f3df78651	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] eceb0f4fe7514f848e1e93f17dc98d5d	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] fb4e3e3c17e149839e91baaa3958646a	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] af6ef0a2c36b4fe786c35f49226242e4	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 579ce43046ea4dd78766cf0a206644cb	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 6c8a2b2c2f2d4e028c474f3eb4327cff	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] a8d284e375aa4d5dadc6e29cd8c61e86	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 53fe278fbe064808b27445446c11f06d	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 449bb2bcf2d045eeaee8816ba14027e4	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] a8ab1daba9984070ad3c1dfbf2cc4c09	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 09d268cc74394106adff3713d096855c	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 7460595d1f3741b69477ab55d3a38230	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] f8e7e5b0246c4273b1b07238b37c8b7a	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 97e6b813739f4e32a2af08dce91334ba	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 5aa7f7b2c05b434aae068444de7e108f	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] f27a9917a1ec414e9ae2061fd0036875	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 961cdaf2b829405ba50ccdda239d251b	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 57d9ebb4dcb94b1fb8446cd1d4e88333	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 03c72c7c3c81405a8c29bafd10815192	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] a7b4bc09f04a4c5abf679793be491424	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 898e40cd810f4bd7a6d87bffb047455c	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] eea70167abec457ea450c29df65f833d	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 4d1f0730fb0f47a0b40c6cf9839f447c	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 0235440b55a64dafb320a1732419f928	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] a3162b52c06f41daade945542ad345fc	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 3e09c8c41025479cb94363590dc9b3f4	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 4ea5fe780ada494bb5e03138b9d78ead	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:03] 83cb12701ef14203a46bc10ba710d313	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:05] server shutting down
+received shutdown signalreceived shutdown signalCannot stop server, .listen() was never called

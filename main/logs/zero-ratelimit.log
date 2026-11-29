@@ -1,0 +1,102 @@
+[38;5;6m INFO[0m [05:07:05] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [05:07:05] config loaded from: ./configs/.dev.env
+[38;5;6m INFO[0m [05:07:07] generating database connection string for postgres
+[38;5;6m INFO[0m [05:07:07] connected to postgres user to postgres database at '172.20.0.11:5432'
+[38;5;8mDEBUG[0m [05:07:07] redis is disabled, as redis host is not provided.
+[38;5;6m INFO[0m [05:07:07] connected to local file store
+[38;5;8mDEBUG[0m [05:07:07] sqlite is disabled, as sqlite path is not provided.
+[38;5;8mDEBUG[0m [05:07:07] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [05:07:07] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [05:07:07] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [05:07:07] search is disabled, as SOLR_URL is not provided.
+[38;5;8mDEBUG[0m [05:07:07] nosql is disabled, as CONTACT_POINTS are not provided.
+[38;5;8mDEBUG[0m [05:07:07] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [05:07:07] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [05:07:07] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [05:07:07] container is created
+[38;5;6m INFO[0m [05:07:07] basic-overriden app pid 7578
+[38;5;6m INFO[0m [05:07:07] no authentication mode found and disabled.
+[38;5;6m INFO[0m [05:07:07] registered static files from directory ./static
+[38;5;8mDEBUG[0m [05:07:07] metrics server is initialized
+[38;5;8mDEBUG[0m [05:07:07] metrics server started
+[38;5;6m INFO[0m [05:07:07] Starting server on port: 8080
+error: AddressInUse
+/drone/src/zero/examples/zero-basic/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/posix.zig:258:27: 0x14ad9d1 in bind (httpz.zig)
+            .ADDRINUSE => return error.AddressInUse,
+                          ^
+/drone/src/zero/examples/zero-basic/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/httpz.zig:390:17: 0x1569fae in listen (httpz.zig)
+                try posix.bind(listener, &address.any, socklen);
+                ^
+[38;5;6m INFO[0m [05:07:07] 3bcc6adcc058448f8bd1f214992c0dba	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [05:07:07] debug message
+[38;5;6m INFO[0m [05:07:07] b68445c9c61244899468f5e8f5aadae6	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:07] debug message
+[38;5;6m INFO[0m [05:07:07] f834161f3c954029a3c21ab6f54823bc	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:07] debug message
+[38;5;6m INFO[0m [05:07:07] aa15f2e27a9e41b0989dbf70a4b4bce0	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:07] debug message
+[38;5;6m INFO[0m [05:07:07] 5163b8d884ed43b4a6ca5362275fdccb	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:07] debug message
+[38;5;6m INFO[0m [05:07:07] 59bb283cf0c54b7f9f802bf669e6c58a	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:07] debug message
+[38;5;6m INFO[0m [05:07:07] a7570850cbfc4264a93620846474b311	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:07] debug message
+[38;5;6m INFO[0m [05:07:07] b313a0df7b784195a1004c057e9df774	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:07] debug message
+[38;5;6m INFO[0m [05:07:07] c14a80988cca4a2995cf11a5fc01781b	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:07] debug message
+[38;5;6m INFO[0m [05:07:07] d55ce3d1e6f3400f8bc52725c2d98c6f	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:07] debug message
+[38;5;6m INFO[0m [05:07:07] dea27772855c4aec8e7173442320a2a8	 200 0ms GET /
+... [5227 lines of load/request noise omitted] ...
+...
+[38;5;6m INFO[0m [05:07:22] c5d360ecbf04469bb56f8120473104ad	 500 1ms GET /db
+[38;5;160mERROR[0m [05:07:22] handler error (correlation=aa5493bf6e5846db86bb9956909de746): error.InvalidType
+[38;5;6m INFO[0m [05:07:22] aa5493bf6e5846db86bb9956909de746	 500 0ms GET /db
+[38;5;160mERROR[0m [05:07:22] handler error (correlation=3964d03d2fd64c228e433edcba964f27): error.InvalidType
+[38;5;6m INFO[0m [05:07:22] 3964d03d2fd64c228e433edcba964f27	 500 0ms GET /db
+[38;5;160mERROR[0m [05:07:22] handler error (correlation=911312ced3b542f58222adff470e87e2): error.InvalidType
+[38;5;6m INFO[0m [05:07:22] 911312ced3b542f58222adff470e87e2	 500 0ms GET /db
+[38;5;160mERROR[0m [05:07:22] handler error (correlation=4d483b4eccb04303b73915dbb33faad2): error.InvalidType
+[38;5;6m INFO[0m [05:07:22] 4d483b4eccb04303b73915dbb33faad2	 500 0ms GET /db
+[38;5;160mERROR[0m [05:07:22] handler error (correlation=b31f5e62d9a6429a81e0e6e422951d9c): error.InvalidType
+[38;5;6m INFO[0m [05:07:22] b31f5e62d9a6429a81e0e6e422951d9c	 500 0ms GET /db
+[38;5;160mERROR[0m [05:07:22] handler error (correlation=3a049d764f3b453fad5b65221447bb7e): error.InvalidType
+[38;5;6m INFO[0m [05:07:22] 3a049d764f3b453fad5b65221447bb7e	 500 0ms GET /db
+[38;5;160mERROR[0m [05:07:22] handler error (correlation=3888c69e77d44a8194503cb6f5544d53): error.InvalidType
+[38;5;6m INFO[0m [05:07:22] 3888c69e77d44a8194503cb6f5544d53	 500 1ms GET /db
+[38;5;160mERROR[0m [05:07:22] handler error (correlation=b7c1dd8dca36488584aa72e5dcd9e349): error.InvalidType
+[38;5;6m INFO[0m [05:07:22] b7c1dd8dca36488584aa72e5dcd9e349	 500 0ms GET /db
+[38;5;160mERROR[0m [05:07:22] handler error (correlation=4b3b442468664defb42bb3d330dc8456): error.InvalidType
+[38;5;6m INFO[0m [05:07:22] 4b3b442468664defb42bb3d330dc8456	 500 0ms GET /db
+[38;5;160mERROR[0m [05:07:22] handler error (correlation=abe38342c71844fbb1ad69c03deddab5): error.InvalidType
+[38;5;6m INFO[0m [05:07:22] abe38342c71844fbb1ad69c03deddab5	 500 1ms GET /db
+[38;5;160mERROR[0m [05:07:22] handler error (correlation=9df91089a1c545b58382e4c9efa1dde1): error.InvalidType
+[38;5;6m INFO[0m [05:07:22] 9df91089a1c545b58382e4c9efa1dde1	 500 1ms GET /db
+[38;5;6m INFO[0m [05:07:23] debug message
+[38;5;6m INFO[0m [05:07:23] 9b3ce83c45844d689d08e4a26785044c	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:26] 301fe65f566e481d905e794e264db96e	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [05:07:27] 5bd2d40a3dc94bf08b6b8107e00fc27d	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [05:07:27] debug message
+[38;5;6m INFO[0m [05:07:27] 5328f82d6c95420c8273e8766f48f1ba	 200 0ms GET /
+[38;5;6m INFO[0m [05:07:27] server shutting down
+received shutdown signalreceived shutdown signalCannot stop server, .listen() was never calledmemory address 0x7fa0113cb800 leaked: 
+/opt/zig-x86_64-linux-0.17.0/lib/std/hash_map.zig:1480:53: 0x194e866 in allocate (std.zig)
+            const slice = try allocator.alignedAlloc(u8, max_align, total_size);
+                                                    ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/hash_map.zig:1437:29: 0x194cf1c in grow (std.zig)
+            try map.allocate(allocator, new_cap);
+                            ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/hash_map.zig:1298:30: 0x194cc0d in growIfNeeded (std.zig)
+                try self.grow(allocator, capacityForSize(self.load() + new_count), ctx);
+                             ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/hash_map.zig:1118:34: 0x194ae61 in getOrPutContextAdapted__func_3774 (std.zig)
+                self.growIfNeeded(allocator, 1, ctx) catch |err| {
+                                 ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/hash_map.zig:1103:56: 0x194ac16 in getOrPutContext (std.zig)
+            const gop = try self.getOrPutContextAdapted(allocator, key, ctx, ctx);
+                                                       ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/hash_map.zig:263:50: 0x194ab0c in getOrPut (std.zig)
+            return self.unmanaged.getOrPutContext(self.allocator, key, self.ctx);
+                                                 ^
+(additional stack frames may have been skipped...)
