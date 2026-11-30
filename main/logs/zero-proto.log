@@ -1,54 +1,54 @@
-[38;5;6m INFO[0m [09:06:43] Loaded config from file: ./configs/.env
-[38;5;6m INFO[0m [09:06:43] config overriden ./configs/.dev.env file not found.
-[38;5;6m INFO[0m [09:06:43] generating database connection string for postgres
-[38;5;6m INFO[0m [09:06:43] connected to postgres user to postgres database at '172.22.0.5:5432'
-[38;5;8mDEBUG[0m [09:06:43] redis is disabled, as redis host is not provided.
-[38;5;8mDEBUG[0m [09:06:43] file store is disabled, as FILE_STORE_ROOT is not provided.
-[38;5;8mDEBUG[0m [09:06:43] sqlite is disabled, as sqlite path is not provided.
-[38;5;8mDEBUG[0m [09:06:43] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
-[38;5;8mDEBUG[0m [09:06:43] time-series is disabled, as INFLUXDB_URL is not provided.
-[38;5;8mDEBUG[0m [09:06:43] opentsdb is disabled, as OPENTSDB_URL is not provided.
-[38;5;8mDEBUG[0m [09:06:43] search is disabled, as SOLR_URL is not provided.
-[38;5;8mDEBUG[0m [09:06:43] nosql is disabled, as CONTACT_POINTS are not provided.
-[38;5;8mDEBUG[0m [09:06:43] arangodb is disabled, as ARANGO_HOST is not provided.
-[38;5;8mDEBUG[0m [09:06:43] graph is disabled, as DGRAPH_URL is not provided.
-[38;5;8mDEBUG[0m [09:06:43] pubsub is disabled, as pubsub mode is not provided.
-[38;5;6m INFO[0m [09:06:43] container is created
-[38;5;6m INFO[0m [09:06:43] start app pid 9986
-[38;5;6m INFO[0m [09:06:43] no authentication mode found and disabled.
-[38;5;6m INFO[0m [09:06:43] migration table created
-[38;5;6m INFO[0m [09:06:43] 1760947300: migration completed  
-[38;5;6m INFO[0m [09:06:43] registered static files from directory ./static
-[38;5;8mDEBUG[0m [09:06:43] metrics server is initialized
-[38;5;8mDEBUG[0m [09:06:43] metrics server started
-[38;5;6m INFO[0m [09:06:43] Starting server on port: 8080
-[38;5;6m INFO[0m [09:06:44] 78b7f88764ad42c4bf160be69493d1fc	 200 0ms GET /.well-known/health
-[38;5;6m INFO[0m [09:06:44] 4e58ffaccd274078961dfacbdecd7cf5	 200 0ms GET /
-[38;5;6m INFO[0m [09:06:44] 6ed5d7a186c741df96b15fbe1589b79c	 200 0ms GET /
-[38;5;6m INFO[0m [09:06:44] 1abeb7dcd2af4a20a2ab4675591fab9b	 200 0ms GET /
-[38;5;6m INFO[0m [09:06:44] 9d53f33c55dc468a8f30cd63ccee618b	 200 0ms GET /
-[38;5;6m INFO[0m [09:06:44] 2868b1036f254be6941db9ca1d59bac1	 200 0ms GET /
-[38;5;6m INFO[0m [09:06:44] 0de28b85aa614e7c9b0912af4fd1bdbe	 200 1ms GET /users
-thread 10035 panic: reached unreachable code
-[38;5;6m INFO[0m [09:06:44] 88315ac20e22463a805c5807f2f6703e	 200 0ms GET /
-[38;5;6m INFO[0m [09:06:44] cba1bedd587c4729889fd20e54e4662c	 200 0ms GET /
-[38;5;6m INFO[0m [09:06:44] 73a1ab88ff0a4f2591f51095391028d6	 200 0ms GET /
-[38;5;6m INFO[0m [09:06:44] 1df496b1bc1c4ac883b5bdbb506048a6	 200 0ms GET /
-[38;5;6m INFO[0m [09:06:44] 8622c79d319349628b95497803603498	 200 0ms GET /
-[38;5;6m INFO[0m [09:06:44] 9f95a285ad4a46a68a0919a6bae8df47	 200 0ms GET /
-[38;5;6m INFO[0m [09:06:44] 0f44a6c271f44b26bf737fa972221af4	 200 0ms GET /
-[38;5;6m INFO[0m [09:06:44] 93cf111665d343c39e08e51258db11aa	 200 0ms GET /
-[38;5;6m INFO[0m [09:06:44] 3a960722225f4264befbc53a37fdf12a	 200 0ms GET /
-[38;5;6m INFO[0m [09:06:44] 68d263a2a4b04f86be91171dc81ab66c	 200 0ms GET /
-[38;5;6m INFO[0m [09:06:44] 28129e54b5cc43a9b575a725d200f647	 200 0ms GET /
-[38;5;6m INFO[0m [09:06:44] 18bf1fd269944859bde97b6f91c73074	 200 0ms GET /
-[38;5;6m INFO[0m [09:06:44] c50b788561504966a4584734c6e14b70	 200 0ms GET /
-[38;5;6m INFO[0m [09:06:44] 7bb1da6dea6c4fcc9838d7dcc0e0707e	 200 0ms GET /
-[38;5;6m INFO[0m [09:06:44] ef6f1f0976c946848e9c8fbabd704476	 200 0ms GET /
-[38;5;6m INFO[0m [09:06:44] c11e7bedfc424ae69627e6337d04782e	 200 0ms GET /
-[38;5;6m INFO[0m [09:06:44] ba1267a452e748cfa014e426da83b509	 200 0ms GET /
-[38;5;6m INFO[0m [09:06:44] be7a7a2b8a444db4a07713332b274f8e	 200 0ms GET /
-... [108 lines of load/request noise omitted] ...
+[38;5;6m INFO[0m [10:09:56] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [10:09:56] config overriden ./configs/.dev.env file not found.
+[38;5;6m INFO[0m [10:09:56] generating database connection string for postgres
+[38;5;6m INFO[0m [10:09:56] connected to postgres user to postgres database at '172.22.0.7:5432'
+[38;5;8mDEBUG[0m [10:09:56] redis is disabled, as redis host is not provided.
+[38;5;8mDEBUG[0m [10:09:56] file store is disabled, as FILE_STORE_ROOT is not provided.
+[38;5;8mDEBUG[0m [10:09:56] sqlite is disabled, as sqlite path is not provided.
+[38;5;8mDEBUG[0m [10:09:56] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [10:09:56] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [10:09:56] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [10:09:56] search is disabled, as SOLR_URL is not provided.
+[38;5;8mDEBUG[0m [10:09:56] nosql is disabled, as CONTACT_POINTS are not provided.
+[38;5;8mDEBUG[0m [10:09:56] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [10:09:56] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [10:09:56] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [10:09:56] container is created
+[38;5;6m INFO[0m [10:09:56] start app pid 9990
+[38;5;6m INFO[0m [10:09:56] no authentication mode found and disabled.
+[38;5;6m INFO[0m [10:09:56] migration table created
+[38;5;6m INFO[0m [10:09:56] 1760947300: migration completed  
+[38;5;6m INFO[0m [10:09:56] registered static files from directory ./static
+[38;5;8mDEBUG[0m [10:09:56] metrics server is initialized
+[38;5;8mDEBUG[0m [10:09:56] metrics server started
+[38;5;6m INFO[0m [10:09:56] Starting server on port: 8080
+[38;5;6m INFO[0m [10:09:57] 680f2d67213542a1a9aa08312763d4dc	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [10:09:57] 3679e22dea874b2aaed730750323e9ac	 200 1ms GET /users
+thread 10039 panic: reached unreachable code
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/posix.zig:607:23: 0x148dbc3 in writev (httpz.zig)
+[38;5;6m INFO[0m [10:09:57] 5b65542029cd485b84c8d6f63fe16335	 200 438ms GET /users
+            .FAULT => unreachable,
+                      ^
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/worker.zig:1848:33: 0x148784d in writeAllIOVec (httpz.zig)
+[38;5;6m INFO[0m [10:09:57] cc11c0b9d5284f92a24f215767a4f0e5	 200 440ms GET /users
+            var n = posix.writev(socket, vec[i..]) catch |err| switch (err) {
+                                ^
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/response.zig:211:34: 0x1488049 in write (httpz.zig)
+        return conn.writeAllIOVec(&vec);
+                                 ^
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/httpz.zig:580:22: 0x1489698 in handleRequest (httpz.zig)
+            res.write() catch {
+                     ^
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/worker.zig:851:38: 0x1476a69 in processHTTPData (httpz.zig)
+            self.server.handleRequest(http_conn, thread_buf);
+                                     ^
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/worker.zig:843:58: 0x1475d52 in processData (httpz.zig)
+                .http => |http_conn| self.processHTTPData(now, conn, thread_buf, http_conn),
+                                                         ^
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/thread_pool.zig:251:17: 0x14759ef in run (httpz.zig)
+                @call(.auto, F, full_args);
+                ^
+... [18 lines of load/request noise omitted] ...
 ...
 /drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/httpz.zig:580:22: 0x1489698 in handleRequest (httpz.zig)
             res.write() catch {
@@ -68,9 +68,9 @@ thread 10035 panic: reached unreachable code
 /opt/zig-x86_64-linux-0.17.0/lib/std/Thread.zig:753:30: 0x1475369 in entryFn (std.zig)
                 return callFn(f, args_ptr.*);
                              ^
-???:?:?: 0x7f06dc71b8ba in ??? (/lib/x86_64-linux-gnu/libc.so.6)
-???:?:?: 0x7f06dc799537 in ??? (/lib/x86_64-linux-gnu/libc.so.6)
-thread 10044 panic: reached unreachable code
+???:?:?: 0x7fa14a8b58ba in ??? (/lib/x86_64-linux-gnu/libc.so.6)
+???:?:?: 0x7fa14a933537 in ??? (/lib/x86_64-linux-gnu/libc.so.6)
+thread 10041 panic: reached unreachable code
 /drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/posix.zig:607:23: 0x148dbc3 in writev (httpz.zig)
             .FAULT => unreachable,
                       ^
@@ -98,5 +98,5 @@ thread 10044 panic: reached unreachable code
 /opt/zig-x86_64-linux-0.17.0/lib/std/Thread.zig:753:30: 0x1475369 in entryFn (std.zig)
                 return callFn(f, args_ptr.*);
                              ^
-???:?:?: 0x7f06dc71b8ba in ??? (/lib/x86_64-linux-gnu/libc.so.6)
-???:?:?: 0x7f06dc799537 in ??? (/lib/x86_64-linux-gnu/libc.so.6)
+???:?:?: 0x7fa14a8b58ba in ??? (/lib/x86_64-linux-gnu/libc.so.6)
+???:?:?: 0x7fa14a933537 in ??? (/lib/x86_64-linux-gnu/libc.so.6)
