@@ -1,102 +1,102 @@
-[38;5;6m INFO[0m [04:11:26] Loaded config from file: ./configs/.env
-[38;5;6m INFO[0m [04:11:26] config loaded from: ./configs/.env
-[38;5;6m INFO[0m [04:11:26] vault: loaded secrets from http://vault:8200
-[38;5;6m INFO[0m [04:11:27] generating database connection string for postgres
-[38;5;6m INFO[0m [04:11:27] connected to postgres user to postgres database at 'postgres:5432'
-[38;5;6m INFO[0m [04:11:27] container is created
-[38;5;6m INFO[0m [04:11:27] NA app pid 9139
-[38;5;6m INFO[0m [04:11:27] no authentication mode found and disabled.
-[38;5;6m INFO[0m [04:11:27] migration table created
-[38;5;6m INFO[0m [04:11:27] registered static files from directory ./static
-[38;5;6m INFO[0m [04:11:27] Starting server on port: 8080
-[38;5;6m INFO[0m [04:11:28] 27c9f35656624088bc730ce70355e3b6	 200 0ms GET /.well-known/health
-[38;5;160mERROR[0m [04:11:28] handler error (correlation=af1183c0bc294b1c80e35ae363ef3863): error.UnexpectedNull
-[38;5;6m INFO[0m [04:11:28] af1183c0bc294b1c80e35ae363ef3863	 500 1ms GET /users
-[38;5;6m INFO[0m [04:11:28] 8dd061f253034bd087fc92d2a2f1cc36	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] 3cb637f89b7147f5a5c916ff63aa06a0	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] 0635f1f5cb2d491292e44281be6e99c9	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] 787ab99b0c254cefb50bc3516f827d09	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] 0fc471e09bf1482ea65cb998817c1788	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] fb32980c64cb42869ba1684239e9deae	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] 694f75b9237f4e5fb0e47fc5afce0c31	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] a7b183202255498c85eb006aa96db970	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] 26e04fc271224415badd948c98cb32c4	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] 1bbe7b1bc01144a7bc39e8f6f5dfef6c	 200 0ms GET /
-[38;5;160mERROR[0m [04:11:28] handler error (correlation=ec5ca768633747e495409a48386e5241): error.UnexpectedNull
-[38;5;6m INFO[0m [04:11:28] acdf17f5ed094c4684d19f4a6cda40b8	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] ec5ca768633747e495409a48386e5241	 500 2ms GET /users
-[38;5;6m INFO[0m [04:11:28] ad0f123e19e74dc584eeaae53ed09c95	 200 0ms GET /
-[38;5;160mERROR[0m [04:11:28] handler error (correlation=a38fe9cbcae44e5798a33127b8277ff9): error.UnexpectedNull
-[38;5;6m INFO[0m [04:11:28] a38fe9cbcae44e5798a33127b8277ff9	 500 2ms GET /users
-[38;5;6m INFO[0m [04:11:28] aee494d1c45f46b0a314c72d963868f1	 200 0ms GET /
-[38;5;160mERROR[0m [04:11:28] handler error (correlation=33e3a433a0524d218323f5fb5f4a7a1c): error.UnexpectedNull
-[38;5;6m INFO[0m [04:11:28] 33e3a433a0524d218323f5fb5f4a7a1c	 500 3ms GET /users
-[38;5;6m INFO[0m [04:11:28] ec0df11f8c024f05a939f2cd831a8928	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] 84aa3b8edb2d41f981a38c46a09b00d4	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] 031654455ab44de58a6f0c18cb9884a9	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] 53f7fee480fa4714bd581283bbe64f36	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] 70637bf061ec41b3baf095de64ece3d8	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] 0d7f06f165df4ea3b5f728a0e3d059ef	 200 0ms GET /
-[38;5;160mERROR[0m [04:11:28] handler error (correlation=dd62b358edc94f59a6ef219855dd7fb7): error.UnexpectedNull
-[38;5;6m INFO[0m [04:11:28] 82107f4559af45fb8de3d7b6acdd9d21	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] 37b57247113f45f78cfc5ad3e85bc7a1	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] 543593d83977410eb9af9d9c6c892d1d	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] dd62b358edc94f59a6ef219855dd7fb7	 500 4ms GET /users
-[38;5;6m INFO[0m [04:11:28] a01cfa51e47b4092bcec248890836bbc	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] ba1b4ff688ca4a90b9c67749875fdb53	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] 189fcb690f8f4358824699983a5c1974	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] e1d87e516c4b41699b680aeb6b34f345	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] 5306105a95fe44ee90ccb1fd0e46f492	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:28] 37b94030c7c345969fc093adcacc7020	 200 0ms GET /
-... [45115 lines of load/request noise omitted] ...
+[38;5;6m INFO[0m [08:12:26] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [08:12:26] config loaded from: ./configs/.env
+[38;5;6m INFO[0m [08:12:26] vault: loaded secrets from http://vault:8200
+[38;5;6m INFO[0m [08:12:27] generating database connection string for postgres
+[38;5;6m INFO[0m [08:12:27] connected to postgres user to postgres database at 'postgres:5432'
+[38;5;6m INFO[0m [08:12:27] container is created
+[38;5;6m INFO[0m [08:12:27] NA app pid 9178
+[38;5;6m INFO[0m [08:12:27] no authentication mode found and disabled.
+[38;5;6m INFO[0m [08:12:27] migration table created
+[38;5;6m INFO[0m [08:12:27] registered static files from directory ./static
+[38;5;6m INFO[0m [08:12:27] Starting server on port: 8080
+[38;5;6m INFO[0m [08:12:28] 3c1d9068de9a47e2a4a131aab87e396d	 200 0ms GET /.well-known/health
+[38;5;160mERROR[0m [08:12:28] handler error (correlation=c84b61ff430f47d6814e9f82f3605ad8): error.UnexpectedNull
+[38;5;6m INFO[0m [08:12:28] c84b61ff430f47d6814e9f82f3605ad8	 500 1ms GET /users
+[38;5;6m INFO[0m [08:12:28] 95a5a35147074f57a4d72b7ebaeeff95	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:28] 15e2e3f32cfe4d3093e96124d894e685	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:28] db830c1cdad64f4e90da1948261f614c	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:28] 3651fc03135c4cb6bf79726d3e3b5ae4	 200 0ms GET /
+[38;5;160mERROR[0m [08:12:28] handler error (correlation=e184ce29f9b14755b0c787184006d441): error.UnexpectedNull
+[38;5;6m INFO[0m [08:12:28] e184ce29f9b14755b0c787184006d441	 500 2ms GET /users
+[38;5;6m INFO[0m [08:12:28] b015d4f5b91247bf88d693149fc3e7f4	 200 0ms GET /
+[38;5;160mERROR[0m [08:12:28] handler error (correlation=05b04dd083db40ce879c66b1dd649c34): error.UnexpectedNull
+[38;5;6m INFO[0m [08:12:28] 05b04dd083db40ce879c66b1dd649c34	 500 2ms GET /users
+[38;5;160mERROR[0m [08:12:28] handler error (correlation=a2ddb7bbde4742df806aa9db119fd3a7): error.UnexpectedNull
+[38;5;6m INFO[0m [08:12:28] a2ddb7bbde4742df806aa9db119fd3a7	 500 2ms GET /users
+[38;5;6m INFO[0m [08:12:28] 920c31d9a2d646f791502a0dd0119aac	 200 0ms GET /
+[38;5;160mERROR[0m [08:12:28] handler error (correlation=c349ff7b24e2427ba74edfa6f053211d): error.UnexpectedNull
+[38;5;6m INFO[0m [08:12:28] c349ff7b24e2427ba74edfa6f053211d	 500 5ms GET /users
+[38;5;6m INFO[0m [08:12:28] 5baa217a744745e7ac6f010df5e125f4	 200 0ms GET /
+[38;5;160mERROR[0m [08:12:28] handler error (correlation=c890fa6c1c224f7e9934ba58b946bdfc): error.UnexpectedNull
+[38;5;6m INFO[0m [08:12:28] c890fa6c1c224f7e9934ba58b946bdfc	 500 2ms GET /users
+[38;5;6m INFO[0m [08:12:28] e778d89ac44d453cb6591f6fc03f04ee	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:28] 0ce5f6f52b98436c842529ac42f0f178	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:28] 23eabb22fc074e029a7d8373526936d7	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:28] 6299e2caf56d49919e0f0c4fd339f585	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:28] 11c95c0a87f849338b138be3d87ad14e	 200 0ms GET /
+[38;5;160mERROR[0m [08:12:28] handler error (correlation=a559626c952f47d2ab2633f6867ed5e8): error.UnexpectedNull
+[38;5;6m INFO[0m [08:12:28] a559626c952f47d2ab2633f6867ed5e8	 500 2ms GET /users
+[38;5;6m INFO[0m [08:12:28] f88e8f7ee478437ab9495ef39d32fd67	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:28] 7474afc8dff246c4bad3808e1619d18e	 200 0ms GET /
+[38;5;160mERROR[0m [08:12:28] handler error (correlation=849314b093bc45729f2c09e4816397ec): error.UnexpectedNull
+[38;5;6m INFO[0m [08:12:28] 8264dbd953de42f682efa2a2cba1ab56	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:28] 380ea2a2ebb54e848df4408c3ab6e594	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:28] 167e2730ecb744a2ab0760d62d9b854d	 200 0ms GET /
+[38;5;160mERROR[0m [08:12:28] handler error (correlation=88a0d6e8dbc549f1b6affca0e8ec6c01): error.UnexpectedNull
+[38;5;6m INFO[0m [08:12:28] dba4010a623747248bfa8307addeaac9	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:28] 88a0d6e8dbc549f1b6affca0e8ec6c01	 500 6ms GET /users
+[38;5;160mERROR[0m [08:12:28] handler error (correlation=88b326304c8b43e1b1d2b7914cc42507): error.UnexpectedNull
+[38;5;6m INFO[0m [08:12:28] 88b326304c8b43e1b1d2b7914cc42507	 500 3ms GET /users
+[38;5;6m INFO[0m [08:12:28] 849314b093bc45729f2c09e4816397ec	 500 2ms GET /users
+... [7926 lines of load/request noise omitted] ...
 ...
-[38;5;6m INFO[0m [04:11:43] 664d0e0d74a546ad9c781d5fdda8c2e1	 500 140ms GET /users
-[38;5;6m INFO[0m [04:11:43] dc8a8a1d4ae0414aa76d0cf860e5b18a	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] 1dba2ad9e255440bad13ec5743aea35f	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] d4b8cb811cbd4f7589a48ddec716296e	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] de496fd954184ee2b6bd95c178c431e2	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] 360d4cca6ba340289998387421e565fc	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] b101bb459f9b40ee94ab7ec173369af6	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] 30ac27ffa74e461ab644d30b6ebcaa91	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] 01125b2321da44edbf1240cada63c3db	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] 2c63e7ca75e94228aa335e3f40c6906e	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] b3ce664035d34d27a39f2a1d32fae4f7	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] ed81a6a59ed044a08a4f58c0112789aa	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] fdc271edfd1649ff932655874676aa05	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] c06ecd965ac14c68afb2bd6452ba48c6	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] ea984d184e444f1d9226f7bef96e44e9	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] 9b133830d552491e8d0b3b25a0eb6942	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] 19fe76f0e57f44b7bda3b165a6467248	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] 5307b61637d94f958dbcec01962325dd	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] 0735bc30ee6447a1b8aaad2eb0ab2b20	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] 997eea56287544839a2923edcbf9659d	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] 3ee37d4143aa44fa82f05ac33e2ccc77	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] e75138e3ab01466fb3058527f82c362b	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] 7f5eb887591742ad901837f22082f894	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] 0695c82a43b74419898ae9836187e121	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] a24c0ae218ba4a73b1d20ca88760dffe	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] 0ff5f3783b3b43f8846695e6a698ebe2	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] 4e5d24aeb90a4acf9fe57fecb8b1f9a0	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] bf1ce830b5564655a544af7a63443130	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] 0fda70b9081c46f3b4645e0eeddcb6cf	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] 5d3b70989a2747e7849b4b7475da736d	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] b6b80f8b81844eb3b154580b1abdb20b	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] 272937111fd84cb09ce277e6aa7459bc	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] b0fa69e3db47416eb6fcfe72eff462fb	 200 0ms GET /
-[38;5;160mERROR[0m [04:11:43] handler error (correlation=cd765d5d3bd94433a900389df93f64e3): error.UnexpectedNull
-[38;5;6m INFO[0m [04:11:43] cd765d5d3bd94433a900389df93f64e3	 500 188ms GET /users
-[38;5;6m INFO[0m [04:11:43] 2a64de3b6cbd4cc197ac9b51b24400ef	 200 0ms GET /
-[38;5;160mERROR[0m [04:11:43] handler error (correlation=da0223430cf4416f964243e021cf5bc3): error.UnexpectedNull
-[38;5;6m INFO[0m [04:11:43] da0223430cf4416f964243e021cf5bc3	 500 142ms GET /users
-[38;5;6m INFO[0m [04:11:43] 815c36826fcd4c78921114cd4fab7820	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] 39260012a21b433eb57e773c350c5a91	 200 0ms GET /
-[38;5;6m INFO[0m [04:11:43] d357c5af9b3f4260982967e0f9ab2e3d	 200 0ms GET /
-[38;5;160mERROR[0m [04:11:43] handler error (correlation=7d57a894764c4c4b9f9bc2e7880c8979): error.UnexpectedNull
-[38;5;6m INFO[0m [04:11:43] 7d57a894764c4c4b9f9bc2e7880c8979	 500 140ms GET /users
-[38;5;160mERROR[0m [04:11:43] handler error (correlation=8611c982b7164e7b9b8b05d488cae385): error.UnexpectedNull
-[38;5;6m INFO[0m [04:11:43] 8611c982b7164e7b9b8b05d488cae385	 500 142ms GET /users
-[38;5;6m INFO[0m [04:11:43] 630010288a764780b400789ba6b3987d	 200 0ms GET /
-[38;5;160mERROR[0m [04:11:43] handler error (correlation=71678300bd2b4742ae0fe319f8a8d151): error.UnexpectedNull
-[38;5;6m INFO[0m [04:11:43] 71678300bd2b4742ae0fe319f8a8d151	 500 141ms GET /users
-[38;5;6m INFO[0m [04:11:44] server shutting down
+[38;5;6m INFO[0m [08:12:43] 0bba916ef7e9406ead8d1f60e19c7472	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] 5b489de3ad6a44639b268c6fb74ebb9a	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] fbbce5bf8539461d8c53cd2434535e75	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] 93c137b8cb3f4a5f8c69b6f302be8d41	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] 69c45857cd3740fab8879644521cdbb7	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] a4825a8c11584c77b6e9b2b45cd75272	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] 99a227380d80495cb8a59a40de1a9a91	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] 2bd2c5c4cc954af485f0575c8b3f7b95	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] af6630cd681f4e989e9873d84b9cc328	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] 176e68d90c204cb8b2beb4ac72bb65a1	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] d83331d0a4874b44b2d7a8dc918c3c03	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] fd3d81940ad14616996b791b3d5619c2	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] 9bc3eb3741414b6eac3ef0c3e065863d	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] 1a7c02c2abc341bb8415f7b716d1d9f7	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] b618146f26644c2e88c428c3b358c4b8	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] cd05a93b76104e73a55ccd8577317464	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] b2088e0c57a24b2a932182aabf677fa6	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] e638a5d6325d464f95a2d9ea0a4a8def	 200 0ms GET /
+[38;5;160mERROR[0m [08:12:43] handler error (correlation=3091ddc99bc1438b8d826b3d3396fb9f): error.UnexpectedNull
+[38;5;6m INFO[0m [08:12:43] 70a4459665e84ec781b4ef42f55eb5cd	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] 3091ddc99bc1438b8d826b3d3396fb9f	 500 143ms GET /users
+[38;5;6m INFO[0m [08:12:43] ac66d28d57544d7bb03a1c23242bfede	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] 7a4c4d74e801482fb1e08f521dcd0435	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] 40df0a58735d429bb6bc4570e5261614	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] 69821831713e4245838271bede461052	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] ad998c71492a4bd2b86c69b783c39b7b	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] 4ed2cd7e758c42a9a2e1842d71e7963f	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] c8a50d8c4be045ccbfecd532a54f3437	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] 229a83ddd7ff4b39a860043ec6aeea8d	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] b17d424dd3e849c49b06dd13b4ad242d	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] 20561205c2f2401e89c84a98e119699b	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] 3502665e4b8b45d1b9fd11104b8fb187	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] d7d96ac2344a46caa96dc836b87b0511	 200 0ms GET /
+[38;5;160mERROR[0m [08:12:43] handler error (correlation=4f3d3825885945c59cc9d7c682b67c7c): error.UnexpectedNull
+[38;5;160mERROR[0m [08:12:43] handler error (correlation=6d291545752c48abbd8fae837fd8cea7): error.UnexpectedNull
+[38;5;6m INFO[0m [08:12:43] 4f3d3825885945c59cc9d7c682b67c7c	 500 142ms GET /users
+[38;5;6m INFO[0m [08:12:43] 6d291545752c48abbd8fae837fd8cea7	 500 142ms GET /users
+[38;5;6m INFO[0m [08:12:43] f991a028a2444d258fecc127ca39f64b	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:43] 33e100c1d39a42dfbb2f068b5ccec145	 200 0ms GET /
+[38;5;160mERROR[0m [08:12:43] handler error (correlation=4642824bd6864a44b9d04c1ffd01f6b0): error.UnexpectedNull
+[38;5;6m INFO[0m [08:12:43] 4642824bd6864a44b9d04c1ffd01f6b0	 500 141ms GET /users
+[38;5;6m INFO[0m [08:12:43] 089aefa13e0a49ad8c6c3c46c3620fcc	 200 0ms GET /
+[38;5;160mERROR[0m [08:12:43] handler error (correlation=d4b8fe5ad9a743c3807476afea1dbbb2): error.UnexpectedNull
+[38;5;6m INFO[0m [08:12:43] d4b8fe5ad9a743c3807476afea1dbbb2	 500 141ms GET /users
+[38;5;6m INFO[0m [08:12:43] 1e862192a6a046d5a821e68fbb934c08	 200 0ms GET /
+[38;5;160mERROR[0m [08:12:43] handler error (correlation=9e24e68149b74f35bedcf6c50b09dc09): error.UnexpectedNull
+[38;5;6m INFO[0m [08:12:43] 9e24e68149b74f35bedcf6c50b09dc09	 500 141ms GET /users
+[38;5;6m INFO[0m [08:12:43] 8b060de7fb4c48f1b31a8e6ff3fa4974	 200 0ms GET /
+[38;5;6m INFO[0m [08:12:44] server shutting down
 received shutdown signalreceived shutdown signalreceived shutdown signal
