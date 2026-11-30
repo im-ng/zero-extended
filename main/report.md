@@ -1,6 +1,6 @@
 # zero-soak report (gate)
 
-generated: 2026-11-30 14:18:59 UTC · build: 49
+generated: 2026-11-30 14:37:45 UTC · build: 50
 framework: zero @ main (32b23ab6) · https://gitea.pi/ng/zero.git
 
 **MISSING** — 18 services, 0 pass, 0 fail, 18 missing.
