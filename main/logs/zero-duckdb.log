@@ -1,102 +1,102 @@
-[38;5;6m INFO[0m [08:02:09] Loaded config from file: ./configs/.env
-[38;5;6m INFO[0m [08:02:09] config loaded from: ./configs/.env
-[38;5;8mDEBUG[0m [08:02:09] redis is disabled, as redis host is not provided.
-[38;5;8mDEBUG[0m [08:02:09] file store is disabled, as FILE_STORE_ROOT is not provided.
-[38;5;8mDEBUG[0m [08:02:09] sqlite is disabled, as sqlite path is not provided.
-[38;5;6m INFO[0m [08:02:09] connected to duckdb at '/drone/src/zero/examples/zero-duckdb/data/app.db'
-[38;5;8mDEBUG[0m [08:02:09] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
-[38;5;8mDEBUG[0m [08:02:09] time-series is disabled, as INFLUXDB_URL is not provided.
-[38;5;8mDEBUG[0m [08:02:09] opentsdb is disabled, as OPENTSDB_URL is not provided.
-[38;5;8mDEBUG[0m [08:02:09] search is disabled, as SOLR_URL is not provided.
-[38;5;8mDEBUG[0m [08:02:09] nosql is disabled, as CONTACT_POINTS are not provided.
-[38;5;8mDEBUG[0m [08:02:09] arangodb is disabled, as ARANGO_HOST is not provided.
-[38;5;8mDEBUG[0m [08:02:09] graph is disabled, as DGRAPH_URL is not provided.
-[38;5;8mDEBUG[0m [08:02:09] pubsub is disabled, as pubsub mode is not provided.
-[38;5;6m INFO[0m [08:02:09] container is created
-[38;5;6m INFO[0m [08:02:09] zero-duckdb app pid 2614
-[38;5;6m INFO[0m [08:02:09] no authentication mode found and disabled.
-[38;5;6m INFO[0m [08:02:09] migration table created
-[38;5;6m INFO[0m [08:02:09] 1790401496: migration completed  
-[38;5;6m INFO[0m [08:02:09] registered static files from directory ./static
-[38;5;8mDEBUG[0m [08:02:09] metrics server is initialized
-[38;5;8mDEBUG[0m [08:02:09] metrics server started
-[38;5;6m INFO[0m [08:02:09] Starting server on port: 8083
-[38;5;6m INFO[0m [08:02:10] a4194c09a6dd497e9ef613f86b1f97de	 200 0ms GET /.well-known/health
-[38;5;6m INFO[0m [08:02:10] b3bf0846bc4747b2ae98be6808d04d98	 200 2ms GET /users
-[38;5;6m INFO[0m [08:02:10] c1e77dd325d74e0b80406e65d2378955	 200 3ms GET /users
-[38;5;6m INFO[0m [08:02:10] 39dc2021804341b98ce0c68de18ba720	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:10] 5b9b6528960c46389ef1ce55102287f9	 200 7ms GET /users
-[38;5;6m INFO[0m [08:02:10] d3a58e424f6b4f439a7f61a3f5586e75	 200 7ms GET /users
-[38;5;6m INFO[0m [08:02:10] ec4b3dcb5c084d07b5bb279867075a94	 200 7ms GET /users
-[38;5;6m INFO[0m [08:02:10] b14c45ea88de43b58f7fed98535c0cbf	 200 8ms GET /users
-[38;5;6m INFO[0m [08:02:10] 7d1798d6ef534042a1e6d377af641654	 200 7ms GET /users
-[38;5;6m INFO[0m [08:02:10] 0bc58e495bdf43dfb9a53bbdda2f7387	 200 8ms GET /users
-[38;5;6m INFO[0m [08:02:10] 381b7cf2ef3549d18a9d3e0577652132	 200 7ms GET /users
-[38;5;6m INFO[0m [08:02:10] 7563ada5ba544e14a8cee55be857b89a	 200 7ms GET /users
-[38;5;6m INFO[0m [08:02:10] 4472f2a62cd14b69bdce80f413be26e9	 200 7ms GET /users
-[38;5;6m INFO[0m [08:02:10] 4cf86d4341e84d788d7140157f6e5dd7	 200 7ms GET /users
-[38;5;6m INFO[0m [08:02:10] bb1567c3822a462c984468fb87eaa205	 200 6ms GET /users
-[38;5;6m INFO[0m [08:02:10] 47568dfa1f6d4c6686099c83a36b8094	 200 6ms GET /users
-[38;5;6m INFO[0m [08:02:10] dd394ce7cc5d4198b9b486f281344654	 200 6ms GET /users
-[38;5;6m INFO[0m [08:02:10] 509b5aaa54d548fb9c69c74851c93749	 200 5ms GET /users
-[38;5;6m INFO[0m [08:02:10] e51dcf1c941f427ebe8e97e5eb0d6f4a	 200 5ms GET /users
-[38;5;6m INFO[0m [08:02:10] 8a959e1944d7443eae480f9132d9ee34	 200 6ms GET /users
-[38;5;6m INFO[0m [08:02:10] 73b0a3699033440ca9bcf40bdb1686ef	 200 5ms GET /users
-[38;5;6m INFO[0m [08:02:10] f6c564e51d134404bc471cc1287d0210	 200 5ms GET /users
-[38;5;6m INFO[0m [08:02:10] 8f141249858741d0a54ce3cd4006956b	 200 5ms GET /users
-[38;5;6m INFO[0m [08:02:10] 243368262327435a9cd028cdc292e01d	 200 6ms GET /users
-[38;5;6m INFO[0m [08:02:10] ace637ee0b4244e4bfd56be21b0cc723	 200 5ms GET /users
-[38;5;6m INFO[0m [08:02:10] de9d9a7388f2465cb98dcf6caa4a991c	 200 7ms GET /users
-[38;5;6m INFO[0m [08:02:10] f7aafdbf368f4e5ca473a66de06d279d	 200 6ms GET /users
-... [13994 lines of load/request noise omitted] ...
+[38;5;6m INFO[0m [08:55:37] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [08:55:37] config loaded from: ./configs/.env
+[38;5;8mDEBUG[0m [08:55:37] redis is disabled, as redis host is not provided.
+[38;5;8mDEBUG[0m [08:55:37] file store is disabled, as FILE_STORE_ROOT is not provided.
+[38;5;8mDEBUG[0m [08:55:37] sqlite is disabled, as sqlite path is not provided.
+[38;5;6m INFO[0m [08:55:37] connected to duckdb at '/drone/src/zero/examples/zero-duckdb/data/app.db'
+[38;5;8mDEBUG[0m [08:55:37] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [08:55:37] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [08:55:37] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [08:55:37] search is disabled, as SOLR_URL is not provided.
+[38;5;8mDEBUG[0m [08:55:37] nosql is disabled, as CONTACT_POINTS are not provided.
+[38;5;8mDEBUG[0m [08:55:37] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [08:55:37] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [08:55:37] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [08:55:37] container is created
+[38;5;6m INFO[0m [08:55:37] zero-duckdb app pid 2602
+[38;5;6m INFO[0m [08:55:37] no authentication mode found and disabled.
+[38;5;6m INFO[0m [08:55:37] migration table created
+[38;5;6m INFO[0m [08:55:37] 1790401496: migration completed  
+[38;5;6m INFO[0m [08:55:37] registered static files from directory ./static
+[38;5;8mDEBUG[0m [08:55:37] metrics server is initialized
+[38;5;8mDEBUG[0m [08:55:37] metrics server started
+[38;5;6m INFO[0m [08:55:37] Starting server on port: 8083
+[38;5;6m INFO[0m [08:55:38] 19770640c0014a5792756fa2a457c76b	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [08:55:38] 4ac9f18b97344392b8248bc9d75583e2	 200 2ms GET /users
+[38;5;6m INFO[0m [08:55:38] 5b5ed5dd67834431862e928c5b9cec25	 200 3ms GET /users
+[38;5;6m INFO[0m [08:55:38] 56ff77081d3c4dc3aa3ccebb496850e1	 200 3ms GET /users
+[38;5;6m INFO[0m [08:55:38] e6918e7539c545a1bd403361e88a135c	 200 5ms GET /users
+[38;5;6m INFO[0m [08:55:38] e9f4515cea5a4889a5ebf7a8622067d9	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:38] c2adcf30348c4e46a5a51649ad99612f	 200 5ms GET /users
+[38;5;6m INFO[0m [08:55:38] e4fcdb3fbdf14ecab74c5b29481f39a2	 200 6ms GET /users
+[38;5;6m INFO[0m [08:55:38] 69a582c1b989464288f3e229a93b4e6d	 200 6ms GET /users
+[38;5;6m INFO[0m [08:55:38] 1a5901d99ed74a8e82f1dbfc4bf492ca	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:38] d837408b240844d4917281ef0e896983	 200 5ms GET /users
+[38;5;6m INFO[0m [08:55:38] 0ac42acc63d443fc8f3f5820e942af6e	 200 6ms GET /users
+[38;5;6m INFO[0m [08:55:38] 7bd338f7ff394e94a9015d746d906dac	 200 6ms GET /users
+[38;5;6m INFO[0m [08:55:38] 372cc2cc9bf349e7be4edd475c502330	 200 6ms GET /users
+[38;5;6m INFO[0m [08:55:38] 01f56eacfc2a4b62acc30cfdf4295d7e	 200 6ms GET /users
+[38;5;6m INFO[0m [08:55:38] 9af0597c74a2455e85c44f6feac6287b	 200 6ms GET /users
+[38;5;6m INFO[0m [08:55:38] cbb3a780af644fb3a0eadf99c68a5eea	 200 7ms GET /users
+[38;5;6m INFO[0m [08:55:38] 1ceac37360504b438cc46b7fbbe89fdc	 200 7ms GET /users
+[38;5;6m INFO[0m [08:55:38] 7a336972decf4eb69da32fb391d07cab	 200 6ms GET /users
+[38;5;6m INFO[0m [08:55:38] 47d143e462094293a4f74bd31d7484a5	 200 6ms GET /users
+[38;5;6m INFO[0m [08:55:38] 1c091dddd5a5405b8924231c6ef62373	 200 6ms GET /users
+[38;5;6m INFO[0m [08:55:38] 2c885f0d0e1a4f5ea2f917146f00cc81	 200 6ms GET /users
+[38;5;6m INFO[0m [08:55:38] ae5e3c9cf37e4ea5a2c0971616d79b0c	 200 8ms GET /users
+[38;5;6m INFO[0m [08:55:38] 8c271071116841f7b9e3e7f05b054825	 200 8ms GET /users
+[38;5;6m INFO[0m [08:55:38] d610b43af6234d12a88285ca92ba55e4	 200 9ms GET /users
+[38;5;6m INFO[0m [08:55:38] 5c3a2e7c154447abbf3c6f6228760878	 200 8ms GET /users
+[38;5;6m INFO[0m [08:55:38] 45efdd6f3cf4473c8e5967d9d54a6e64	 200 8ms GET /users
+... [13345 lines of load/request noise omitted] ...
 ...
-[38;5;6m INFO[0m [08:02:25] 32e19fc6ff1c4c6787b7686fefbfffba	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 19d3a70cfe144b4594bad84fbb49697b	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] a03ef5ebc6c64e299dd6c0e093191d2e	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] b1bd291c70be4ac49a8173d6ba059591	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] eb9962540ce94ab4acd6d43b89907447	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 37b266b0e6ad45d3be0ebdd166530c57	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] df8403eb4efc48f8a1fd981b3e157371	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 14aac164a1f5423bbfe0d33c5bf90d6e	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] a184eda9a3e04251897a85d62321b5d7	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 793034072b4442299ba34f55a2e2d325	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 561d26a5add24aa08ebb6af067c0cc9b	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 53afeb285dc64c3aa6de9aef14e5b610	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 281996f10f3143eaad76da29f1b503ae	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 634174a108d84134a20641c88f609687	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 6a51a2e625474aea920fb0cbdde3b68f	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 41430c3e309e447db5b766c70527f256	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] d45c5194cd9242acb052e98fc246189c	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] b07fff9cbadf4b23b09cc08c465f8f46	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 004d05721c004e329707f1cd0fdfdfc0	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 9a06a61746b44285923577ee5c6c6bbc	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 53b551d00de0495a97533b9335cc54b2	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 194874c5bf6745b3bc322487e8085a32	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 84abce89e4554ae3828d15702aa3d9f0	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 075cad20947f497181c1e90e97ad668d	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 1fe191baf03f4128b3af11cf55700845	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 3b2621ba798e417bb74bf7e86c0f2816	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 6a77498a9cb44ef88c7f49e476dab91f	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] a4e02a107a584ec39d6d62dabe8d1a59	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 3496ec1e731c4b86930e42daf9c3d392	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] d019af712db2442696acab9e50f5fc17	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 7af4b9be98184cb3b3d942fc46d78c14	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 1fb16d084d0241a5ad5cfb7f8d080009	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] cbe022c1a7184244812572f266345c7e	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] b729a90da6bf44f2bc437e23f27a294f	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 4b1d12b5c5b34bfc9dd04be2698d5354	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 7411e8e0306941f6a4d3bc3f4732cc4d	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] e90e6f1565044ccfbd5355dbe1f453ae	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 89b61f4df1374b2da78e84eb969eddf1	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 3a1f75f42d1344d68bd7d3c376d0d16e	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 3eef109b158d465ab054d8a3308d9b4e	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 1a3202c7de3f4c469c2e4c0f311abf72	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 56b5073b7741468f95c424fd6e87aa6c	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 48255a218e2446138c6ec61cd5d58ea1	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] b11718bcd9114a9983eb11cc1a92bd4c	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 69d7b0e670124553819d7b028e56aa77	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] c7ac2337c86d44bfb4b388d4561b35da	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] 052abac22f114a05ace53c5e9f42db43	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:25] a7bca7ebf8894d6fbb762c1faf7bbdaf	 200 4ms GET /users
-[38;5;6m INFO[0m [08:02:26] server shutting down
+[38;5;6m INFO[0m [08:55:53] 7bb6f65e580f4e899e25dbb934cb1608	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 018787acee8248e49930a377ee5e391c	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 74b7c67b552e42bc9925946bb91bdad7	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 24ea8f078e1a4dcb9fe09a71f36442c3	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 431708ce44da496db34d93aede1262ea	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 5f4691ce01614b948f7b3bb53327cdf4	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] f6a6350859c647658fd2b78502f7d8a3	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 15e7ea0113ef499ab47b8119c4b6888e	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 5d95de4f9c83447cbc2fd8773a156665	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] ea8cb5dfb4354311b6eea159cd70fb6c	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] a93d672eb11e45af9014ead8cb9a9bc2	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] e6f85a1a6c574583a9935c696e67da79	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 75d809b952e442609c5928d086ef3c2b	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] ba2d2dd614fc4c52b3a8a215a7cf61a4	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 7e407c5063e44879be339096140b3f66	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] f8edf1bffb2a4a7da6f0849e73608e1d	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] face95e5830347cc9ebac504c317d2f5	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 1f00bde5a3a34f5db350c839ad7fb9f9	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 931f541e1775439f88e1a082eace3900	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 06d5eddee78a4fc081de8032e4da9b47	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 3e1e84e4fb3c4ed4918bedba170a3654	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] f490fe38205043db81efe1a5202fff31	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] b02db30665064c3586619a7f7d3b4ece	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 82d1f56925f1402f9609a2d7edc88865	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] f58fc6d65dc244d3906bdca646f3daa1	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] db02871725e248b7b83b9c715b791780	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 0d6431314ba04cf385848de0b0fc42c2	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 185be71b674c494ca0746d92d50b70f5	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 410e25643bd241f8ac44974b8d7562ac	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 1f328eec654746c5b06845ab51ea9ddc	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 22a8fd17ab344957916569aa21335355	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 6ce9dd2df0604772845d3a1a187331af	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 31eeaac7dc4640949235059e66b04e7e	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 1b49dda6cb984a21ba380aa92587b97a	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 4f0fd69e130e403d9c16f0ea43ac7327	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 2bf4e73d4e7346a3bed51678f1e50f65	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 9cc1dc93dc6b43758c17edbcc802db78	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 62bbbd1c49df4915baa0199422b14d80	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 0f69de59599442d39c2d52d50f92af95	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 5273087dd5784204bfd69a146db03515	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] fab1354836874343bcfdc32a205b6105	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 2fcf31f04ac1456babe94b4eee0aa02c	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] b6cb6011a44a4daf881a077a49f09aa4	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] ea626c338e9e4365ad724faf720b0f5a	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] a8e6f0e92ebb45ef901ad52823dfcf65	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] d2b8150be3824fd59ec54ed44e0cbe71	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 9719d30de44941e5a08ab685c385cece	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:53] 3ad4a9ed3f264feb81da8fb9500b8c69	 200 4ms GET /users
+[38;5;6m INFO[0m [08:55:54] server shutting down
 received shutdown signalreceived shutdown signalreceived shutdown signal

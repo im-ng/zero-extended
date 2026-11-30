@@ -1,102 +1,102 @@
-[38;5;6m INFO[0m [08:14:03] Loaded config from file: ./configs/.env
-[38;5;6m INFO[0m [08:14:03] config overriden ./configs/.dev.env file not found.
-[38;5;6m INFO[0m [08:14:05] generating database connection string for postgres
-[38;5;6m INFO[0m [08:14:05] connected to postgres user to postgres database at '172.22.0.5:5432'
-[38;5;8mDEBUG[0m [08:14:05] redis is disabled, as redis host is not provided.
-[38;5;8mDEBUG[0m [08:14:05] file store is disabled, as FILE_STORE_ROOT is not provided.
-[38;5;8mDEBUG[0m [08:14:05] sqlite is disabled, as sqlite path is not provided.
-[38;5;8mDEBUG[0m [08:14:05] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
-[38;5;8mDEBUG[0m [08:14:05] time-series is disabled, as INFLUXDB_URL is not provided.
-[38;5;8mDEBUG[0m [08:14:05] opentsdb is disabled, as OPENTSDB_URL is not provided.
-[38;5;8mDEBUG[0m [08:14:05] search is disabled, as SOLR_URL is not provided.
-[38;5;8mDEBUG[0m [08:14:05] nosql is disabled, as CONTACT_POINTS are not provided.
-[38;5;8mDEBUG[0m [08:14:05] arangodb is disabled, as ARANGO_HOST is not provided.
-[38;5;8mDEBUG[0m [08:14:05] graph is disabled, as DGRAPH_URL is not provided.
-[38;5;8mDEBUG[0m [08:14:05] pubsub is disabled, as pubsub mode is not provided.
-[38;5;6m INFO[0m [08:14:05] container is created
-[38;5;6m INFO[0m [08:14:05] start app pid 10512
-[38;5;6m INFO[0m [08:14:05] no authentication mode found and disabled.
-[38;5;6m INFO[0m [08:14:05] migration table created
-[38;5;6m INFO[0m [08:14:05] 1760947300: migration completed  
-[38;5;6m INFO[0m [08:14:05] registered static files from directory ./static
-[38;5;8mDEBUG[0m [08:14:05] metrics server is initialized
-[38;5;8mDEBUG[0m [08:14:05] metrics server started
-[38;5;6m INFO[0m [08:14:05] Starting server on port: 8080
-[38;5;6m INFO[0m [08:14:05] 4d4e1f259c9e44fbb664c4dc71882758	 200 0ms GET /.well-known/health
-[38;5;6m INFO[0m [08:14:05] 8584d14f46454f2aab931dbf932aa369	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] 8fb0f36ef9f44c8c9c9718a23ca58805	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] fbc0a7531cff412ab423f64b78bc7f2a	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] 2a57d25483634cdd8f29704388c5b444	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] 131dcb6144dc483a9d4e1f6058a54c13	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] 42baf306c895487ba844195582dbeb3f	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] ab50f3c6f4814af09dc34b588c839e06	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] c9ec3092eadb4746a1b826a2bd1cfae5	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] c43fde12320b44258f30dacc4487933c	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] 79d600dc48ea4a40bc9cf3a0204a9216	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] bc62a8bcf9364c43a09b375b79c18dd9	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] ef84b49d64a448bf8298bdd3c9bbe19c	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] ce824d71c06e4b188c73d40c616ceb8b	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] 6d5a9d42a5c246fea70773bfac6f0569	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] bbf3a47cb35e433e814723e3522c3304	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] 0c405c127228464ea358ded80e5eb546	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] de35b33e712149f183ac826a90173b11	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] ed092e6dc08d499983f77e06839a6f51	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] 7b9382c757304f72a1d55d03b867e76b	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] bf68a79af4d7419c88b02289c0bf9b85	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] c14c198f52c147b0a1b982be6ddd8924	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] d43544fea3834e78ba6339ee6cdb421f	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] 9efdb08390a7460caba856a38b491b05	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] f8c20fa66d254e73b6c18d88b3b06d64	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:05] c106f3b4296f434a849873fb4020b959	 200 0ms GET /
-... [6143 lines of load/request noise omitted] ...
+[38;5;6m INFO[0m [09:06:43] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [09:06:43] config overriden ./configs/.dev.env file not found.
+[38;5;6m INFO[0m [09:06:43] generating database connection string for postgres
+[38;5;6m INFO[0m [09:06:43] connected to postgres user to postgres database at '172.22.0.5:5432'
+[38;5;8mDEBUG[0m [09:06:43] redis is disabled, as redis host is not provided.
+[38;5;8mDEBUG[0m [09:06:43] file store is disabled, as FILE_STORE_ROOT is not provided.
+[38;5;8mDEBUG[0m [09:06:43] sqlite is disabled, as sqlite path is not provided.
+[38;5;8mDEBUG[0m [09:06:43] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [09:06:43] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [09:06:43] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [09:06:43] search is disabled, as SOLR_URL is not provided.
+[38;5;8mDEBUG[0m [09:06:43] nosql is disabled, as CONTACT_POINTS are not provided.
+[38;5;8mDEBUG[0m [09:06:43] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [09:06:43] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [09:06:43] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [09:06:43] container is created
+[38;5;6m INFO[0m [09:06:43] start app pid 9986
+[38;5;6m INFO[0m [09:06:43] no authentication mode found and disabled.
+[38;5;6m INFO[0m [09:06:43] migration table created
+[38;5;6m INFO[0m [09:06:43] 1760947300: migration completed  
+[38;5;6m INFO[0m [09:06:43] registered static files from directory ./static
+[38;5;8mDEBUG[0m [09:06:43] metrics server is initialized
+[38;5;8mDEBUG[0m [09:06:43] metrics server started
+[38;5;6m INFO[0m [09:06:43] Starting server on port: 8080
+[38;5;6m INFO[0m [09:06:44] 78b7f88764ad42c4bf160be69493d1fc	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [09:06:44] 4e58ffaccd274078961dfacbdecd7cf5	 200 0ms GET /
+[38;5;6m INFO[0m [09:06:44] 6ed5d7a186c741df96b15fbe1589b79c	 200 0ms GET /
+[38;5;6m INFO[0m [09:06:44] 1abeb7dcd2af4a20a2ab4675591fab9b	 200 0ms GET /
+[38;5;6m INFO[0m [09:06:44] 9d53f33c55dc468a8f30cd63ccee618b	 200 0ms GET /
+[38;5;6m INFO[0m [09:06:44] 2868b1036f254be6941db9ca1d59bac1	 200 0ms GET /
+[38;5;6m INFO[0m [09:06:44] 0de28b85aa614e7c9b0912af4fd1bdbe	 200 1ms GET /users
+thread 10035 panic: reached unreachable code
+[38;5;6m INFO[0m [09:06:44] 88315ac20e22463a805c5807f2f6703e	 200 0ms GET /
+[38;5;6m INFO[0m [09:06:44] cba1bedd587c4729889fd20e54e4662c	 200 0ms GET /
+[38;5;6m INFO[0m [09:06:44] 73a1ab88ff0a4f2591f51095391028d6	 200 0ms GET /
+[38;5;6m INFO[0m [09:06:44] 1df496b1bc1c4ac883b5bdbb506048a6	 200 0ms GET /
+[38;5;6m INFO[0m [09:06:44] 8622c79d319349628b95497803603498	 200 0ms GET /
+[38;5;6m INFO[0m [09:06:44] 9f95a285ad4a46a68a0919a6bae8df47	 200 0ms GET /
+[38;5;6m INFO[0m [09:06:44] 0f44a6c271f44b26bf737fa972221af4	 200 0ms GET /
+[38;5;6m INFO[0m [09:06:44] 93cf111665d343c39e08e51258db11aa	 200 0ms GET /
+[38;5;6m INFO[0m [09:06:44] 3a960722225f4264befbc53a37fdf12a	 200 0ms GET /
+[38;5;6m INFO[0m [09:06:44] 68d263a2a4b04f86be91171dc81ab66c	 200 0ms GET /
+[38;5;6m INFO[0m [09:06:44] 28129e54b5cc43a9b575a725d200f647	 200 0ms GET /
+[38;5;6m INFO[0m [09:06:44] 18bf1fd269944859bde97b6f91c73074	 200 0ms GET /
+[38;5;6m INFO[0m [09:06:44] c50b788561504966a4584734c6e14b70	 200 0ms GET /
+[38;5;6m INFO[0m [09:06:44] 7bb1da6dea6c4fcc9838d7dcc0e0707e	 200 0ms GET /
+[38;5;6m INFO[0m [09:06:44] ef6f1f0976c946848e9c8fbabd704476	 200 0ms GET /
+[38;5;6m INFO[0m [09:06:44] c11e7bedfc424ae69627e6337d04782e	 200 0ms GET /
+[38;5;6m INFO[0m [09:06:44] ba1267a452e748cfa014e426da83b509	 200 0ms GET /
+[38;5;6m INFO[0m [09:06:44] be7a7a2b8a444db4a07713332b274f8e	 200 0ms GET /
+... [108 lines of load/request noise omitted] ...
 ...
-[38;5;6m INFO[0m [08:14:06] dd60f98e84b3411bb195c98fa8fdd899	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] dcefc0f672e24766af5e538632f5d907	 200 0ms GET /
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/httpz.zig:580:22: 0x1489698 in handleRequest (httpz.zig)
+            res.write() catch {
+                     ^
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/worker.zig:851:38: 0x1476a69 in processHTTPData (httpz.zig)
+            self.server.handleRequest(http_conn, thread_buf);
+                                     ^
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/worker.zig:843:58: 0x1475d52 in processData (httpz.zig)
                 .http => |http_conn| self.processHTTPData(now, conn, thread_buf, http_conn),
                                                          ^
-[38;5;6m INFO[0m [08:14:06] 655316e1852d40c586e39363e268b798	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] 6fcaa43484e54063be5a13a954e2c70b	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] acc009e9027a46dd9639d2a92cdcd020	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] 28ec5a3ea9904a3aa80d686f226f45c6	 200 0ms GET /
 /drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/thread_pool.zig:251:17: 0x14759ef in run (httpz.zig)
                 @call(.auto, F, full_args);
                 ^
-[38;5;6m INFO[0m [08:14:06] 0b680b3066e84d959facdbbb6cdb571c	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] ee1b36bf2ebc4c32ae981624b26c750c	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] 0b7a8cf2eab1420b98421f006fd862e3	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] 1e0b721916f54a2ea5988a1291147cea	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] d5ad3aeea85c4ae7930a5c0728e0d97e	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] 173310546c9c43508e6aadac056df57a	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] c2708afce9a34589963db252e0967c25	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] 00d8b51c48d74f0798e1d6f4904636ff	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] e94e0dae3932460d8c1d20f1f1b66c9b	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] 3e8fd03dc44e4ac09f1a0ffd65a52299	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] 8d1758b088864e608e9e1a5d94d7079e	 200 0ms GET /
-/opt/zig-x86_64-linux-0.17.0/lib/std/Thread.zig:422:13: 0x14756c5[38;5;6m INFO[0m [08:14:06] 8f3040b9313946c9a41bea499d28177a	 200 0ms GET /
- in callFn__func_1363 (std.zig)
-[38;5;6m INFO[0m [08:14:06] 9e5eaaf161084a3496ccf72c8bd17b0f	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] 0a4790e0e48f47e7827d76375ab4b182	 200 0ms GET /
+/opt/zig-x86_64-linux-0.17.0/lib/std/Thread.zig:422:13: 0x14756c5 in callFn__func_1363 (std.zig)
             @call(.auto, f, args);
-            ^[38;5;6m INFO[0m [08:14:06] 40bf31b334d2461387a2c69b8ddecf00	 200 0ms GET /
-
-[38;5;6m INFO[0m [08:14:06] 769d1fbfb95f43e9a0a6c205821ef60a	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] bf8cdfc7dd1347b5860c6efa2507b433	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] c4a2549f06c243058413f324f94815b1	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] 64613d5bbac0406a92a3871df144d3ed	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] 0b9a8868dbb041e38e59bdaeaffeedb8	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] 40b4f8b880b14032ae59ff3c303bf9ac	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] 752ff5bcdc544fa9b32b657d23535aae	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] 677a0a0daaf34cdeb03ad26c66a79937	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] cc60f5ccb8bb485eb95e0f98aea52fd8	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] 7d6c455aab244b79b431d1789dc8e6b9	 200 0ms GET /
+            ^
 /opt/zig-x86_64-linux-0.17.0/lib/std/Thread.zig:753:30: 0x1475369 in entryFn (std.zig)
-[38;5;6m INFO[0m [08:14:06] a9ccfc10fb344a36a40ebaf8bad1ea08	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] a7d4afc570214ce58484b431b265a987	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] 944f86eaf6ec4c6e8c07193e52a91ae4	 200 0ms GET /
-[38;5;6m INFO[0m [08:14:06] d1c9a8033cfb4f1088c5aa61428be566	 200 0ms GET /
                 return callFn(f, args_ptr.*);
                              ^
-???:?:?: 0x7f4f19a358ba in ??? (/lib/x86_64-linux-gnu/libc.so.6)
-[38;5;6m INFO[0m [08:14:06] 86bd8f3ca1ab49d4a33276e0a4de600a	 200 0ms GET /
-???:?:?: 0x[38;5;6m INFO[0m [08:14:06] 486ca66c23a445c3ae94c86a4b208cd6	 200 0ms GET /
-7f4f19ab3537 in ??? (/lib/x86_64-linux-gnu/libc.so.6)
+???:?:?: 0x7f06dc71b8ba in ??? (/lib/x86_64-linux-gnu/libc.so.6)
+???:?:?: 0x7f06dc799537 in ??? (/lib/x86_64-linux-gnu/libc.so.6)
+thread 10044 panic: reached unreachable code
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/posix.zig:607:23: 0x148dbc3 in writev (httpz.zig)
+            .FAULT => unreachable,
+                      ^
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/worker.zig:1848:33: 0x148784d in writeAllIOVec (httpz.zig)
+            var n = posix.writev(socket, vec[i..]) catch |err| switch (err) {
+                                ^
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/response.zig:211:34: 0x1488049 in write (httpz.zig)
+        return conn.writeAllIOVec(&vec);
+                                 ^
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/httpz.zig:580:22: 0x1489698 in handleRequest (httpz.zig)
+            res.write() catch {
+                     ^
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/worker.zig:851:38: 0x1476a69 in processHTTPData (httpz.zig)
+            self.server.handleRequest(http_conn, thread_buf);
+                                     ^
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/worker.zig:843:58: 0x1475d52 in processData (httpz.zig)
+                .http => |http_conn| self.processHTTPData(now, conn, thread_buf, http_conn),
+                                                         ^
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/thread_pool.zig:251:17: 0x14759ef in run (httpz.zig)
+                @call(.auto, F, full_args);
+                ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/Thread.zig:422:13: 0x14756c5 in callFn__func_1363 (std.zig)
+            @call(.auto, f, args);
+            ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/Thread.zig:753:30: 0x1475369 in entryFn (std.zig)
+                return callFn(f, args_ptr.*);
+                             ^
+???:?:?: 0x7f06dc71b8ba in ??? (/lib/x86_64-linux-gnu/libc.so.6)
+???:?:?: 0x7f06dc799537 in ??? (/lib/x86_64-linux-gnu/libc.so.6)
