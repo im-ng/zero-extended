@@ -1,0 +1,102 @@
+[38;5;6m INFO[0m [12:59:20] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [12:59:20] config loaded from: ./configs/.dev.env
+[38;5;6m INFO[0m [12:59:22] generating database connection string for postgres
+[38;5;6m INFO[0m [12:59:22] connected to postgres user to postgres database at '172.22.0.8:5432'
+[38;5;8mDEBUG[0m [12:59:22] redis is disabled, as redis host is not provided.
+[38;5;6m INFO[0m [12:59:22] connected to local file store
+[38;5;8mDEBUG[0m [12:59:22] sqlite is disabled, as sqlite path is not provided.
+[38;5;8mDEBUG[0m [12:59:22] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [12:59:22] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [12:59:22] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [12:59:22] search is disabled, as SOLR_URL is not provided.
+[38;5;8mDEBUG[0m [12:59:22] nosql is disabled, as CONTACT_POINTS are not provided.
+[38;5;8mDEBUG[0m [12:59:22] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [12:59:22] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [12:59:22] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [12:59:22] container is created
+[38;5;6m INFO[0m [12:59:22] basic-overriden app pid 7778
+[38;5;6m INFO[0m [12:59:22] no authentication mode found and disabled.
+[38;5;6m INFO[0m [12:59:22] registered static files from directory ./static
+[38;5;8mDEBUG[0m [12:59:22] metrics server is initialized
+[38;5;8mDEBUG[0m [12:59:22] metrics server started
+[38;5;6m INFO[0m [12:59:22] Starting server on port: 8080
+[38;5;6m INFO[0m [12:59:22] bd8b1fe1ef2a4b33b0554df53a69b58a	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [12:59:22] debug message
+[38;5;6m INFO[0m [12:59:22] 691fb52277ad436196a98104bb4847d7	 200 0ms GET /
+[38;5;6m INFO[0m [12:59:22] debug message
+[38;5;6m INFO[0m [12:59:22] 2c9a285d36714511a4cb143dcec70df4	 200 0ms GET /
+[38;5;6m INFO[0m [12:59:22] debug message
+[38;5;6m INFO[0m [12:59:22] 7489bcc26fb542ed8953a24a6ed97b18	 200 0ms GET /
+[38;5;6m INFO[0m [12:59:22] debug message
+[38;5;6m INFO[0m [12:59:22] 4fad566e207d47aaabbddb8cc0dee7b5	 200 0ms GET /
+[38;5;6m INFO[0m [12:59:22] debug message
+[38;5;6m INFO[0m [12:59:22] 15bf35e33c5847a296929174356aa706	 200 0ms GET /
+[38;5;6m INFO[0m [12:59:22] debug message
+[38;5;6m INFO[0m [12:59:22] 19f2c87e62374ce09f229b806c6bc702	 200 0ms GET /
+[38;5;6m INFO[0m [12:59:22] debug message
+[38;5;6m INFO[0m [12:59:22] 914fc9b671bf4178bf9b6099b20825e6	 200 0ms GET /
+[38;5;6m INFO[0m [12:59:22] debug message
+[38;5;6m INFO[0m [12:59:22] 1a9d957ce39841dabdec8d902094dbe5	 200 0ms GET /
+[38;5;6m INFO[0m [12:59:22] debug message
+[38;5;6m INFO[0m [12:59:22] 9825f4a4a0d44ff58e5d1388466da754	 200 0ms GET /
+[38;5;6m INFO[0m [12:59:22] debug message
+[38;5;6m INFO[0m [12:59:22] bd1e5ed83da44bb5a5b946419578513b	 200 0ms GET /
+[38;5;6m INFO[0m [12:59:22] debug message
+[38;5;6m INFO[0m [12:59:22] 0193644a4d384602a283660dfda5672f	 200 0ms GET /
+[38;5;6m INFO[0m [12:59:22] debug message
+[38;5;6m INFO[0m [12:59:22] b093444f81f34ecb96af92888e211d4b	 200 0ms GET /
+[38;5;6m INFO[0m [12:59:22] debug message
+[38;5;6m INFO[0m [12:59:22] 2e01b9502d634705a0c486fcb4a1775f	 200 0ms GET /
+[38;5;6m INFO[0m [12:59:22] debug message
+... [5201 lines of load/request noise omitted] ...
+...
+[38;5;6m INFO[0m [12:59:36] da3b932b510644d7a4f4abe731ee75b5	 200 0ms GET /json
+[38;5;6m INFO[0m [12:59:36] c63a42274e364f72917313d389a20d51	 500 0ms GET /db
+[38;5;6m INFO[0m [12:59:36] 1f5090940d8748759193bbc28280d99a	 200 0ms GET /json
+[38;5;6m INFO[0m [12:59:36] 71640a093b384ace93e6f01ed285b837	 200 0ms GET /json
+[38;5;6m INFO[0m [12:59:36] 776f5235db094d439f0a1742b3e858a1	 200 0ms GET /json
+[38;5;6m INFO[0m [12:59:36] f015d2ba9ff042c8a59384b4cb14a179	 200 0ms GET /json
+[38;5;160mERROR[0m [12:59:36] handler error (correlation=14a39ea26127468188be6500aebbadb7): error.InvalidType
+[38;5;6m INFO[0m [12:59:36] 14a39ea26127468188be6500aebbadb7	 500 1ms GET /db
+[38;5;160mERROR[0m [12:59:36] handler error (correlation=bf91793c78cf478aa4b983bb12b7ccf8): error.InvalidType
+[38;5;6m INFO[0m [12:59:36] b11ca9736d074f50a5665ef982303af3	 200 0ms GET /json
+[38;5;6m INFO[0m [12:59:36] bf91793c78cf478aa4b983bb12b7ccf8	 500 0ms GET /db
+[38;5;160mERROR[0m [12:59:36] handler error (correlation=f8b9ea0e7fe149768a53befe092fb316): error.InvalidType
+[38;5;6m INFO[0m [12:59:36] f8b9ea0e7fe149768a53befe092fb316	 500 1ms GET /db
+[38;5;6m INFO[0m [12:59:36] 844d70e5559040a7a0de7ef9858f1d7c	 200 0ms GET /json
+[38;5;160mERROR[0m [12:59:36] handler error (correlation=8599ea96029f48238c2200f31e2f38cc): error.InvalidType
+[38;5;6m INFO[0m [12:59:36] 8599ea96029f48238c2200f31e2f38cc	 500 1ms GET /db
+[38;5;160mERROR[0m [12:59:36] handler error (correlation=d6aa5d628eb3476e89114eb2c33ec18e): error.InvalidType
+[38;5;6m INFO[0m [12:59:36] d6aa5d628eb3476e89114eb2c33ec18e	 500 0ms GET /db
+[38;5;160mERROR[0m [12:59:36] handler error (correlation=07319ee0a2be4b3c832e415b5737cfc7): error.InvalidType
+[38;5;6m INFO[0m [12:59:36] 07319ee0a2be4b3c832e415b5737cfc7	 500 0ms GET /db
+[38;5;160mERROR[0m [12:59:36] handler error (correlation=0c2033ae3ff54dadb55f0322bceb0211): error.InvalidType
+[38;5;6m INFO[0m [12:59:36] 0c2033ae3ff54dadb55f0322bceb0211	 500 0ms GET /db
+[38;5;6m INFO[0m [12:59:36] a971adf4af254303bbf79c092d85468c	 200 0ms GET /json
+[38;5;160mERROR[0m [12:59:36] handler error (correlation=778077cfce57452587c9dfa099d94c12): error.InvalidType
+[38;5;6m INFO[0m [12:59:36] 778077cfce57452587c9dfa099d94c12	 500 0ms GET /db
+[38;5;6m INFO[0m [12:59:36] 3c761177f96447fe881c5ca9866b5b03	 200 0ms GET /json
+[38;5;160mERROR[0m [12:59:36] handler error (correlation=7cc51c64f3434291a60b6d5943098096): error.InvalidType
+[38;5;6m INFO[0m [12:59:36] 7cc51c64f3434291a60b6d5943098096	 500 0ms GET /db
+[38;5;6m INFO[0m [12:59:36] 7c6943e017484557b97251668dc4a46d	 200 0ms GET /json
+[38;5;160mERROR[0m [12:59:36] handler error (correlation=cd51e8bcfd32467ea3ae5f1a3246bdcb): error.InvalidType
+[38;5;6m INFO[0m [12:59:36] cd51e8bcfd32467ea3ae5f1a3246bdcb	 500 0ms GET /db
+[38;5;6m INFO[0m [12:59:36] eeb090937e694cc6b0df0673e7496e43	 200 0ms GET /json
+[38;5;160mERROR[0m [12:59:36] handler error (correlation=68d645ad7236483f88cdbe6bcb355944): error.InvalidType
+[38;5;6m INFO[0m [12:59:36] 68d645ad7236483f88cdbe6bcb355944	 500 0ms GET /db
+[38;5;160mERROR[0m [12:59:36] handler error (correlation=4a229150dcf54f1bafd608f08af59d37): error.InvalidType
+[38;5;6m INFO[0m [12:59:36] 4a229150dcf54f1bafd608f08af59d37	 500 0ms GET /db
+[38;5;160mERROR[0m [12:59:36] handler error (correlation=e00e47c41c3e47d58893e85c6e2d29e5): error.InvalidType
+[38;5;6m INFO[0m [12:59:36] e00e47c41c3e47d58893e85c6e2d29e5	 500 0ms GET /db
+[38;5;160mERROR[0m [12:59:36] handler error (correlation=296beab75bae4878a4be62803bbc9e8b): error.InvalidType
+[38;5;6m INFO[0m [12:59:36] 296beab75bae4878a4be62803bbc9e8b	 500 0ms GET /db
+[38;5;160mERROR[0m [12:59:36] handler error (correlation=ac382b234e044e6da61edf1039e355c3): error.InvalidType
+[38;5;6m INFO[0m [12:59:36] ac382b234e044e6da61edf1039e355c3	 500 0ms GET /db
+[38;5;6m INFO[0m [12:59:38] debug message
+[38;5;6m INFO[0m [12:59:38] 78809334f09a41ada8ce47b86dbd06b2	 200 0ms GET /
+[38;5;6m INFO[0m [12:59:41] 20acbbb5d6864447b9ca1cf3d20c6bb5	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [12:59:43] 9e2f765ef2e9436c809d5ca7ffd38ae2	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [12:59:43] debug message
+[38;5;6m INFO[0m [12:59:43] 4d460479f0c54c41a3902768fa4adfc5	 200 0ms GET /
+[38;5;6m INFO[0m [12:59:43] server shutting down
+received shutdown signalreceived shutdown signalreceived shutdown signal
