@@ -1,102 +1,102 @@
-[38;5;6m INFO[0m [13:01:11] Loaded config from file: ./configs/.env
-[38;5;6m INFO[0m [13:01:11] config loaded from: ./configs/.env
-[38;5;6m INFO[0m [13:01:11] vault: loaded secrets from http://vault:8200
-[38;5;6m INFO[0m [13:01:12] generating database connection string for postgres
-[38;5;6m INFO[0m [13:01:12] connected to postgres user to postgres database at 'postgres:5432'
-[38;5;6m INFO[0m [13:01:12] container is created
-[38;5;6m INFO[0m [13:01:12] NA app pid 9188
-[38;5;6m INFO[0m [13:01:12] no authentication mode found and disabled.
-[38;5;6m INFO[0m [13:01:12] migration table created
-[38;5;6m INFO[0m [13:01:12] registered static files from directory ./static
-[38;5;6m INFO[0m [13:01:12] Starting server on port: 8080
-[38;5;6m INFO[0m [13:01:13] 0aeea0ef342a472cb78d725773342e04	 200 0ms GET /.well-known/health
-[38;5;160mERROR[0m [13:01:13] handler error (correlation=7bdedd56cb294a908749239fe25c3aff): error.InvalidType
-[38;5;6m INFO[0m [13:01:13] 7bdedd56cb294a908749239fe25c3aff	 500 1ms GET /users
-[38;5;160mERROR[0m [13:01:13] handler error (correlation=64ad61d176114753bbfc469fca71ea8d): error.InvalidType
-[38;5;6m INFO[0m [13:01:13] 64ad61d176114753bbfc469fca71ea8d	 500 2ms GET /users
-[38;5;160mERROR[0m [13:01:13] handler error (correlation=8d94614c81204f428fa7c4177c40b608): error.InvalidType
-[38;5;6m INFO[0m [13:01:13] 8d94614c81204f428fa7c4177c40b608	 500 2ms GET /users
-[38;5;160mERROR[0m [13:01:13] handler error (correlation=b2ce9774d3ad45cc8905c1761efef956): error.InvalidType
-[38;5;6m INFO[0m [13:01:13] b2ce9774d3ad45cc8905c1761efef956	 500 2ms GET /users
-[38;5;160mERROR[0m [13:01:13] handler error (correlation=c443f51d0dec47ec90f31b5f9277c988): error.InvalidType
-[38;5;6m INFO[0m [13:01:13] c443f51d0dec47ec90f31b5f9277c988	 500 3ms GET /users
-[38;5;6m INFO[0m [13:01:13] 3e2170604fea454b959cc3c8faf8ae2f	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:13] 7d6e8e5ccbef4fe8aaffcd61bc6a63ab	 200 0ms GET /
-[38;5;160mERROR[0m [13:01:13] handler error (correlation=3df74dd46397491fbe5ba16712c2c60f): error.InvalidType
-[38;5;6m INFO[0m [13:01:13] 3df74dd46397491fbe5ba16712c2c60f	 500 3ms GET /users
-[38;5;6m INFO[0m [13:01:13] 726075474b2943559f42abc35dbca53c	 200 0ms GET /
-[38;5;160mERROR[0m [13:01:13] handler error (correlation=4082d4794dfd42919d304ae81e71b381): error.InvalidType
-[38;5;160mERROR[0m [13:01:13] handler error (correlation=59a26fa6b777433f811c14c4415b27cc): error.InvalidType
-[38;5;6m INFO[0m [13:01:13] 4082d4794dfd42919d304ae81e71b381	 500 2ms GET /users
-[38;5;6m INFO[0m [13:01:13] 59a26fa6b777433f811c14c4415b27cc	 500 2ms GET /users
-[38;5;160mERROR[0m [13:01:13] handler error (correlation=6c3c4fcb58504689829e971ab2508002): error.InvalidType
-[38;5;6m INFO[0m [13:01:13] 6c3c4fcb58504689829e971ab2508002	 500 3ms GET /users
-[38;5;160mERROR[0m [13:01:13] handler error (correlation=69fe1a2d83004188ac57cc12f81ae7b5): error.InvalidType
-[38;5;6m INFO[0m [13:01:13] 69fe1a2d83004188ac57cc12f81ae7b5	 500 3ms GET /users
-[38;5;6m INFO[0m [13:01:13] f49ecdf1d8784133a7ba40009e89b369	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:13] 7fa3ca58037145da965f9e3eb2fcedf4	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:13] 630cf82d42f84a7da205d580f7fa966f	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:13] 61a2f348752a4ea4aa10639d6fb49193	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:13] c6ad3f49726a47499cea9f4c982abaa2	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:13] 59465e1184e64ca4a1f243753f15d4e5	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:13] d609f75c6dfa41e094b5adc14ab585a2	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:13] 6e47c8cb46724faeb57a4b1cc2fe78d3	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:13] 03de9356019040228c8f87d0ba541d1c	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:13] 556ad6d2a22d4461a6b8394d3b2de210	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:13] 1e59df74070844cc8e1900a532f99314	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:13] de6cecbc1f304d7d90d795964d353275	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:13] e24ea25299b341739562ce8a48747402	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:13] 5f15f6643f134214af6cd22e11852698	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:13] c2cffd59806c4538b14c4207714c5a2f	 200 0ms GET /
-... [19736 lines of load/request noise omitted] ...
+[38;5;6m INFO[0m [13:34:46] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [13:34:46] config loaded from: ./configs/.env
+[38;5;6m INFO[0m [13:34:46] vault: loaded secrets from http://vault:8200
+[38;5;6m INFO[0m [13:34:48] generating database connection string for postgres
+[38;5;6m INFO[0m [13:34:48] connected to postgres user to postgres database at 'postgres:5432'
+[38;5;6m INFO[0m [13:34:48] container is created
+[38;5;6m INFO[0m [13:34:48] NA app pid 9171
+[38;5;6m INFO[0m [13:34:48] no authentication mode found and disabled.
+[38;5;6m INFO[0m [13:34:48] migration table created
+[38;5;6m INFO[0m [13:34:48] registered static files from directory ./static
+[38;5;6m INFO[0m [13:34:48] Starting server on port: 8080
+[38;5;6m INFO[0m [13:34:48] d4552af80588490db89b674a6cb32711	 200 0ms GET /.well-known/health
+[38;5;160mERROR[0m [13:34:48] handler error (correlation=13823330152a40c6a0e6be52872f5d23): error.InvalidType
+[38;5;6m INFO[0m [13:34:48] 13823330152a40c6a0e6be52872f5d23	 500 1ms GET /users
+[38;5;6m INFO[0m [13:34:48] 5a75a60b5b0b4341af5e20cbe03402fc	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] b47fe327022b4b09a7fe16f060e00da8	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] ef4adceab7ea41a1804b26025e558042	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] efad3a499ef443b39f6b543738d1f465	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] 98ac76338af54cc2af0b1352728d78f1	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] 40bd61618567455e993c4bfbf57e317b	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] 524c07bb0cf34cfea438fcb9fc53a047	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] d6e413ed13b440ef82eecaa3ee1d780c	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] 4b36cb13f16c41a1ac841f411615570e	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] 6c17ee2f61984913a7c1ce5f397df80b	 200 0ms GET /
+[38;5;160mERROR[0m [13:34:48] handler error (correlation=540f861efe034222a5a24c042beeb3e3): error.InvalidType
+[38;5;6m INFO[0m [13:34:48] d12e6518a4f346c68f2e8f429568d5ca	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] 540f861efe034222a5a24c042beeb3e3	 500 2ms GET /users
+[38;5;6m INFO[0m [13:34:48] 520c059e7a1b4b308a016a8e7a65948b	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] 955f3bf08fd24bc3b96722836747d66e	 200 0ms GET /
+[38;5;160mERROR[0m [13:34:48] handler error (correlation=3efad1d22e174777aa997154d1a2d637): error.InvalidType
+[38;5;6m INFO[0m [13:34:48] f53b2d1475c44dc18b551cc8f0459576	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] 3efad1d22e174777aa997154d1a2d637	 500 2ms GET /users
+[38;5;6m INFO[0m [13:34:48] b1048694e65a454499af2eeb1f4adc31	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] 546c8219d789449988178672313dbc41	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] bff743368a62482db71631b78988b44b	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] c18567f2e60544f2a6549487bcff1453	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] 4ddccafcd917484da96ad845c0ddc860	 200 0ms GET /
+[38;5;160mERROR[0m [13:34:48] handler error (correlation=91b1c95e1c284008b9bd9d6bc7524520): error.InvalidType
+[38;5;6m INFO[0m [13:34:48] 91b1c95e1c284008b9bd9d6bc7524520	 500 3ms GET /users
+[38;5;6m INFO[0m [13:34:48] 6ea030715f5c4e129b8dc0c92d0aedfe	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] 71475a52b523436abedeb8a9f3af4ff4	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] 40668d1882014481871622227e011b08	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] 43777f1534534e81aa8dd0ab9aee6859	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] 6dcfa2cee5a84455bb35910763c5038a	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] 2a547e7a174744519841e05d468e50fd	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] 7deb8c856ae543769a480598687849a1	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] 4f4ebaa441664dbea2c58901e1881aab	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] c8185de8e8f744a2b5a445733cbc84a2	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] 51a1974ec2e14d5094735d0fb60a0c08	 200 0ms GET /
+[38;5;6m INFO[0m [13:34:48] a56b97d98a464a87bd6ef6784462c640	 200 0ms GET /
+... [73382 lines of load/request noise omitted] ...
 ...
-[38;5;6m INFO[0m [13:01:28] 564ada66b41045f9af844f4b1804448b	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] e8c899be2e3a4bc18100f4d26985b41e	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] 98036f6f2fd24be1b3d6860ab4ccf351	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] 383339a8349849a5a0071040a6f5ccbd	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] 362463becc6742b699cbc5c74f978b44	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] bc9d6c762983430ba174c0aab1097cab	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] 919d214f9be047968b71c35328c8aeb2	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] 14f5607f561f456a98c1c6b5363137f4	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] 1b17041305714804b35eefd22e92b537	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] ec782799901946c1bfacd432843cd24f	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] 9ff346907e2448b9b860144f1d702959	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] 07e73d23d86448b8b17d984a229fbf1d	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] da746af96d174e1e933799f7f0f7d2a9	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] 60f69af5cc2e4e438134e092ab2c5d9c	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] 5d27c1fa30ef466f9f9be8028623c53a	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] 91d179bc38134abbaf1c432e940746b3	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] c5253e9b2cda461da567244d1b3c505f	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] e658a9e3fb974c7bbe9a17d355317342	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] c5f1522e5c3946e59c212622f2bb6639	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] bc5dfad5f5ba4c9eb4b4ad59bf1280ee	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] 97fc8b409d38455c8e421bca4948ddb9	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] 8705ff4330b140f591191328e6433779	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] df4b06c417634cf583a7570deaa251c4	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] a57fe2b49e514eefb8769eba894aafb1	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] 2d76a4f356154a6788c57718e5193f89	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] fccd506054fb4338a056a58ac68819bc	 200 0ms GET /
-[38;5;160mERROR[0m [13:01:28] handler error (correlation=546fb6d35c2b48d8a48a946c88241961): error.InvalidType
-[38;5;160mERROR[0m [13:01:28] handler error (correlation=e1fc1a6ee29d41e8b9e2084b26b293e0): error.InvalidType
-[38;5;6m INFO[0m [13:01:28] 546fb6d35c2b48d8a48a946c88241961	 500 142ms GET /users
-[38;5;6m INFO[0m [13:01:28] e1fc1a6ee29d41e8b9e2084b26b293e0	 500 143ms GET /users
-[38;5;6m INFO[0m [13:01:28] 157392bbf5024ab18c174f421f54f14c	 200 0ms GET /
-[38;5;160mERROR[0m [13:01:28] handler error (correlation=e135e791ba384e128f69e104cc27a40f): error.InvalidType
-[38;5;6m INFO[0m [13:01:28] e135e791ba384e128f69e104cc27a40f	 500 143ms GET /users
-[38;5;160mERROR[0m [13:01:28] handler error (correlation=964df9c9b3894641a692d8d138601d51): error.InvalidType
-[38;5;6m INFO[0m [13:01:28] 964df9c9b3894641a692d8d138601d51	 500 142ms GET /users
-[38;5;160mERROR[0m [13:01:28] handler error (correlation=c7a013d91ff94a41b9d60f17656a150e): error.InvalidType
-[38;5;6m INFO[0m [13:01:28] c7a013d91ff94a41b9d60f17656a150e	 500 139ms GET /users
-[38;5;6m INFO[0m [13:01:28] ffd717b52bce4757a204fc042b8a96d1	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] 4441532b11e6415094caed60b95fe7ad	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] c5600aed95fd46c4992d9c395d6ce1a2	 200 0ms GET /
-[38;5;6m INFO[0m [13:01:28] dcd5f17702d1448fb9a8c43db61ab39a	 200 0ms GET /
-[38;5;160mERROR[0m [13:01:28] handler error (correlation=52e5ea7474ac4ff1812409fe6d37abf3): error.InvalidType
-[38;5;6m INFO[0m [13:01:28] 52e5ea7474ac4ff1812409fe6d37abf3	 500 139ms GET /users
-[38;5;6m INFO[0m [13:01:28] 01e31ee83ac4469bb07c3a0b2b241437	 200 0ms GET /
-[38;5;160mERROR[0m [13:01:28] handler error (correlation=46476465e71a4b1a8f2c92e3a423fc9b): error.InvalidType
-[38;5;6m INFO[0m [13:01:28] 46476465e71a4b1a8f2c92e3a423fc9b	 500 141ms GET /users
-[38;5;160mERROR[0m [13:01:28] handler error (correlation=5bc412f0591d44e4aa0602637ffc8033): error.InvalidType
-[38;5;6m INFO[0m [13:01:28] 5bc412f0591d44e4aa0602637ffc8033	 500 140ms GET /users
-[38;5;6m INFO[0m [13:01:29] server shutting down
+[38;5;6m INFO[0m [13:35:03] 49489b4bf6da414787b8b873f5faef27	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] ed221d9ec43240f8a9092e40ba8a5b91	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] ac4e39c4a1d843ccbc2faff08ecae4b3	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] a8418daba97c4773adcd865961a5271b	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] ec01d681ddd742f0b56887c36af7b1b0	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] b851717c657f42c5852c143b8a1a6411	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] 3c94544cb8a94e199a0ead46546d4a6b	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] 475929e4b46e4aeb8a1d8ba56e28c91d	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] 41c9698b070040fc9045a0d5feab5323	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] b26106970acf4c64beb80a41bb5d3a85	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] c17652019e894573bceebf1e25bc450c	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] 748a32524d5241aaa6484728db14fb23	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] 300fa4c1cdbf41e7910368bb7ecbff2f	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] 920acdda0da9428fbfa4ccd0d5d31090	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] 8a324746d2cf48ac8b77e7b2018698bd	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] 841cec08cbcb4c64ab5ddb89472258ae	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] 2965b45e2ce14eeb812cf221768fb281	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] ed4ff8f692544d4482424af0d7bc6575	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] e309737784e2496ab0a6c84a9f843ba8	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] 2d1b3e3dbc694265b0f662b927308b39	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] ad03c0b5f9ec48afb31c0aa8a6fa48a3	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] 65a89988a5e94c139fa08f04f58cc3fd	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] d8e48d4ccbfa48988553b497c2a16c94	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] b529c9790e824cc6b5403dcbd3e5b7f6	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] 0b6603442362488b87009c63f8a2a1f8	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] fe24b252c2a14ab5bf5bbe42eb68eacd	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] 28c0f55f948e44bc98ef3c1e322967e1	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] cf7c43c9430445daa6867039023c2cf5	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] b501410be3294054b005189f6d6f786f	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] e10db9d8a5c644c08ab2289adc02c487	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] 63a62961c780486e9051f234854febb5	 200 0ms GET /
+[38;5;160mERROR[0m [13:35:03] handler error (correlation=5f5bddb4877e4579ae5e47a730171a6a): error.InvalidType
+[38;5;6m INFO[0m [13:35:03] 5f5bddb4877e4579ae5e47a730171a6a	 500 142ms GET /users
+[38;5;160mERROR[0m [13:35:03] handler error (correlation=fbaf0a35b7d4433eb9e7984ae7e4b27b): error.InvalidType
+[38;5;6m INFO[0m [13:35:03] fbaf0a35b7d4433eb9e7984ae7e4b27b	 500 161ms GET /users
+[38;5;6m INFO[0m [13:35:03] 791cc371ff324df28a4b36ccb85d66be	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] f71c9b1a3c5f4ee0b74e14d207c198df	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] c16ba7e1c1e942bbb2baa794cfee94e1	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] 0a00c198245a4d72b00ada57497e58c2	 200 0ms GET /
+[38;5;6m INFO[0m [13:35:03] 8cfe7790654c44dbb1f7bac5f63ddf93	 200 0ms GET /
+[38;5;160mERROR[0m [13:35:03] handler error (correlation=163a70bc0fe04aec9da95e69ab723f8d): error.InvalidType
+[38;5;6m INFO[0m [13:35:03] 163a70bc0fe04aec9da95e69ab723f8d	 500 142ms GET /users
+[38;5;160mERROR[0m [13:35:03] handler error (correlation=d01a7e764d14460389331ca4d6ed62f3): error.InvalidType
+[38;5;6m INFO[0m [13:35:03] d01a7e764d14460389331ca4d6ed62f3	 500 147ms GET /users
+[38;5;160mERROR[0m [13:35:03] handler error (correlation=ffc3dab6a3f148eb8d8c423baeb2bc1a): error.InvalidType
+[38;5;6m INFO[0m [13:35:03] ffc3dab6a3f148eb8d8c423baeb2bc1a	 500 145ms GET /users
+[38;5;160mERROR[0m [13:35:03] handler error (correlation=4c2262ab2d35443cb1ae8554049e658f): error.InvalidType
+[38;5;6m INFO[0m [13:35:03] 4c2262ab2d35443cb1ae8554049e658f	 500 140ms GET /users
+[38;5;6m INFO[0m [13:35:04] server shutting down
 received shutdown signalreceived shutdown signalreceived shutdown signal
