@@ -1,39 +1,102 @@
-[38;5;6m INFO[0m [14:02:50] Loaded config from file: ./configs/.env
-[38;5;6m INFO[0m [14:02:50] config overriden ./configs/.dev.env file not found.
-connect error: error.ConnectionRefused[38;5;160mERROR[0m [14:02:50] Failed to connect: error.ConnectionRefused
-ConnectionRefused/opt/zig-x86_64-linux-0.17.0/lib/std/Io/net/HostName.zig:344:13: 0x1408ce4 in connect (std.zig)
-            return ip_connect_error orelse
-            ^
-/drone/src/zero/examples/zero-proto/zig-pkg/pg-0.0.0-Wp_7geJVBwDaf2o8erlmelEP5RBEuMESnFWWrNLQneEy/src/stream.zig:145:24: 0x16ba5e2 in connect__func_2642 (pg.zig)
-        const stream = try blk: {
-                       ^
-/drone/src/zero/examples/zero-proto/zig-pkg/pg-0.0.0-Wp_7geJVBwDaf2o8erlmelEP5RBEuMESnFWWrNLQneEy/src/stream.zig:24:23: 0x16baf1d in connect (pg.zig)
-        const plain = try PlainStream.connect(io, allocator, opts, null);
-                      ^
-/drone/src/zero/examples/zero-proto/zig-pkg/pg-0.0.0-Wp_7geJVBwDaf2o8erlmelEP5RBEuMESnFWWrNLQneEy/src/conn.zig:179:22: 0x16bc7fa in openWithContext (pg.zig)
-        var stream = try Stream.connect(io, allocator, opts, ssl_ctx);
+[38;5;6m INFO[0m [03:38:29] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [03:38:29] config overriden ./configs/.dev.env file not found.
+[38;5;6m INFO[0m [03:38:30] generating database connection string for postgres
+[38;5;6m INFO[0m [03:38:30] connected to postgres user to postgres database at '172.22.0.13:5432'
+[38;5;8mDEBUG[0m [03:38:30] redis is disabled, as redis host is not provided.
+[38;5;8mDEBUG[0m [03:38:30] file store is disabled, as FILE_STORE_ROOT is not provided.
+[38;5;8mDEBUG[0m [03:38:30] sqlite is disabled, as sqlite path is not provided.
+[38;5;8mDEBUG[0m [03:38:30] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [03:38:30] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [03:38:30] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [03:38:30] search is disabled, as SOLR_URL is not provided.
+[38;5;8mDEBUG[0m [03:38:30] nosql is disabled, as CONTACT_POINTS are not provided.
+[38;5;8mDEBUG[0m [03:38:30] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [03:38:30] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [03:38:30] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [03:38:30] container is created
+[38;5;6m INFO[0m [03:38:30] start app pid 3190
+[38;5;6m INFO[0m [03:38:30] no authentication mode found and disabled.
+[38;5;6m INFO[0m [03:38:30] migration table created
+[38;5;6m INFO[0m [03:38:30] 1760947300: migration completed  
+[38;5;6m INFO[0m [03:38:30] registered static files from directory ./static
+[38;5;8mDEBUG[0m [03:38:30] metrics server is initialized
+[38;5;8mDEBUG[0m [03:38:30] metrics server started
+[38;5;6m INFO[0m [03:38:30] Starting server on port: 8080
+[38;5;6m INFO[0m [03:38:31] caf26e4795384591919bb05a1bd0e1cd	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [03:38:31] efc08c6287134c0388f35f980025a194	 200 0ms GET /
+[38;5;6m INFO[0m [03:38:31] 992b6030f28b4f6aa20c5c2e353b394b	 200 0ms GET /
+[38;5;6m INFO[0m [03:38:31] d2b06a7f45ff472789358e49e529c971	 200 0ms GET /
+[38;5;6m INFO[0m [03:38:31] ed8f58191683492bb26a7bbdac6940bb	 200 0ms GET /
+[38;5;6m INFO[0m [03:38:31] beb7a546681d45f6aec3b1fab9e3d6be	 200 2ms GET /users
+thread 3259 panic: reached unreachable code
+[38;5;6m INFO[0m [03:38:31] e911e4ad1b2444a389bf0244f84d4ac8	 200 0ms GET /
+[38;5;6m INFO[0m [03:38:31] 9ecc52e07b33473a883badacedf7185a	 200 0ms GET /
+[38;5;6m INFO[0m [03:38:31] 8c21cf498054495ea8d9a3f8287f38cc	 200 0ms GET /
+[38;5;6m INFO[0m [03:38:31] 0da13088079f42eaa2848156b28ed7c3	 200 0ms GET /
+[38;5;6m INFO[0m [03:38:31] 203b2382ba5c404990005bf1a9a82f46	 200 0ms GET /
+[38;5;6m INFO[0m [03:38:31] 32faf00886b9441088f148ce528479e8	 200 0ms GET /
+[38;5;6m INFO[0m [03:38:31] f3b025e662f64be5962f899ba9e67285	 200 0ms GET /
+[38;5;6m INFO[0m [03:38:31] dbdcd24e08054831b045f8d6ba5e14df	 200 0ms GET /
+[38;5;6m INFO[0m [03:38:31] 4212c547ca9345a7bdee3e33ff97fdcd	 200 0ms GET /
+[38;5;6m INFO[0m [03:38:31] 62b9681b82b74421995343fa62c50675	 200 0ms GET /
+[38;5;6m INFO[0m [03:38:31] e77d17f7047b467b8445c547073f356a	 200 0ms GET /
+[38;5;6m INFO[0m [03:38:31] 71e2b84174624a15b6ece66d931b2816	 200 0ms GET /
+[38;5;6m INFO[0m [03:38:31] 91da816c5fea437c84c315245f23c43e	 200 0ms GET /
+[38;5;6m INFO[0m [03:38:31] 587f2f7177964d159c3c6d8bf1111853	 200 0ms GET /
+[38;5;6m INFO[0m [03:38:31] 8812c07c8c5f4e8cb2099e26de584d9f	 200 0ms GET /
+[38;5;6m INFO[0m [03:38:31] 683230e4ba8847cfb1216f131b5b11b5	 200 0ms GET /
+[38;5;6m INFO[0m [03:38:31] e5578a53cd8d44428b6d103b9cbfc3a9	 200 0ms GET /
+[38;5;6m INFO[0m [03:38:31] a68a64add49e413785350fc7898f37e1	 200 0ms GET /
+[38;5;6m INFO[0m [03:38:31] d650f1be85634d429a66bcee58859564	 200 0ms GET /
+... [185 lines of load/request noise omitted] ...
+...
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/httpz.zig:580:22: 0x1489698 in handleRequest (httpz.zig)
+            res.write() catch {
                      ^
-/drone/src/zero/examples/zero-proto/zig-pkg/pg-0.0.0-Wp_7geJVBwDaf2o8erlmelEP5RBEuMESnFWWrNLQneEy/src/conn.zig:173:20: 0x16bda18 in open (pg.zig)
-        var conn = try openWithContext(io, allocator, opts, ssl_ctx);
-                   ^
-/drone/src/zero/examples/zero-proto/zig-pkg/pg-0.0.0-Wp_7geJVBwDaf2o8erlmelEP5RBEuMESnFWWrNLQneEy/src/pool.zig:319:9: 0x16c9d54 in newConnection (pg.zig)
-        return err;
-        ^
-/drone/src/zero/examples/zero-proto/zig-pkg/pg-0.0.0-Wp_7geJVBwDaf2o8erlmelEP5RBEuMESnFWWrNLQneEy/src/pool.zig:132:24: 0x197bf38 in init (pg.zig)
-            conns[i] = try newConnection(pool, true);
-                       ^
-/drone/src/zero/src/containers/sql.zig:231:9: 0x1982112 in loadSQL (zero.zig)
-        return err;
-        ^
-/drone/src/zero/src/containers/container.zig:554:5: 0x19c7bfb in create (zero.zig)
-    try sql.loadSQL(c);
-    ^
-/drone/src/zero/src/app.zig:169:17: 0x13abf2d in initBase (zero.zig)
-        else => return e,
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/worker.zig:851:38: 0x1476a69 in processHTTPData (httpz.zig)
+            self.server.handleRequest(http_conn, thread_buf);
+                                     ^
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/worker.zig:843:58: 0x1475d52 in processData (httpz.zig)
+                .http => |http_conn| self.processHTTPData(now, conn, thread_buf, http_conn),
+                                                         ^
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/thread_pool.zig:251:17: 0x14759ef in run (httpz.zig)
+                @call(.auto, F, full_args);
                 ^
-/drone/src/zero/src/app.zig:239:17: 0x13b6ebf in new (zero.zig)
-    const app = try initBase(allocator, io, em);
+/opt/zig-x86_64-linux-0.17.0/lib/std/Thread.zig:422:13: 0x14756c5 in callFn__func_1363 (std.zig)
+            @call(.auto, f, args);
+            ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/Thread.zig:753:30: 0x1475369 in entryFn (std.zig)
+                return callFn(f, args_ptr.*);
+                             ^
+???:?:?: 0x7fa23c8578ba in ??? (/lib/x86_64-linux-gnu/libc.so.6)
+???:?:?: 0x7fa23c8d5537 in ??? (/lib/x86_64-linux-gnu/libc.so.6)
+thread 3246 panic: reached unreachable code
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/posix.zig:607:23: 0x148dbc3 in writev (httpz.zig)
+            .FAULT => unreachable,
+                      ^
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/worker.zig:1848:33: 0x148784d in writeAllIOVec (httpz.zig)
+            var n = posix.writev(socket, vec[i..]) catch |err| switch (err) {
+                                ^
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/response.zig:211:34: 0x1488049 in write (httpz.zig)
+        return conn.writeAllIOVec(&vec);
+                                 ^
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/httpz.zig:580:22: 0x1489698 in handleRequest (httpz.zig)
+            res.write() catch {
+                     ^
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/worker.zig:851:38: 0x1476a69 in processHTTPData (httpz.zig)
+            self.server.handleRequest(http_conn, thread_buf);
+                                     ^
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/worker.zig:843:58: 0x1475d52 in processData (httpz.zig)
+                .http => |http_conn| self.processHTTPData(now, conn, thread_buf, http_conn),
+                                                         ^
+/drone/src/zero/examples/zero-proto/zig-pkg/httpz-0.0.17-PNVzrGMYCQDr8ZuCn_1Cz75ZnVcg46JlYk66_ARWR_qa/src/thread_pool.zig:251:17: 0x14759ef in run (httpz.zig)
+                @call(.auto, F, full_args);
                 ^
-/drone/src/zero/examples/zero-proto/src/main.zig:45:17: 0x13da319 in main (main.zig)
-    const app = try App.new(allocator, init.io, init.environ_map);
-                ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/Thread.zig:422:13: 0x14756c5 in callFn__func_1363 (std.zig)
+            @call(.auto, f, args);
+            ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/Thread.zig:753:30: 0x1475369 in entryFn (std.zig)
+                return callFn(f, args_ptr.*);
+                             ^
+???:?:?: 0x7fa23c8578ba in ??? (/lib/x86_64-linux-gnu/libc.so.6)
+???:?:?: 0x7fa23c8d5537 in ??? (/lib/x86_64-linux-gnu/libc.so.6)
