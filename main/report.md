@@ -1,9 +1,9 @@
 # zero-soak report (gate)
 
-generated: 2026-11-30 10:10:53 UTC · build: 44
+generated: 2026-11-30 10:50:03 UTC · build: 45
 framework: zero @ main (1593b51f) · https://gitea.pi/ng/zero.git
 
-**FAIL** — 18 services, 17 pass, 1 fail, 0 missing.
+**PASS** — 17 services, 17 pass, 0 fail, 0 missing.
 
 
 ## Framework probes (hot-path micro-benchmark)
@@ -14,41 +14,31 @@ framework: zero @ main (1593b51f) · https://gitea.pi/ng/zero.git
 | bytes / request | 13615 |
 | alloc leak | 0 bytes OK |
 | route-match allocs | 0 |
-| route match time | 579.70 ns |
+| route match time | 566.84 ns |
 
 _Dispatch/routing internals — not application throughput._
 
 | Service | Status | Port | Backends | Chaos | Checks | RSS growth | Links | TLS |
 |---|---|---|---|---|---|---|---|---|
-| zero-proto | FAIL | 8080 | postgres | no | 1/1 | — | <a href="logs/zero-proto.log">log</a> · <a href="logs/zero-proto.vmrss.txt">rss</a> | — |
-| zero-auth | PASS | 8080 | — | no | 3/0 | 1516 KiB | <a href="logs/zero-auth.log">log</a> · <a href="logs/zero-auth.vmrss.txt">rss</a> | — |
-| zero-autocrud | PASS | 8082 | — | no | 3/0 | 2660 KiB | <a href="logs/zero-autocrud.log">log</a> · <a href="logs/zero-autocrud.vmrss.txt">rss</a> | — |
-| zero-basic-secure | PASS | 8080 | postgres | yes | 5/0 | 3864 KiB | <a href="logs/zero-basic-secure.log">log</a> · <a href="logs/zero-basic-secure.vmrss.txt">rss</a> | 🔒 |
-| zero-circuitbreaker | PASS | 9090 | zero-auth-oauth | yes | 6/0 | 6088 KiB | <a href="logs/zero-circuitbreaker.log">log</a> · <a href="logs/zero-circuitbreaker.vmrss.txt">rss</a> | — |
-| zero-duckdb | PASS | 8083 | — | no | 3/0 | 10600 KiB | <a href="logs/zero-duckdb.log">log</a> · <a href="logs/zero-duckdb.vmrss.txt">rss</a> | — |
+| zero-auth | PASS | 8080 | — | no | 3/0 | 3080 KiB | <a href="logs/zero-auth.log">log</a> · <a href="logs/zero-auth.vmrss.txt">rss</a> | — |
+| zero-autocrud | PASS | 8082 | — | no | 3/0 | 5048 KiB | <a href="logs/zero-autocrud.log">log</a> · <a href="logs/zero-autocrud.vmrss.txt">rss</a> | — |
+| zero-basic-secure | PASS | 8080 | postgres | yes | 5/0 | 3868 KiB | <a href="logs/zero-basic-secure.log">log</a> · <a href="logs/zero-basic-secure.vmrss.txt">rss</a> | 🔒 |
+| zero-circuitbreaker | PASS | 9090 | zero-auth-oauth | yes | 6/0 | 6176 KiB | <a href="logs/zero-circuitbreaker.log">log</a> · <a href="logs/zero-circuitbreaker.vmrss.txt">rss</a> | — |
+| zero-duckdb | PASS | 8083 | — | no | 3/0 | 10904 KiB | <a href="logs/zero-duckdb.log">log</a> · <a href="logs/zero-duckdb.vmrss.txt">rss</a> | — |
 | zero-graphql | PASS | 8080 | postgres | yes | 6/0 | 2280 KiB | <a href="logs/zero-graphql.log">log</a> · <a href="logs/zero-graphql.vmrss.txt">rss</a> | — |
-| zero-kv | PASS | 8080 | nats | no | 3/0 | 2700 KiB | <a href="logs/zero-kv.log">log</a> · <a href="logs/zero-kv.vmrss.txt">rss</a> | — |
-| zero-nosql-secure | PASS | 8080 | cassandra | no | 3/0 | 2224 KiB | <a href="logs/zero-nosql-secure.log">log</a> · <a href="logs/zero-nosql-secure.vmrss.txt">rss</a> | 🔒 |
-| zero-pubsub-subscriber | PASS | 8080 | nats | no | 4/0 | 4624 KiB | <a href="logs/zero-pubsub-subscriber.log">log</a> · <a href="logs/zero-pubsub-subscriber.vmrss.txt">rss</a> | — |
+| zero-kv | PASS | 8080 | nats | no | 3/0 | 2692 KiB | <a href="logs/zero-kv.log">log</a> · <a href="logs/zero-kv.vmrss.txt">rss</a> | — |
+| zero-nosql-secure | PASS | 8080 | cassandra | no | 3/0 | 2696 KiB | <a href="logs/zero-nosql-secure.log">log</a> · <a href="logs/zero-nosql-secure.vmrss.txt">rss</a> | 🔒 |
+| zero-pubsub-subscriber | PASS | 8080 | nats | no | 4/0 | 4632 KiB | <a href="logs/zero-pubsub-subscriber.log">log</a> · <a href="logs/zero-pubsub-subscriber.vmrss.txt">rss</a> | — |
 | zero-ratelimit | PASS | 8080 | postgres | yes | 6/0 | 2620 KiB | <a href="logs/zero-ratelimit.log">log</a> · <a href="logs/zero-ratelimit.vmrss.txt">rss</a> | — |
-| zero-redis | PASS | 8080 | redis | yes | 5/0 | 3008 KiB | <a href="logs/zero-redis.log">log</a> · <a href="logs/zero-redis.vmrss.txt">rss</a> | — |
-| zero-search | PASS | 8080 | solr | no | 3/0 | 6928 KiB | <a href="logs/zero-search.log">log</a> · <a href="logs/zero-search.vmrss.txt">rss</a> | — |
-| zero-sql-secure | PASS | 8080 | mysql | yes | 5/0 | 4308 KiB | <a href="logs/zero-sql-secure.log">log</a> · <a href="logs/zero-sql-secure.vmrss.txt">rss</a> | — |
+| zero-redis | PASS | 8080 | redis | yes | 5/0 | 1644 KiB | <a href="logs/zero-redis.log">log</a> · <a href="logs/zero-redis.vmrss.txt">rss</a> | — |
+| zero-search | PASS | 8080 | solr | no | 3/0 | 6580 KiB | <a href="logs/zero-search.log">log</a> · <a href="logs/zero-search.vmrss.txt">rss</a> | — |
+| zero-sql-secure | PASS | 8080 | mysql | yes | 5/0 | 4268 KiB | <a href="logs/zero-sql-secure.log">log</a> · <a href="logs/zero-sql-secure.vmrss.txt">rss</a> | — |
 | zero-sqlite | PASS | 8081 | — | no | 3/0 | 5116 KiB | <a href="logs/zero-sqlite.log">log</a> · <a href="logs/zero-sqlite.vmrss.txt">rss</a> | — |
 | zero-timeseries | PASS | 8080 | influx | no | 3/0 | 2624 KiB | <a href="logs/zero-timeseries.log">log</a> · <a href="logs/zero-timeseries.vmrss.txt">rss</a> | — |
 | zero-websocket | PASS | 8080 | — | no | 3/0 | 0 KiB | <a href="logs/zero-websocket.log">log</a> · <a href="logs/zero-websocket.vmrss.txt">rss</a> | — |
-| zero-ws-client | PASS | 8080 | — | no | 3/0 | 36 KiB | <a href="logs/zero-ws-client.log">log</a> · <a href="logs/zero-ws-client.vmrss.txt">rss</a> | 🔒 |
+| zero-ws-client | PASS | 8080 | — | no | 3/0 | 16 KiB | <a href="logs/zero-ws-client.log">log</a> · <a href="logs/zero-ws-client.vmrss.txt">rss</a> | 🔒 |
 
 ## Details
-
-### zero-proto (FAIL)
-
-| Status | Check | Detail |
-|---|---|---|
-| PASS | health up |  |
-| FAIL | server crashed during load (see /drone/src/soak/zero-proto.log) |  |
-
-**Load applied:** loader=go-wrk, concurrency=5 (per route), duration_min=0.25, mode=gate
 
 ### zero-auth (PASS)
 
@@ -56,9 +46,9 @@ _Dispatch/routing internals — not application throughput._
 
 | Metric | Value |
 |---|---|
-| Baseline | 212424 KiB |
-| Overall RSS | 213940 KiB |
-| dRss (growth) | 1516 KiB |
+| Baseline | 214376 KiB |
+| Overall RSS | 217456 KiB |
+| dRss (growth) | 3080 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -74,9 +64,9 @@ _Dispatch/routing internals — not application throughput._
 
 | Metric | Value |
 |---|---|
-| Baseline | 218756 KiB |
-| Overall RSS | 221416 KiB |
-| dRss (growth) | 2660 KiB |
+| Baseline | 218748 KiB |
+| Overall RSS | 223796 KiB |
+| dRss (growth) | 5048 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -92,9 +82,9 @@ _Dispatch/routing internals — not application throughput._
 
 | Metric | Value |
 |---|---|
-| Baseline | 220700 KiB |
-| Overall RSS | 224564 KiB |
-| dRss (growth) | 3864 KiB |
+| Baseline | 220724 KiB |
+| Overall RSS | 224592 KiB |
+| dRss (growth) | 3868 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -112,9 +102,9 @@ _Dispatch/routing internals — not application throughput._
 
 | Metric | Value |
 |---|---|
-| Baseline | 213508 KiB |
-| Overall RSS | 219596 KiB |
-| dRss (growth) | 6088 KiB |
+| Baseline | 213776 KiB |
+| Overall RSS | 219952 KiB |
+| dRss (growth) | 6176 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -133,9 +123,9 @@ _Dispatch/routing internals — not application throughput._
 
 | Metric | Value |
 |---|---|
-| Baseline | 251368 KiB |
-| Overall RSS | 261968 KiB |
-| dRss (growth) | 10600 KiB |
+| Baseline | 249284 KiB |
+| Overall RSS | 260188 KiB |
+| dRss (growth) | 10904 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -151,8 +141,8 @@ _Dispatch/routing internals — not application throughput._
 
 | Metric | Value |
 |---|---|
-| Baseline | 215564 KiB |
-| Overall RSS | 217844 KiB |
+| Baseline | 215480 KiB |
+| Overall RSS | 217760 KiB |
 | dRss (growth) | 2280 KiB |
 
 | Status | Check | Detail |
@@ -172,9 +162,9 @@ _Dispatch/routing internals — not application throughput._
 
 | Metric | Value |
 |---|---|
-| Baseline | 212984 KiB |
-| Overall RSS | 215684 KiB |
-| dRss (growth) | 2700 KiB |
+| Baseline | 212736 KiB |
+| Overall RSS | 215428 KiB |
+| dRss (growth) | 2692 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -190,9 +180,9 @@ _Dispatch/routing internals — not application throughput._
 
 | Metric | Value |
 |---|---|
-| Baseline | 213932 KiB |
-| Overall RSS | 216156 KiB |
-| dRss (growth) | 2224 KiB |
+| Baseline | 213948 KiB |
+| Overall RSS | 216644 KiB |
+| dRss (growth) | 2696 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -208,9 +198,9 @@ _Dispatch/routing internals — not application throughput._
 
 | Metric | Value |
 |---|---|
-| Baseline | 308964 KiB |
-| Overall RSS | 313588 KiB |
-| dRss (growth) | 4624 KiB |
+| Baseline | 309312 KiB |
+| Overall RSS | 313944 KiB |
+| dRss (growth) | 4632 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -227,8 +217,8 @@ _Dispatch/routing internals — not application throughput._
 
 | Metric | Value |
 |---|---|
-| Baseline | 216452 KiB |
-| Overall RSS | 219072 KiB |
+| Baseline | 216480 KiB |
+| Overall RSS | 219100 KiB |
 | dRss (growth) | 2620 KiB |
 
 | Status | Check | Detail |
@@ -248,9 +238,9 @@ _Dispatch/routing internals — not application throughput._
 
 | Metric | Value |
 |---|---|
-| Baseline | 212844 KiB |
-| Overall RSS | 215852 KiB |
-| dRss (growth) | 3008 KiB |
+| Baseline | 213208 KiB |
+| Overall RSS | 214852 KiB |
+| dRss (growth) | 1644 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -268,9 +258,9 @@ _Dispatch/routing internals — not application throughput._
 
 | Metric | Value |
 |---|---|
-| Baseline | 212688 KiB |
-| Overall RSS | 219616 KiB |
-| dRss (growth) | 6928 KiB |
+| Baseline | 212796 KiB |
+| Overall RSS | 219376 KiB |
+| dRss (growth) | 6580 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -286,9 +276,9 @@ _Dispatch/routing internals — not application throughput._
 
 | Metric | Value |
 |---|---|
-| Baseline | 214760 KiB |
-| Overall RSS | 219068 KiB |
-| dRss (growth) | 4308 KiB |
+| Baseline | 214536 KiB |
+| Overall RSS | 218804 KiB |
+| dRss (growth) | 4268 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -306,8 +296,8 @@ _Dispatch/routing internals — not application throughput._
 
 | Metric | Value |
 |---|---|
-| Baseline | 219608 KiB |
-| Overall RSS | 224724 KiB |
+| Baseline | 219636 KiB |
+| Overall RSS | 224752 KiB |
 | dRss (growth) | 5116 KiB |
 
 | Status | Check | Detail |
@@ -324,8 +314,8 @@ _Dispatch/routing internals — not application throughput._
 
 | Metric | Value |
 |---|---|
-| Baseline | 214344 KiB |
-| Overall RSS | 216968 KiB |
+| Baseline | 214036 KiB |
+| Overall RSS | 216660 KiB |
 | dRss (growth) | 2624 KiB |
 
 | Status | Check | Detail |
@@ -342,8 +332,8 @@ _Dispatch/routing internals — not application throughput._
 
 | Metric | Value |
 |---|---|
-| Baseline | 225876 KiB |
-| Overall RSS | 225876 KiB |
+| Baseline | 225440 KiB |
+| Overall RSS | 225440 KiB |
 | dRss (growth) | 0 KiB |
 
 | Status | Check | Detail |
@@ -360,9 +350,9 @@ _Dispatch/routing internals — not application throughput._
 
 | Metric | Value |
 |---|---|
-| Baseline | 219020 KiB |
-| Overall RSS | 219056 KiB |
-| dRss (growth) | 36 KiB |
+| Baseline | 219100 KiB |
+| Overall RSS | 219116 KiB |
+| dRss (growth) | 16 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -379,7 +369,7 @@ _Dispatch/routing internals — not application throughput._
 
 | backing | allocs/req | bytes/req | latency/req ns | alloc-time/req ns | dispatch-only/req ns | leaked |
 |---|---|---|---|---|---|---|
-| fallback | 20.00 | 13615 | 61449.2 | 4199.6 | 57249.6 | 0 bytes OK |
+| fallback | 20.00 | 13615 | 61881.1 | 4199.5 | 57681.5 | 0 bytes OK |
 
 top call-sites (alloc-probe-fallback.json):
 
@@ -397,5 +387,5 @@ top call-sites (alloc-probe-fallback.json):
 - registration allocs: 9
 - registration bytes: 625680
 - bytes/route: 625.7
-- route match time: 579.70 ns/req
+- route match time: 566.84 ns/req
 - match-time allocs: 0
