@@ -1,102 +1,102 @@
-[38;5;6m INFO[0m [13:02:58] Loaded config from file: ./configs/.env
-[38;5;6m INFO[0m [13:02:58] config overriden ./configs/.dev.env file not found.
-[38;5;6m INFO[0m [13:02:58] connected to sqlite at '/drone/src/zero/examples/zero-sqlite/data/sqlite-app.db' (pool size 4)
-[38;5;8mDEBUG[0m [13:02:58] redis is disabled, as redis host is not provided.
-[38;5;8mDEBUG[0m [13:02:58] file store is disabled, as FILE_STORE_ROOT is not provided.
-[38;5;8mDEBUG[0m [13:02:58] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
-[38;5;8mDEBUG[0m [13:02:58] time-series is disabled, as INFLUXDB_URL is not provided.
-[38;5;8mDEBUG[0m [13:02:58] opentsdb is disabled, as OPENTSDB_URL is not provided.
-[38;5;8mDEBUG[0m [13:02:58] search is disabled, as SOLR_URL is not provided.
-[38;5;8mDEBUG[0m [13:02:58] nosql is disabled, as CONTACT_POINTS are not provided.
-[38;5;8mDEBUG[0m [13:02:58] arangodb is disabled, as ARANGO_HOST is not provided.
-[38;5;8mDEBUG[0m [13:02:58] graph is disabled, as DGRAPH_URL is not provided.
-[38;5;8mDEBUG[0m [13:02:58] pubsub is disabled, as pubsub mode is not provided.
-[38;5;6m INFO[0m [13:02:58] container is created
-[38;5;6m INFO[0m [13:02:58] sqlite-demo app pid 2130
-[38;5;6m INFO[0m [13:02:58] no authentication mode found and disabled.
-[38;5;6m INFO[0m [13:02:58] migration table created
-[38;5;6m INFO[0m [13:02:58] 1790396525: migration completed  
-[38;5;6m INFO[0m [13:02:58] registered static files from directory ./static
-[38;5;8mDEBUG[0m [13:02:58] metrics server is initialized
-[38;5;8mDEBUG[0m [13:02:58] metrics server started
-[38;5;6m INFO[0m [13:02:58] Starting server on port: 8081
-[38;5;6m INFO[0m [13:02:59] 0e055b93a0d4480c9530eb091acdd704	 200 0ms GET /.well-known/health
-[38;5;6m INFO[0m [13:02:59] 3a289729f72a4777b7a35e4dfe564666	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] 085c4293b719475a8b814741d09173be	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] 4bb7a43b66394f8eacf8e0f5b2e1a8fb	 200 2ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] 840e4b6acdc64a2da967fb2204fe8618	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] 7f3abea93d0240f288cd3be41f6025ee	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] 21ae15188ca9418a92beb472950a6357	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] c885a003b5164c89a98dba208117c875	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] 7134c72cf0d64a17ae4b5530496f4f7f	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] fca9ba665de342658b546ce5cba5904b	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] eab50834981d48dd808f956c6b98902b	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] 5fe77dbbd4aa446b90560ef0e179f7e2	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] 0da25aace9c34f789d5a3236ec90d6b0	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] d33322124c9c4e5f9b040a6f4a93398e	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] 1f54cabea1cf46708c5be6f16ca43635	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] d2fde442e2364175a0025b833df7cb1b	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] 4b11364e03884e4390025e73feb5e696	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] 16284360162643c0bfaa3a41af9cece2	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] 219679ebb45b4822a4fdae93059b4a61	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] b18e89fbadaf45a69ded5aba10e2e2b9	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] e0f55a0b73204e378ec3bbc8d0b391f0	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] c6406a7e3a8348f2bd975cb4ce9e8420	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] b125aa2d38c14e449269639eeff8f78b	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] 642e7838534642fdbe1b1444e7040ce7	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] 8b6f7a2806fc43a7904951f0acc40dc8	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] cb57cccf221743a5b6c833a28221cf6e	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] de9ae65e264e4ccfbcc1654b2643d2b3	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:02:59] a9b02646e8994e118573c89b0bad5e29	 200 0ms GET /sqlite/users
-... [150982 lines of load/request noise omitted] ...
+[38;5;6m INFO[0m [13:45:12] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [13:45:12] config overriden ./configs/.dev.env file not found.
+[38;5;6m INFO[0m [13:45:12] connected to sqlite at '/drone/src/zero/examples/zero-sqlite/data/sqlite-app.db' (pool size 4)
+[38;5;8mDEBUG[0m [13:45:12] redis is disabled, as redis host is not provided.
+[38;5;8mDEBUG[0m [13:45:12] file store is disabled, as FILE_STORE_ROOT is not provided.
+[38;5;8mDEBUG[0m [13:45:12] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [13:45:12] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [13:45:12] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [13:45:12] search is disabled, as SOLR_URL is not provided.
+[38;5;8mDEBUG[0m [13:45:12] nosql is disabled, as CONTACT_POINTS are not provided.
+[38;5;8mDEBUG[0m [13:45:12] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [13:45:12] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [13:45:12] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [13:45:12] container is created
+[38;5;6m INFO[0m [13:45:12] sqlite-demo app pid 2130
+[38;5;6m INFO[0m [13:45:12] no authentication mode found and disabled.
+[38;5;6m INFO[0m [13:45:12] migration table created
+[38;5;6m INFO[0m [13:45:12] 1790396525: migration completed  
+[38;5;6m INFO[0m [13:45:12] registered static files from directory ./static
+[38;5;8mDEBUG[0m [13:45:12] metrics server is initialized
+[38;5;8mDEBUG[0m [13:45:12] metrics server started
+[38;5;6m INFO[0m [13:45:12] Starting server on port: 8081
+[38;5;6m INFO[0m [13:45:13] e0f1e880d1bf47c8aa7329c788bb9dde	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [13:45:13] 0612c5601b604662b3a4c1619ea53e9f	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] ebe8c217247d4cf7a6f1a01224d28218	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] fd2ceef2c8ee4fa6a1836556fa7f9340	 200 1ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] 762825828bdc43a6873c970a07738c43	 200 1ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] c9d714c8cdf84cacb0b416b6383ddd0f	 200 1ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] 45a82c912add40aa984773de2386e419	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] 44ef2a398b434038afb8059372b7e6eb	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] 871cdfb16e944114bf6a4fbd244f91a1	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] 5c6ee2312c554511a89feb4294d42b51	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] 55c4f70e48f540c5a2e0955a3ff281a8	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] 74d6dd7a966c4d9aab4d6cc913aff277	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] 8fdeee0b09b449aeba9a385a2934e957	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] 4937e7868ccf45239d203ddb161b0ce0	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] 9da8a18674184738a0af92e67097bbd8	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] 12af8681f1e34454abd7ca3c4a14ed1a	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] 34d349c0afdf4c3ba2de2f89ea6b09d7	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] c25427771d3b49bf8697c56346e086c1	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] a238e40e3bbd4db6973b870baa1fea70	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] 1f9dca798a294afe8f777eed347eb105	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] cd6e3e5ec6e442d6b0e2200c1d35e01c	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] 132aa1d899054473be9dddaab8793251	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] 3b9a1b748bd843d0b07dc2c6c68c71f9	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] 040f88d9737a4c5ca06142b7e426de31	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] 5306c1820f81446ea81fd41319c0a7c6	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] 727f47c42b6541e3bc6f7ef9d467183c	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] d850e8e10e974037881b4ff41cccf663	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:13] d9415f7de05b4dff8cf89145335ec847	 200 0ms GET /sqlite/users
+... [120441 lines of load/request noise omitted] ...
 ...
-[38;5;6m INFO[0m [13:03:14] 86fe20c766ad4b9fa1e3072baf572213	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 9ee3c475273240d6aa5570340c0f1a22	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 650b6f11e9974fb88ba6c7251c1f0d43	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 82a269f5cd674a06b220f0e5e38392ea	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 9d19eefc28784943864b3394f112f901	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 470fc0f09c1343afb445147e999669d1	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 281073b851414c58aaec372f670a0c1c	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 5e0f45f1dfea4e1887d7f4ae4e68e92e	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] ab17bc6849bb41df993301f1ec2ca960	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 2fc45fece57243bcaef816ebe258f0fd	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] ba8128792b3240538ed4a2cd492af93f	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 4bd3b34212d145f5aefc0b276ff618c0	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] e4ebcde1930a4083bb32e76f12f21427	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 2e83f36aa57040e39c932544b5eb29b7	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] d7ad51103e3642cebd91ad29e1c5a009	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] b049e6d760e841febb7940863deb1709	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] a3ddd7b00ac643d289090ec9d8ce7727	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 07de939a2acf477db78366680886b9f8	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 340e2ef914a24f229d1672d8923e7a09	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 7bc8d25a91274beaabaf72ddae9b43cd	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] b29e056942dc4fc4afc68674219fd7df	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] c1ddf54bd64b4ffea68fdce2ff189ecd	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 382aac16d588426fa2ea696f3a35bd60	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 33096d1272864c30a12233703daf3305	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] e6e6c366230b4817b7512e1b3c3a7983	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 8cd592ce577f4ee4a95cb2f525582f4c	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] de6af16389804035913b32de1075dc2d	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] cd2bbd4e5ce54821a543645e79f5a2d4	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] bdea09d73e194d55bccef3937e7b4888	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 2578c22ca574430581425d5010825bc9	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] d8479a98574143b4a2248dd60576b956	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 2518901179f64ea6b5acb3847c99542a	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 0f9989134e2f4ddea9b67926c6cba306	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] afe574000ba147458691accefa18e4de	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 9162a36db43c49c78c9c307f09fab555	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] aa85eee7c8924c16b99b8479b9100d2b	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] bea87afb46844814ac94344202f07dc8	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 54479587a6474537aa60166075446444	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] f48245cd120342f9bc16d2d3a5ff8aa7	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 9413edfd312641b59d6afbf42c5b613c	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 3d7046b8e5544b6189c664f070554595	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] e0e79b2ffb4a470999ee00f5f4ec226f	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 1263be7aaf4040b5a6a1134f02ea9558	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 9a235d92311a49649396e1abd7b9ccb6	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] a477953202a7439b871b452467bb0fc9	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] bc8b95d21ab24488b8d1c8f4ee284b85	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 50da9e7fb59e4be5945d616600c6f2a2	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:14] 8de3b592c73d416184c47c19ee9d0ae6	 200 0ms GET /sqlite/users
-[38;5;6m INFO[0m [13:03:15] server shutting down
+[38;5;6m INFO[0m [13:45:28] e36bcb99f1b546e7abe5f36484dc11d2	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 446b9922867a488ea00a00d1c207c8be	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 6cee8f1bbbb64f0c855b6fd56480a81d	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 82d5d662995447d6bc0b00efd4c66b51	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 6389e73ebd824d6186291a1b3f5832da	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] c92b2e0bdc61404c8a7158e55ec3419c	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 1aaf63971b8c43138d34e0d93db9e68c	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 65ced1e08dbb4907a395bba95b3b9be6	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 5e27e1c9be1d4b32a45b37df5a93c24f	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 75dee89fc5204bed97b6d81905c86907	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] c13039e0c94f41a8b49cb9a1f69ab8c9	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] dbaa28ecfa2a46bd9c1f29efa1bf54fb	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 62cc0ba7110846e4a69f7fa1920ccb43	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] e4338140f6134e2ab2787aa0855f754a	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] d203abdfc51e40c79606af58749ee6ea	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 0a06e2c5f3da4f84810fb5d50efec385	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 4d1e0a145415466c91bf5adb067c13f7	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] b2c2a06c3a624f1596e23166d25ec3f3	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 771c43a780b840c1a639fcb21274ee66	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 5a0eb7dc76b14dff85baf3dd29d69e0c	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 953b80454999489ab7003a42c834a4ed	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 5ed82f1694de4fa49b845b9d059d8a05	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] d60e73b869664e8b98ff7d985acb5ecc	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] ab00f18c69b84f5789ac040670813bdb	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] dd912b1f4125488ebf3c3e4f4e9dad8d	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] dd5408d103214c22bcc05f8488a799fc	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 5ccf43db56c54fe1b80718f4bbbc4044	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] dabe32bcc12741b3a3687ec682fa67f3	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] a000d27a9db1430ab8ef1c0cb866c8b4	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] edfcdd26da8346e0b23d3486abb4b9e2	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 4c0d79f5257b439a82d00d53a831d100	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] b628456751c8400bbe6330dd22d19c90	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 6325a483193047e49a331c91c1c0513c	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 22f327363cbc499d81d89eade670c9fc	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 4bbae9c91c3644049528c894eebb56c2	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 9ce5deaaf9ad46deacbf7d8a36ae33aa	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 3ad24b4f014e4a0da935db0462721566	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 85bc0bef35584ac39efd6d144dccb43e	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 529d80c9ecdc46d8bc7e70a173c5c771	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] ac7ff7f648ed4c7e9e7115e7786a1b9e	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 3796ffc236694c2a84429a6a707ba1e8	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] c73e5cb6d60c4e1a96ea00d182e7eab2	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 63badaff703c4aff84067a83afd78952	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] a3b1dd4f14cf486893c603005aeec0d4	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 1a016ae8f914422885d30e63f973ab0c	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] bc212fccfcc5470686248ccbbddc0823	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] 1b0a4e8d56d349508f85d09c195623d9	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:28] fa484386713a47d5856e00df18f87b2e	 200 0ms GET /sqlite/users
+[38;5;6m INFO[0m [13:45:29] server shutting down
 received shutdown signalreceived shutdown signalreceived shutdown signal
