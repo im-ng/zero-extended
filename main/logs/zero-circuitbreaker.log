@@ -1,0 +1,102 @@
+[38;5;6m INFO[0m [05:16:51] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [05:16:51] config overriden ./configs/.dev.env file not found.
+[38;5;8mDEBUG[0m [05:16:51] database is disabled, as dialect is not provided.
+[38;5;8mDEBUG[0m [05:16:51] redis is disabled, as redis host is not provided.
+[38;5;8mDEBUG[0m [05:16:51] file store is disabled, as FILE_STORE_ROOT is not provided.
+[38;5;8mDEBUG[0m [05:16:51] sqlite is disabled, as sqlite path is not provided.
+[38;5;8mDEBUG[0m [05:16:51] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [05:16:51] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [05:16:51] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [05:16:51] search is disabled, as SOLR_URL is not provided.
+[38;5;8mDEBUG[0m [05:16:51] nosql is disabled, as CONTACT_POINTS are not provided.
+[38;5;8mDEBUG[0m [05:16:51] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [05:16:51] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [05:16:51] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [05:16:51] container is created
+[38;5;6m INFO[0m [05:16:51] service-client app pid 8609
+[38;5;6m INFO[0m [05:16:51] no authentication mode found and disabled.
+[38;5;6m INFO[0m [05:16:51] registered static files from directory ./static
+[38;5;8mDEBUG[0m [05:16:51] metrics server is initialized
+[38;5;8mDEBUG[0m [05:16:51] metrics server started
+[38;5;6m INFO[0m [05:16:51] Starting server on port: 9090
+[38;5;6m INFO[0m [05:16:52] 7162ec73faae4a93b7351574fc4151e0	 200 8ms GET /.well-known/health
+[38;5;6m INFO[0m [05:16:52]                                     	 200 9ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:16:52] 41e931fbde284e68a669a1c1c55ac755	 200 461ms GET /keys
+[38;5;6m INFO[0m [05:16:52]                                     	 200 9ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:16:52] 5563e5f81a534f019fdeef1345a07f64	 200 464ms GET /keys
+[38;5;6m INFO[0m [05:16:52]                                     	 200 9ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:16:52] b22578b73db945e7bfcf5e204e7a07dc	 200 9ms GET /keys
+[38;5;6m INFO[0m [05:16:53]                                     	 200 50ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:16:53] 0bf53d6d331a4e0db1799ce41ba5f7f1	 200 502ms GET /keys
+[38;5;6m INFO[0m [05:16:53]                                     	 200 49ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:16:53] 183949163ee2465893e4a0126bea2510	 200 49ms GET /keys
+[38;5;6m INFO[0m [05:16:53]                                     	 200 58ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:16:53] 60ab3167a53346d697e649e9cea60001	 200 59ms GET /keys
+[38;5;6m INFO[0m [05:16:53]                                     	 200 48ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:16:53] 37b8e2b35[38;5;6m INFO[0m [05:16:53] 19fd8a1be32040[38;5;6m INFO[0m [05:16:53]          [38;5;6m INFO[0m [05:16:53] auth oauth called
+[38;5;6m INFO[0m [05:16:53] 2ac9e201dc024dc1b7cf32d49e63654f	 200 0ms GET /oauth
+[38;5;6m INFO[0m [05:16:53] auth oauth called
+[38;5;6m INFO[0m [05:16:53] auth oauth called
+[38;5;6m INFO[0m [05:16:53] a744d09cb981490f94efba8363857415	 200 0ms GET /oauth
+[38;5;6m INFO[0m [05:16:53] b20237aeee1040fdbac941dc0031155e	 200 0ms GET /oauth
+[38;5;6m INFO[0m [05:16:53] auth oauth called
+[38;5;6m INFO[0m [05:16:53] auth oauth called
+[38;5;6m INFO[0m [05:16:53] 43960a0a2d3443c5a375fcece6280b63	 200 0ms GET /oauth
+[38;5;6m INFO[0m [05:16:53] a2d6ea41213b47eeb8a918b5b95fdb42	 200 0ms GET /oauth
+[38;5;6m INFO[0m [05:16:53] auth oauth called
+[38;5;6m INFO[0m [05:16:53] b21fd278f0dd4179ab8a73b0b1ab191f	 200 0ms GET /oauth
+[38;5;6m INFO[0m [05:16:53] auth oauth called
+[38;5;6m INFO[0m [05:16:53] 5faa0fc7b95f44ae837add89a679ef34	 200 0ms GET /oauth
+[38;5;6m INFO[0m [05:16:53] auth oauth called
+... [3561 lines of load/request noise omitted] ...
+...
+[38;5;6m INFO[0m [05:17:07] e47c064751e24069a3b92d821d59648e	 200 51ms GET /keys
+[38;5;6m INFO[0m [05:17:07]                                     	 200 55ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:17:07] 5fb77461288f4d509475ecffbac8117a	 200 55ms GET /keys
+[38;5;6m INFO[0m [05:17:07]                                     	 200 58ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:17:07] 59f3fd5d73624426bb4839563190a078	 200 58ms GET /keys
+[38;5;6m INFO[0m [05:17:07]                                     	 200 51ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:17:07] cafe1943e95540dd9d665499f27e230f	 200 51ms GET /keys
+[38;5;6m INFO[0m [05:17:07]                                     	 200 51ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:17:07] 10a91b0b17b5405797a11e11b67ba9b5	 200 51ms GET /keys
+[38;5;6m INFO[0m [05:17:07]                                     	 200 51ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:17:07] 78c841c9ada3445e98f2c9d719b125ca	 200 51ms GET /keys
+[38;5;6m INFO[0m [05:17:07]                                     	 200 51ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:17:07] 5e2c1a9114604f17b38b836e073b18ff	 200 51ms GET /keys
+[38;5;6m INFO[0m [05:17:07]                                     	 200 48ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:17:07] 43d919be359e4e449c7b32d6ae8a04c3	 200 48ms GET /keys
+[38;5;6m INFO[0m [05:17:07]                                     	 200 51ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:17:07] 1046875c4c774e988400c65ef208dd0d	 200 51ms GET /keys
+[38;5;6m INFO[0m [05:17:07]                                     	 200 51ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:17:07] 36388a282a8047988acde04dfbf4aa85	 200 51ms GET /keys
+[38;5;6m INFO[0m [05:17:07]                                     	 200 55ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:17:07] e100f254ac6a43de8784bd9436c985ce	 200 55ms GET /keys
+[38;5;6m INFO[0m [05:17:07]                                     	 200 51ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:17:07] 3bd6053d55a04a3eb1feeed172add65b	 200 51ms GET /keys
+[38;5;6m INFO[0m [05:17:07]                                     	 200 51ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:17:07] 5f6aced60ca34254bb418b9c75d53aac	 200 51ms GET /keys
+[38;5;6m INFO[0m [05:17:07]                                     	 200 62ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:17:07] 1bdb699265cd4fddb3b4c49710d19f3f	 200 62ms GET /keys
+[38;5;6m INFO[0m [05:17:08]                                     	 200 53ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:17:08] 021538d5c79842fabd3221c1a84be1e3	 200 53ms GET /keys
+[38;5;6m INFO[0m [05:17:08]                                     	 200 50ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:17:08] 9162d758ed4046d1bcf9764a0d2e6321	 200 50ms GET /keys
+[38;5;160mERROR[0m [05:17:11] handler error (correlation=6c43ecc62162411386983a036561bbb2): error.RequestTimeout
+[38;5;6m INFO[0m [05:17:11] 6c43ecc62162411386983a036561bbb2	 408 2000ms GET /keys
+[38;5;160mERROR[0m [05:17:14] handler error (correlation=dd8e6fbc67d54929b506edf3e7c1daa5): error.RequestTimeout
+[38;5;6m INFO[0m [05:17:14] dd8e6fbc67d54929b506edf3e7c1daa5	 408 2000ms GET /keys
+[38;5;160mERROR[0m [05:17:17] handler error (correlation=1e05111981bd46ada7440347c4f2998f): error.RequestTimeout
+[38;5;6m INFO[0m [05:17:17] 1e05111981bd46ada7440347c4f2998f	 408 2000ms GET /keys
+[38;5;6m INFO[0m [05:17:30] e9d9f89374ee4e4b96c27dd72c618921	 200 3452ms GET /.well-known/health
+[38;5;6m INFO[0m [05:17:30] 00557113544e442fa051d85e423866fe	 200 5ms GET /.well-known/health
+[38;5;160mERROR[0m [05:17:30] handler error (correlation=9edb433b1a1847aba992434811f762d7): error.CircuitOpen
+[38;5;6m INFO[0m [05:17:30] 9edb433b1a1847aba992434811f762d7	 500 0ms GET /keys
+[38;5;6m INFO[0m [05:17:31] 77b9e582695243c29f4eb14af252e0bb	 200 6ms GET /.well-known/health
+[38;5;160mERROR[0m [05:17:32] handler error (correlation=44821f7a65e64bde8bb1d6138cff804c): error.CircuitOpen
+[38;5;6m INFO[0m [05:17:32] 44821f7a65e64bde8bb1d6138cff804c	 500 0ms GET /keys
+[38;5;6m INFO[0m [05:17:33] 0bec06892c1c430ba474d92300e6f2d0	 200 5ms GET /.well-known/health
+[38;5;6m INFO[0m [05:17:33]                                     	 200 50ms GET http://127.0.0.1:8080/oauth
+[38;5;6m INFO[0m [05:17:33] c4349200eeee49c6b5aaafdcbd3d5c1f	 200 51ms GET /keys
+[38;5;6m INFO[0m [05:17:33] 1a2f8369d7c24d8aa08fec7433fc1296	 503 12302ms GET /.well-known/health
+[38;5;6m INFO[0m [05:17:33] server shutting down
+received shutdown signalreceived shutdown signalreceived shutdown signal
