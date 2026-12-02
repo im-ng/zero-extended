@@ -1,13 +1,13 @@
 # zero head-to-head scorecard
 
-> Gate smoke · generated 2026-12-01 13:47 UTC · positioning, not ranking. Every axis names its own winner; losses stay visible.
+> Gate smoke · generated 2026-12-02 12:36 UTC · positioning, not ranking. Every axis names its own winner; losses stay visible.
 
 
 ## Run metadata
 
 | mode | generated | build | repo | framework |
 |---|---|---|---|---|
-| gate | 2026-12-01 13:47:27 UTC | 53 | ng/zero-soak | zero @ main (32b23ab) · https://gitea.pi/ng/zero.git |
+| gate | 2026-12-02 12:36:01 UTC | 55 | ng/zero-soak | zero @ main (bc8f0e2) · https://gitea.pi/ng/zero.git |
 
 ## Executive summary
 
@@ -18,23 +18,23 @@
 | fastapi | 0 of 10 |
 | axum | 0 of 10 |
 
-zero leads read-heavy throughput with **5,803 req/s** (3.4× GoFr). Remaining losses are listed in [Where we are behind](#where-we-are-behind-and-what-to-fix).
+zero leads read-heavy throughput with **5,949 req/s** (3.5× GoFr). Remaining losses are listed in [Where we are behind](#where-we-are-behind-and-what-to-fix).
 
 
 ## Honest scorecard (median of runs; raw JSON retained)
 
 | Metric | zero | gofr | fastapi | axum | Best |
 |---|---:|---:|---:|---:|---|
-| p50 [read-heavy] | 4.35 | 15.17 | 574.47 | 48.93 | zero |
-| p95 [read-heavy] | 18.43 | 65.11 | 825.63 | 66.89 | zero |
-| p99 [read-heavy] | 30.22 | 101.69 | 877.99 | 71.81 | zero |
-| rps [read-heavy] | 5803.43 | 1682.20 | 76.51 | 744.11 | zero |
+| p50 [read-heavy] | 4.03 | 14.80 | 525.61 | 48.02 | zero |
+| p95 [read-heavy] | 17.94 | 64.09 | 814.79 | 65.85 | zero |
+| p99 [read-heavy] | 32.63 | 100.69 | 853.33 | 70.72 | zero |
+| rps [read-heavy] | 5948.77 | 1709.00 | 79.68 | 753.79 | zero |
 | errors [read-heavy] | 0.00 | 0.00 | 0.00 | 0.00 | zero |
-| p50 [balanced] | 7.80 | 16.69 | 55.01 | 61.41 | zero |
-| p95 [balanced] | 32.00 | 92.10 | 2994.33 | 109.02 | zero |
-| p99 [balanced] | 68.00 | 301.14 | 5392.67 | 396.44 | zero |
-| rps [balanced] | 3121.11 | 788.67 | 53.25 | 528.77 | zero |
-| errors [balanced] | 0.00 | 0.00 | 0.06 | 0.00 | zero |
+| p50 [balanced] | 7.55 | 16.38 | 18.32 | 58.34 | zero |
+| p95 [balanced] | 30.58 | 88.85 | 1785.58 | 96.02 | zero |
+| p99 [balanced] | 53.27 | 217.86 | 2013.77 | 112.43 | zero |
+| rps [balanced] | 3334.72 | 1141.21 | 87.07 | 610.11 | zero |
+| errors [balanced] | 0.00 | 0.00 | 0.00 | 0.00 | zero |
 
 Latency in ms, throughput in req/s, errors as a rate. Percentiles use the steady stage only (warmup/spike excluded; the window is derived from each run's own timestamps, so the 10 s smoke gate and 60 s bench are both correct).
 
@@ -45,10 +45,10 @@ Latency in ms, throughput in req/s, errors as a rate. Percentiles use the steady
 
 | Framework | Idle MiB | Peak MiB | Cold start s | Binary MiB | Deps | Config lines | App LOC |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| zero | 43.15 | 60.77 | 0.00 | 32.79 | 1 | 23 | 238 |
-| gofr | 32.17 | 51.90 | 0.00 | 55.86 | 101 | 14 | 161 |
-| fastapi | 36.52 | 71.16 | 1.00 | — | 2 | 20 | 87 |
-| axum | 5.10 | 15.67 | 1.00 | 3.30 | 14 | 5 | 151 |
+| zero | 43.86 | 60.41 | 1.00 | 32.79 | 1 | 23 | 238 |
+| gofr | 32.92 | 51.18 | 1.00 | 55.86 | 101 | 14 | 161 |
+| fastapi | 36.53 | 63.93 | 2.00 | — | 2 | 20 | 87 |
+| axum | 5.14 | 17.00 | 2.00 | 3.30 | 14 | 5 | 151 |
 
 ## Run configuration
 
