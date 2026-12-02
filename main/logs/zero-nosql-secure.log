@@ -1,102 +1,102 @@
-[38;5;6m INFO[0m [13:48:46] Loaded config from file: ./configs/.env
-[38;5;6m INFO[0m [13:48:46] config loaded from: ./configs/.dev.env
-[38;5;8mDEBUG[0m [13:48:46] database is disabled, as dialect is not provided.
-[38;5;8mDEBUG[0m [13:48:46] redis is disabled, as redis host is not provided.
-[38;5;6m INFO[0m [13:48:46] connected to local file store
-[38;5;8mDEBUG[0m [13:48:46] sqlite is disabled, as sqlite path is not provided.
-[38;5;8mDEBUG[0m [13:48:46] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
-[38;5;8mDEBUG[0m [13:48:46] time-series is disabled, as INFLUXDB_URL is not provided.
-[38;5;8mDEBUG[0m [13:48:46] opentsdb is disabled, as OPENTSDB_URL is not provided.
-[38;5;8mDEBUG[0m [13:48:46] search is disabled, as SOLR_URL is not provided.
-[38;5;6m INFO[0m [13:48:46] connected to cassandra at 'cassandra:9042' (keyspace 'demo') (tls)
-[38;5;8mDEBUG[0m [13:48:46] arangodb is disabled, as ARANGO_HOST is not provided.
-[38;5;8mDEBUG[0m [13:48:46] graph is disabled, as DGRAPH_URL is not provided.
-[38;5;8mDEBUG[0m [13:48:46] pubsub is disabled, as pubsub mode is not provided.
-[38;5;6m INFO[0m [13:48:46] container is created
-[38;5;6m INFO[0m [13:48:46] nosql-example-overriden app pid 4751
-[38;5;6m INFO[0m [13:48:46] no authentication mode found and disabled.
-[38;5;160mERROR[0m [13:49:06] migration execution error
-[38;5;6m INFO[0m [13:49:06] error.CassandraConnectionFailed
-[38;5;6m INFO[0m [13:49:06] registered static files from directory ./static
-[38;5;8mDEBUG[0m [13:49:06] metrics server is initialized
-[38;5;8mDEBUG[0m [13:49:06] metrics server started
-[38;5;6m INFO[0m [13:49:06] Starting server on port: 8080
-[38;5;6m INFO[0m [13:49:06] 3b0aefc7b2564632bd93a5687d4690b8	 200 0ms GET /.well-known/health
-[38;5;6m INFO[0m [13:49:06] e3fde0c45cac442d9a5aef0e026c9c4d	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] 71c2325e84e8453b93ba7d943f68db50	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] 28e24d0fad10480cba2d5bbe77624b9d	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] d45309215f3945b3ae3897972965a513	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] 79d2149994374f79b5ca78bc024521d9	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] 2c05830c4a8e4918a93b1b5cf20104f2	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] 1a97aac917a24012939075a36f870ef0	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] feb892b42ede4b09be32ca6c49e33da9	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] 822f96b21e4b4f12a4ce12aba63e1ca5	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] 14d64492c27b4c8cb13e3b546f0a13ad	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] ffb144ec98284badb3d3e612d079a86c	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] 8fa4ce0c7c52409eacaf9ace30779417	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] c93256b26edf4c3b9f660e394f2735a9	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] 04f16fdebf834f4f8ba03303dfbd5e33	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] a52e312c13d947bf80bd29d656aed462	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] 43a090effe9d48dea48a665db6c212d4	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] f558f0f10a2747f6875c1b57848a6489	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] b43009741adb4ff1a7e2e9a4c8a4c77f	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] 54e367c6f4b649349e8887c9ff0c36e3	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] 17f86fe857354bdba27404614cc1c3b7	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] 2913be9f71774478b0672ab2c88ecf7b	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] 34711423807348bb81397f67204a4f12	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] bb413d58dad6499d8aca3d4307c99137	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] 44aac9b1e5ed47e486868b5143ca3530	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] 4002cc5347ea450ba12bcf693ea96b75	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:06] 7dd39e8ca8a34818b86cfb5640b3eedd	 200 0ms GET /
-... [3725 lines of load/request noise omitted] ...
+[38;5;6m INFO[0m [12:32:41] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [12:32:41] config loaded from: ./configs/.dev.env
+[38;5;8mDEBUG[0m [12:32:41] database is disabled, as dialect is not provided.
+[38;5;8mDEBUG[0m [12:32:41] redis is disabled, as redis host is not provided.
+[38;5;6m INFO[0m [12:32:41] connected to local file store
+[38;5;8mDEBUG[0m [12:32:41] sqlite is disabled, as sqlite path is not provided.
+[38;5;8mDEBUG[0m [12:32:41] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [12:32:41] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [12:32:41] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [12:32:41] search is disabled, as SOLR_URL is not provided.
+[38;5;6m INFO[0m [12:32:41] connected to cassandra at 'cassandra:9042' (keyspace 'demo') (tls)
+[38;5;8mDEBUG[0m [12:32:41] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [12:32:41] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [12:32:41] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [12:32:41] container is created
+[38;5;6m INFO[0m [12:32:41] nosql-example-overriden app pid 4770
+[38;5;6m INFO[0m [12:32:41] no authentication mode found and disabled.
+[38;5;160mERROR[0m [12:33:01] migration execution error
+[38;5;6m INFO[0m [12:33:01] error.CassandraConnectionFailed
+[38;5;6m INFO[0m [12:33:01] registered static files from directory ./static
+[38;5;8mDEBUG[0m [12:33:01] metrics server is initialized
+[38;5;8mDEBUG[0m [12:33:01] metrics server started
+[38;5;6m INFO[0m [12:33:01] Starting server on port: 8080
+[38;5;6m INFO[0m [12:33:01] c08fbf4db7864156a02a4ca3b9fb1d00	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [12:33:01] 08673e2bf43a474080a64ca6706b0756	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] 9ee521325c6f499e991edbd98a2606ce	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] bda460eaa0974469b355f30cc026bba6	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] 9c7b849a17c343f99bfb8081190c8bcd	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] f7438d6b8c1d4890848707227c7e0edf	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] 1d67218d634d4fe1b43ba8cb754b5f9e	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] f42f15abfd26450ba94d0d55844fe087	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] 4d17e9019d5f47dbb03ce445268cb56c	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] 34353e8f8cd849dea79755501b06d084	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] ee83f72905374e5abce9f8b371051847	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] ab7202fc1e424c2bab11a21b140a16e8	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] 9e549a4507544b57ae4e00dc7dcc1647	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] 021f71a6c76f4a1b93728abb96f7b357	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] abe312498e334fa7ac3f92eef5c7d7ea	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] 0a83d222c26c4302ab9f12f82e87b074	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] f6401fcbc20b420cbb6c7318ce382251	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] 204adf27e0374da38eda4b446d002253	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] 503a0d33ac5e48feb289c4ed73e98507	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] 1ad15d27f51842a2b8e965f94b0ded03	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] 08f645659bb140639cd73e1a819adb48	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] 0cbda9ebbc64452482528ccc5ccfb311	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] 8912a88b8c0f416db1f5c80b67df13c9	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] 83ad691b5c1545f1a7856396ab4ffd32	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] a7e9628517b84acf8e12ca2be21f2061	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] 473287aa82ea4e41a622407b20c9b693	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:01] 4f0eb381fe984f93be41ffc298af0fd5	 200 0ms GET /
+... [21548 lines of load/request noise omitted] ...
 ...
-[38;5;6m INFO[0m [13:49:11] 89df47c6e2264d35947a45155396caaf	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:11] 3e69e65b65764b219e8466abc5aee66d	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:11] 2199a919b6584796a5d39ef81fd00a33	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:11] 8de4323c00e04615901de2e435789da5	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:12] 95177be2261642ba921200a8cf94b570	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:12] 135983d4da9542c08ca6f34148ab3812	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:12] 78ec39f88df64de6ae163d0e37b87026	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:12] 5273eedc18ac44e59e1e029e8e07752c	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:12] feef08dbd5784ecfac1057fb62202028	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:12] 2ede1d17316d49288eda9b58e8744c84	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:12] 378b13eae7404449a2da895b772cf353	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:12] eed1736c0d8b4fac8f9234eda5892cf9	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:14] 05bc93498a78462f85922351170122cc	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:14] 74b95f8b61c34053a983b9f47ec2f338	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:14] 9200afdd294f42ac9ac59e7e5e3ca83b	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:14] bbff61d9d7394d9999c940f2b8de76a2	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:14] d8aabcb7a4b344d188b00e2c65eac97b	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:14] 7e56295a581a4582b86d027def5c17f0	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:14] 041da20f4b4c41fcab8c62acd8ab8aa3	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:14] ea9e227c6f374ebe9d3d4243d4be77fc	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:14] 9ea41e418c3e4e66bbb3ed06fc4b599b	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:15] 4bfdbe72d7ae4c51bda4589c4f68868d	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:15] 35df2b089a8640e8b7b9866bf6233ec4	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:15] 3cbbdec4f22341799e38311bea653eda	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:15] e476cbfb23f64c5a9128ea7342fa0872	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:15] 59450257179642a9b30a4cfaac13ead2	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:15] 872cb4d59fe646ababb809d6da5d6c82	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:15] a014b554bf054633beaa5299e84c7ea5	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:15] 04132691ddf44c02b68730d33a500e77	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:17] e02b6b7cba5741de9d6cee5102a992bd	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:17] 2ba410c8cefe45b39743adbe952d9372	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:17] dbfddbc083cb49b69ab55fa5e757ee97	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:17] 8bd5d1be905f4726924755948742d53f	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:17] b58db9c4cf2b4b0f9b0650ef6ca72df2	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:19] f9872a458cb649d0b8c42be3c052513d	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:20] c4609b37400040d7b3cad8354cf6bae3	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:20] 8d302be82bf44314b75a43bcc52636d3	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:20] 4cf243e0084349bb805f62a87124c375	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:20] 1a8807e066d14d88b0dc993f53e0f43c	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:20] 96840ff05260464b976f3512d1b7eb12	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:23] server shutting down
-received shutdown signalreceived shutdown signal[38;5;160mERROR[0m [13:49:26] handler error (correlation=856a648ec9cf42ac80c9d52a9e65452b): error.CassandraConnectionFailed
-[38;5;6m INFO[0m [13:49:26] 856a648ec9cf42ac80c9d52a9e65452b	 500 20002ms GET /users
-[38;5;6m INFO[0m [13:49:26] 239921c6778d4c73b223e62339a4f1b7	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:26] 49cfe6b9f9a5429485515491111e5461	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:26] be422134caf84388bd2ae951b507305e	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:26] 5652a40f66134f4682fe1b122ac81da4	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:26] 8a721623109a4ef4bbc50550e47e3d61	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:26] 3cff600a8d524abeab63edbd02467f64	 200 0ms GET /
-[38;5;6m INFO[0m [13:49:26] 317a347366db4f6286e7418d56aefba3	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:05] 007e71aed6f141349a42be96713a5c8f	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:05] 83d33dd97f3e492688e48342f4ca930f	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:05] 90db2a73cc75446699b272f1de840973	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:05] c69d2df88c2d4d8c8a00a829f611368a	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:06] 183b9cb0285a4c0abbb1c79051348512	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:06] 0290e1bb1879425f92eb91447a6d6bd9	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:06] 06b9fe42a4744031994f2c80e8232376	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:06] e0a628b49b9847e992de043f2b20575f	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:06] a4523606853f492e873e6e54cdf4981f	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:06] d7f3c6985ef04a4eb3f0331a0e17662b	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:06] 7549e48b5e494e8987725c288030f986	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:06] c23e71ab505f429394020c0acb92a949	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:06] 40829b4ea74f4ced90957e04c79f5078	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:06] 66344470bab94a8384962b167bb54798	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:07] 56760b7ae92e426b8c366a4d55301917	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:07] 272f4158794d47039978b7e710dc82f6	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:07] 6acb5ce782754fb59173eb374dc98747	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:07] 4aa6e551b75b442caf16a93b5751a5a4	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:07] 47d1f05ddd474b6fb5f2a4dcbeb8f81e	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:07] 0b373e621363454395c4e1919e53dda0	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:07] 5b9d8ddc43b142eaa3d8980dca5897a5	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:07] e048aa2cb3d44ef98255ed139fddce62	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:07] ed82d0276dde414a9351c5d5b44aa3fa	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:08] 972f3855833a41899aa25c9c9d66d9cf	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:08] 7bbfbedcb4b749fb990badf0c0c1e6c7	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:08] 4b30ebd6fafe41caa16abde00b582f66	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:08] db68965483824a09baeafc64a388171b	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:08] 1e3f2b8e2c53460bb559211c051059b8	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:09] 6d8c10224d234411a922043133c02329	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:09] 27fc0df534534a9391821544e665674d	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:09] 5fe0b2bb5ed74d64a597e85d9a8c6615	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:09] 41135b1677d942ca82f472ad5879575a	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:10] 6b524191ba8c484dbba1b42c5431b811	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:10] 6f3a64750d404166ac2210809caa0c6c	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:10] af68c62984c0426d9acb484bfbb4bbb2	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:11] 2e08ef2626c143669a228e0648d5326c	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:11] e7cd6c0d86244d4787d0f5b57638a1c6	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:11] e7b167d7a94848fd9636468370dd9fb7	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:12] 6a5b896f4ce44876bc2b6ebdaa80fcc2	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:12] b432cbe37a4f44ac9e47245891708863	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:13] ab0947decbd14fcb860dc843427691f5	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:13] 1f80dfd71f514812a6fa796c5191482b	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:14] 9ca413ca2e294dbba18580524f08fb3d	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:14] d143726955814193bf76f76c9fbf2944	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:14] c53709f238074b5589ccb5fd4a311c31	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:15] 7a94c3d0e62948eab21e94ab6d4dcf0d	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:15] b6e080f29399486bb17a1b26fb56cb35	 200 0ms GET /
+[38;5;6m INFO[0m [12:33:17] server shutting down
+received shutdown signalreceived shutdown signal[38;5;160mERROR[0m [12:33:21] handler error (correlation=b99ce3de130b4953a71867a2cdc48988): error.CassandraConnectionFailed
+[38;5;6m INFO[0m [12:33:21] b99ce3de130b4953a71867a2cdc48988	 500 20002ms GET /users

@@ -1,102 +1,102 @@
-[38;5;6m INFO[0m [13:42:20] Loaded config from file: ./configs/.env
-[38;5;6m INFO[0m [13:42:20] config loaded from: ./configs/.dev.env
-[38;5;6m INFO[0m [13:42:21] generating database connection string for postgres
-[38;5;6m INFO[0m [13:42:21] connected to postgres user to zero_basic_secure database at '172.22.0.8:5432' (tls)
-[38;5;8mDEBUG[0m [13:42:21] redis is disabled, as redis host is not provided.
-[38;5;6m INFO[0m [13:42:21] connected to local file store
-[38;5;8mDEBUG[0m [13:42:21] sqlite is disabled, as sqlite path is not provided.
-[38;5;8mDEBUG[0m [13:42:21] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
-[38;5;8mDEBUG[0m [13:42:21] time-series is disabled, as INFLUXDB_URL is not provided.
-[38;5;8mDEBUG[0m [13:42:21] opentsdb is disabled, as OPENTSDB_URL is not provided.
-[38;5;8mDEBUG[0m [13:42:21] search is disabled, as SOLR_URL is not provided.
-[38;5;8mDEBUG[0m [13:42:21] nosql is disabled, as CONTACT_POINTS are not provided.
-[38;5;8mDEBUG[0m [13:42:21] arangodb is disabled, as ARANGO_HOST is not provided.
-[38;5;8mDEBUG[0m [13:42:21] graph is disabled, as DGRAPH_URL is not provided.
-[38;5;8mDEBUG[0m [13:42:21] pubsub is disabled, as pubsub mode is not provided.
-[38;5;6m INFO[0m [13:42:21] container is created
-[38;5;6m INFO[0m [13:42:21] basic-overriden app pid 494
-[38;5;6m INFO[0m [13:42:21] no authentication mode found and disabled.
-[38;5;6m INFO[0m [13:42:21] registered static files from directory ./static
-[38;5;8mDEBUG[0m [13:42:21] metrics server is initialized
-[38;5;8mDEBUG[0m [13:42:21] metrics server started
-[38;5;6m INFO[0m [13:42:21] Starting server on port: 8080
-[38;5;6m INFO[0m [13:42:21] 509ddbaf5d6e45aeb53193a7096e05d5	 200 0ms GET /.well-known/health
-[38;5;6m INFO[0m [13:42:22] 00269b64214e42ea85b96796635c32d6	 200 0ms GET /json
-[38;5;6m INFO[0m [13:42:22] 2ffba8e593074ca3883705fdd26616c5	 200 0ms GET /json
-[38;5;6m INFO[0m [13:42:22] f7d9e9d37fab449783afed5671595faf	 200 0ms GET /json
-[38;5;6m INFO[0m [13:42:22] 773da7ed801242d9ae44b8fd0d31050d	 200 0ms GET /json
-[38;5;6m INFO[0m [13:42:22] 968c9537067a423aa77d2d438719e2fc	 200 0ms GET /json
-[38;5;6m INFO[0m [13:42:22] 68c7c284365347959cac2f5a38dd2b68	 200 0ms GET /json
-[38;5;6m INFO[0m [13:42:22] 4b06aae5cc8949b1b0ed9201a1be02f7	 200 0ms GET /json
-[38;5;6m INFO[0m [13:42:22] debug message
-[38;5;6m INFO[0m [13:42:22] 934b174fa257428abdf6e83815efd6b4	 200 0ms GET /json
-[38;5;6m INFO[0m [13:42:22] debug message
-[38;5;6m INFO[0m [13:42:22] 73b3806ad72743d18d629fdbef623e6a	 200 0ms GET /keys
-[38;5;6m INFO[0m [13:42:22] debug message
-[38;5;6m INFO[0m [13:42:22] bd8180f805bc498bb7959ad1293b4be4	 200 0ms GET /json
-[38;5;6m INFO[0m [13:42:22] 093e3509660a45f69d745cce7a1654ef	 200 0ms GET /keys
-[38;5;6m INFO[0m [13:42:22] debug message
-[38;5;6m INFO[0m [13:42:22] a23af8b89e7d49ffbc28f0de8c94a496	 200 0ms GET /
-[38;5;6m INFO[0m [13:42:22] cd0502f430ba4671ab156f5cf95cb6c9	 200 0ms GET /json
-[38;5;6m INFO[0m [13:42:22] debug message
-[38;5;6m INFO[0m [13:42:22] cd290777899f4be8a46163d32ab5ee0f	 200 0ms GET /
-[38;5;6m INFO[0m [13:42:22] b9c493b7d0bb467dbefbef96ed031a31	 200 0ms GET /
-[38;5;6m INFO[0m [13:42:22] debug message
-[38;5;6m INFO[0m [13:42:22] e93e6f6c5ce744c3a1d1d6e43b326fa6	 200 0ms GET /
-[38;5;6m INFO[0m [13:42:22] debug message
-[38;5;6m INFO[0m [13:42:22] 0353f8ed825246d5adab10126bcdd76a	 200 2ms GET /
-[38;5;6m INFO[0m [13:42:22] 16eebe286fca4819afbceffd9bd7acf7	 200 0ms GET /json
-[38;5;6m INFO[0m [13:42:22] a30b5d70ca394762b3ebcef37febde80	 200 0ms GET /json
-[38;5;6m INFO[0m [13:42:22] d4ecf445953a44cc83cb3e92828e71bc	 200 0ms GET /json
-... [465841 lines of load/request noise omitted] ...
+[38;5;6m INFO[0m [12:26:27] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [12:26:27] config loaded from: ./configs/.dev.env
+[38;5;6m INFO[0m [12:26:29] generating database connection string for postgres
+[38;5;6m INFO[0m [12:26:29] connected to postgres user to zero_basic_secure database at '172.22.0.5:5432' (tls)
+[38;5;8mDEBUG[0m [12:26:29] redis is disabled, as redis host is not provided.
+[38;5;6m INFO[0m [12:26:29] connected to local file store
+[38;5;8mDEBUG[0m [12:26:29] sqlite is disabled, as sqlite path is not provided.
+[38;5;8mDEBUG[0m [12:26:29] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [12:26:29] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [12:26:29] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [12:26:29] search is disabled, as SOLR_URL is not provided.
+[38;5;8mDEBUG[0m [12:26:29] nosql is disabled, as CONTACT_POINTS are not provided.
+[38;5;8mDEBUG[0m [12:26:29] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [12:26:29] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [12:26:29] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [12:26:29] container is created
+[38;5;6m INFO[0m [12:26:29] basic-overriden app pid 497
+[38;5;6m INFO[0m [12:26:29] no authentication mode found and disabled.
+[38;5;6m INFO[0m [12:26:29] registered static files from directory ./static
+[38;5;8mDEBUG[0m [12:26:29] metrics server is initialized
+[38;5;8mDEBUG[0m [12:26:29] metrics server started
+[38;5;6m INFO[0m [12:26:29] Starting server on port: 8080
+[38;5;6m INFO[0m [12:26:29] 5da5ba3d715e49e2a0cb71319511ee12	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [12:26:29] debug message
+[38;5;6m INFO[0m [12:26:29] 74d6cc3e51fe46688b6145bca90064ee	 200 0ms GET /
+[38;5;6m INFO[0m [12:26:29] ad403d2588dd4c23aa46bdf523b769cd	 200 0ms GET /json
+[38;5;6m INFO[0m [12:26:29] debug message
+[38;5;6m INFO[0m [12:26:29] debug message
+[38;5;6m INFO[0m [12:26:29] ab9cb47eead8482fbcf64d4c5ea37637	 200 0ms GET /json
+[38;5;6m INFO[0m [12:26:29] 9da22b1a42bf4aad99c23c62f181e4a9	 200 0ms GET /
+[38;5;6m INFO[0m [12:26:29] 0cf51e271d50430e94019686a660162c	 200 0ms GET /keys
+[38;5;6m INFO[0m [12:26:29] d63887ad1dd541d4b66168ec904c8708	 200 0ms GET /json
+[38;5;6m INFO[0m [12:26:29] 2baf5ddff02c48b0bbe4d78f76ed3c3f	 200 0ms GET /json
+[38;5;6m INFO[0m [12:26:29] 3065a02fefe54e39ac302eb6bae17f7d	 200 0ms GET /json
+[38;5;6m INFO[0m [12:26:29] debug message
+[38;5;6m INFO[0m [12:26:29] a0d56952148742ab9f483a32879c8fd8	 200 0ms GET /keys
+[38;5;6m INFO[0m [12:26:29] debug message
+[38;5;6m INFO[0m [12:26:29] 06d31f3ff9384a808bc33674b3b3d557	 200 0ms GET /
+[38;5;6m INFO[0m [12:26:29] debug message
+[38;5;6m INFO[0m [12:26:29] 1b51820a84264f499ab37ee97e3c6292	 200 0ms GET /
+[38;5;6m INFO[0m [12:26:29] debug message
+[38;5;6m INFO[0m [12:26:29] a26be4e9656f47189bd9ccd9809fd869	 200 0ms GET /keys
+[38;5;6m INFO[0m [12:26:29] debug message
+[38;5;6m INFO[0m [12:26:29] 88690d1cefd24a3a8083136b293940ae	 200 0ms GET /
+[38;5;6m INFO[0m [12:26:29] debug message
+[38;5;6m INFO[0m [12:26:29] 9d6d2f451b3143d5ac6949de9130ae58	 200 0ms GET /keys
+[38;5;6m INFO[0m [12:26:29] f26c08d0aed34393a2d723ea5a3378b6	 200 0ms GET /json
+[38;5;6m INFO[0m [12:26:29] debug message
+[38;5;6m INFO[0m [12:26:29] ece58fefa96b4fa4858167fac3fb63fd	 200 0ms GET /keys
+[38;5;6m INFO[0m [12:26:29] debug message
+... [379095 lines of load/request noise omitted] ...
 ...
-[38;5;6m INFO[0m [13:42:37] debug message
-[38;5;6m INFO[0m [13:42:37] 5d9dc8a65c29466b8763bae00230480b	 200 0ms GET /keys
-[38;5;6m INFO[0m [13:42:37] dbc3dfa5f24b4926984f0eb768cdad78	 200 0ms GET /
-[38;5;6m INFO[0m [13:42:37] debug message
-[38;5;6m INFO[0m [13:42:37] 93fb2002a48345cb9c876914cd34842d	 200 0ms GET /db
-[38;5;6m INFO[0m [13:42:37] debug message
-[38;5;6m INFO[0m [13:42:37] debug message
-[38;5;6m INFO[0m [13:42:37] 89f4196f0f4944e8a02ebc302ff7d7d1	 200 0ms GET /
-[38;5;6m INFO[0m [13:42:37] 1ecb99e4bca24a6888eeacf19c61a932	 200 0ms GET /keys
-[38;5;6m INFO[0m [13:42:37] debug message
-[38;5;6m INFO[0m [13:42:37] db983eb43c9546d7bc54c5e89c08cb8b	 200 0ms GET /keys
-[38;5;6m INFO[0m [13:42:37] debug message
-[38;5;6m INFO[0m [13:42:37] b1d59a4d255b466a954a04edb0460bc3	 200 0ms GET /db
-[38;5;6m INFO[0m [13:42:37] debug message
-[38;5;6m INFO[0m [13:42:37] 114cda7de0c94cf4b825a63f840c994d	 200 0ms GET /
-[38;5;6m INFO[0m [13:42:37] debug message
-[38;5;6m INFO[0m [13:42:37] 268f946b49f84075b511638fe73bd686	 200 0ms GET /keys
-[38;5;6m INFO[0m [13:42:37] 9eecdfcd26f24819a1dd34b94b213895	 200 0ms GET /keys
-[38;5;6m INFO[0m [13:42:37] debug message
-[38;5;6m INFO[0m [13:42:37] 1faf5afa14aa4f4e92b74903da3f0cae	 200 0ms GET /keys
-[38;5;6m INFO[0m [13:42:37] 8641b1b4b13a4990bc8b4164b3b38277	 200 0ms GET /
-[38;5;6m INFO[0m [13:42:37] 8ee81ae365474272aef95385634352ca	 200 0ms GET /db
-[38;5;6m INFO[0m [13:42:37] debug message
-[38;5;6m INFO[0m [13:42:37] 6f3e56a551474a629759f34fff11ac31	 200 0ms GET /keys
-[38;5;6m INFO[0m [13:42:37] d904f5502aaa4ee99f5b4b55a240eab4	 200 0ms GET /db
-[38;5;6m INFO[0m [13:42:37] debug message
-[38;5;6m INFO[0m [13:42:37] c99af5ca36574b9a9d87db88a9a177d0	 200 0ms GET /keys
-[38;5;6m INFO[0m [13:42:37] debug message
-[38;5;6m INFO[0m [13:42:37] a56ea5e6c34b4e5082532bdea7ecfdce	 200 0ms GET /keys
-[38;5;6m INFO[0m [13:42:37] edb2ab4d65b049bcab1790bc4bc7a682	 200 0ms GET /db
-[38;5;6m INFO[0m [13:42:37] debug message
-[38;5;6m INFO[0m [13:42:37] d999ba4a7db34b9c8655cbea410fe764	 200 0ms GET /keys
-[38;5;6m INFO[0m [13:42:37] debug message
-[38;5;6m INFO[0m [13:42:37] 4407a64fe8bf4d3fb47950d08a3ad857	 200 0ms GET /keys
-[38;5;6m INFO[0m [13:42:37] 88b5a22a1d70491c82e14811ee1a182e	 200 2ms GET /db
-[38;5;6m INFO[0m [13:42:37] 0b19e870567d481e848c9170f7af68d9	 200 0ms GET /db
-[38;5;6m INFO[0m [13:42:37] debug message
-[38;5;6m INFO[0m [13:42:37] 328d30f826724eecb863bb628554a980	 200 0ms GET /keys
-[38;5;6m INFO[0m [13:42:37] 2abbab0a491044bd8683c9076850bf59	 200 0ms GET /db
-[38;5;6m INFO[0m [13:42:37] 8000384e8a2c452ca8dbe488c8f0c7e5	 200 0ms GET /db
-[38;5;6m INFO[0m [13:42:37] bba44b6f5afc4fbca48a81cbefb88b41	 200 0ms GET /db
-[38;5;6m INFO[0m [13:42:37] d679452229dd48c2bf2d554d58710aa4	 200 0ms GET /db
-[38;5;6m INFO[0m [13:42:38] debug message
-[38;5;6m INFO[0m [13:42:38] 56413452f616439594f19d246759108a	 200 0ms GET /
-[38;5;6m INFO[0m [13:42:41] 85dd0ea09dc447249c9f74ddfe7e0879	 200 0ms GET /.well-known/health
-[38;5;6m INFO[0m [13:42:42] 84dd10304f734b9c83e9f71d7d9b38c7	 200 0ms GET /.well-known/health
-[38;5;6m INFO[0m [13:42:42] debug message
-[38;5;6m INFO[0m [13:42:42] f0dbb168ff024b6bad235c8ae6f735c3	 200 0ms GET /
-[38;5;6m INFO[0m [13:42:42] server shutting down
+[38;5;6m INFO[0m [12:26:44] 2dd26d4500a14351a15195156d42b2de	 200 0ms GET /db
+[38;5;6m INFO[0m [12:26:44] 1c03fa3aeebf4bf48a9778204c3885be	 200 0ms GET /
+[38;5;6m INFO[0m [12:26:44] 3315d4f20ea0481c98e86879a805ab46	 200 0ms GET /keys
+[38;5;6m INFO[0m [12:26:44] debug message
+[38;5;6m INFO[0m [12:26:44] 7309746864364dc29694471334a674cc	 200 0ms GET /
+[38;5;6m INFO[0m [12:26:44] bcd7fed9d39c4bbca3323c6310241b18	 200 0ms GET /keys
+[38;5;6m INFO[0m [12:26:44] debug message
+[38;5;6m INFO[0m [12:26:44] debug message
+[38;5;6m INFO[0m [12:26:44] 7dea41b372c54a67aea06f11ea6df459	 200 0ms GET /
+[38;5;6m INFO[0m [12:26:44] 004206d6c5dd452e9f64dba6e26b7d8c	 200 0ms GET /keys
+[38;5;6m INFO[0m [12:26:44] 431477810ef742169a424291cbf9c769	 200 0ms GET /db
+[38;5;6m INFO[0m [12:26:44] debug message
+[38;5;6m INFO[0m [12:26:44] debug message
+[38;5;6m INFO[0m [12:26:44] c06e66a5e5eb4a24be54eac196a0fa49	 200 0ms GET /
+[38;5;6m INFO[0m [12:26:44] 7354faaf6ef7458a92d937613e31c2f5	 200 0ms GET /
+[38;5;6m INFO[0m [12:26:44] debug message
+[38;5;6m INFO[0m [12:26:44] abf14e1eb0cb4826bf89bf9953ee483b	 200 0ms GET /keys
+[38;5;6m INFO[0m [12:26:44] debug message
+[38;5;6m INFO[0m [12:26:44] 8125b54574254919a4fb5cdbf1c28ad6	 200 0ms GET /keys
+[38;5;6m INFO[0m [12:26:44] debug message
+[38;5;6m INFO[0m [12:26:44] 4115e315fe574f50b21cda19b651194f	 200 0ms GET /
+[38;5;6m INFO[0m [12:26:44] debug message
+[38;5;6m INFO[0m [12:26:44] 11ffc8b44f664f869ed6301143a90345	 200 0ms GET /db
+[38;5;6m INFO[0m [12:26:44] 40f87d8ecc9c414ea5f50bc72f85be09	 200 0ms GET /keys
+[38;5;6m INFO[0m [12:26:44] debug message
+[38;5;6m INFO[0m [12:26:44] f11442e1582f4e5283c7f4455421c9a8	 200 0ms GET /keys
+[38;5;6m INFO[0m [12:26:44] debug message
+[38;5;6m INFO[0m [12:26:44] 09dfde6d2b8046b8a8b8511c3610e8ce	 200 0ms GET /db
+[38;5;6m INFO[0m [12:26:44] c5458c4fd4b8438393fa9362f3097529	 200 0ms GET /
+[38;5;6m INFO[0m [12:26:44] 3696992c5b2f4a808e311688f6521179	 200 0ms GET /db
+[38;5;6m INFO[0m [12:26:44] debug message
+[38;5;6m INFO[0m [12:26:44] c5b4f13cdc5345f596842f66a8ee2d4c	 200 0ms GET /
+[38;5;6m INFO[0m [12:26:44] aac6178b63c14588b640c42913563b2a	 200 0ms GET /db
+[38;5;6m INFO[0m [12:26:44] debug message
+[38;5;6m INFO[0m [12:26:44] d5e203364e6e4d35b4e17b10cd983636	 200 0ms GET /
+[38;5;6m INFO[0m [12:26:44] debug message
+[38;5;6m INFO[0m [12:26:44] 76492c27ac50405eab0f6a9950c2f54e	 200 0ms GET /keys
+[38;5;6m INFO[0m [12:26:44] 43cf02a86d6f46ec96bf2d1fbad80b0d	 200 0ms GET /db
+[38;5;6m INFO[0m [12:26:44] fb5b782dc39549d795889aaaca63ea48	 200 0ms GET /db
+[38;5;6m INFO[0m [12:26:44] d8a47bbca8a8497e8686354be87826ab	 200 0ms GET /db
+[38;5;6m INFO[0m [12:26:44] 600c93b113ac4227b3f06e5dbf1c4934	 200 0ms GET /db
+[38;5;6m INFO[0m [12:26:44] 6ad9ac6f5e7045e39628f097680f0f74	 200 0ms GET /db
+[38;5;6m INFO[0m [12:26:45] debug message
+[38;5;6m INFO[0m [12:26:45] ab83f6d786ec49efb47eb2baaab121d4	 200 0ms GET /
+[38;5;6m INFO[0m [12:26:48] f8fea8d1c38c499fa0fbff327c44ef13	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [12:26:49] fd1d7380359a48ddbbfe41a4d88c6b80	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [12:26:49] debug message
+[38;5;6m INFO[0m [12:26:49] 2b5b8de62e4840ee8783fcc85f850bfa	 200 0ms GET /
+[38;5;6m INFO[0m [12:26:49] server shutting down
 received shutdown signalreceived shutdown signalreceived shutdown signal
