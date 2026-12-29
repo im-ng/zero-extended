@@ -1,95 +1,99 @@
-[38;5;6m INFO[0m [04:26:11] Loaded config from file: ./configs/.env
-[38;5;6m INFO[0m [04:26:11] config overriden ./configs/.dev.env file not found.
-[38;5;6m INFO[0m [04:26:13] generating database connection string for postgres
-[38;5;6m INFO[0m [04:26:13] connected to postgres user to zero_graphql database at '172.22.0.13:5432'
-[38;5;8mDEBUG[0m [04:26:13] redis is disabled, as redis host is not provided.
-[38;5;8mDEBUG[0m [04:26:13] file store is disabled, as FILE_STORE_ROOT is not provided.
-[38;5;8mDEBUG[0m [04:26:13] sqlite is disabled, as sqlite path is not provided.
-[38;5;8mDEBUG[0m [04:26:13] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
-[38;5;8mDEBUG[0m [04:26:13] time-series is disabled, as INFLUXDB_URL is not provided.
-[38;5;8mDEBUG[0m [04:26:13] opentsdb is disabled, as OPENTSDB_URL is not provided.
-[38;5;8mDEBUG[0m [04:26:13] search is disabled, as SOLR_URL is not provided.
-[38;5;8mDEBUG[0m [04:26:13] nosql is disabled, as CONTACT_POINTS are not provided.
-[38;5;8mDEBUG[0m [04:26:13] arangodb is disabled, as ARANGO_HOST is not provided.
-[38;5;8mDEBUG[0m [04:26:13] graph is disabled, as DGRAPH_URL is not provided.
-[38;5;8mDEBUG[0m [04:26:13] pubsub is disabled, as pubsub mode is not provided.
-[38;5;6m INFO[0m [04:26:13] container is created
-[38;5;6m INFO[0m [04:26:13] start app pid 6505
-[38;5;6m INFO[0m [04:26:13] no authentication mode found and disabled.
-[38;5;6m INFO[0m [04:26:13] migration table created
-[38;5;6m INFO[0m [04:26:13] 1760947200: migration completed  
-[38;5;6m INFO[0m [04:26:13] registered static files from directory ./static
-[38;5;8mDEBUG[0m [04:26:13] metrics server is initialized
-[38;5;8mDEBUG[0m [04:26:13] metrics server started
-[38;5;6m INFO[0m [04:26:13] Starting server on port: 8080
-[38;5;6m INFO[0m [04:26:13] bf9648e8fb534c56b40b10e141a66f15	 200 0ms GET /.well-known/health
-[38;5;6m INFO[0m [04:26:13] 603114521d8c49c399e06892399fe78c	 200 1ms POST /graphql
-[38;5;6m INFO[0m [04:26:14] a2aa759c4bc44fa1bbbd61aafcf907dc	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:14] b2c1ae42cecc435b92ad1e0a54530baf	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:14] 8cfcf25f23e340b98b8068f7c651c1a7	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:14] 021206eaf7fa47fd88a17460816c8ae4	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:14] 96648c5cb55a4922b3211bcb6ddef1ab	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:15] bbe32a3ded6640d7bcd043a44c9a3f1f	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:15] 24426e5e6bee4fccb6981edd736fe92c	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:15] 96ffc909560f4b198e5ad4264c35a63c	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:15] d7693b80b9f348b6bb919e71107db0cb	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:16] 0054b32947774b3e9f8869cc1541ae08	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:16] fddf2271b58c4e69a796b8a76bf6fc79	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:16] d76468388fb747e5a65865011f1d6d4f	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:16] 2f0b68ec9dcc4226844cad476e7984fd	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:16] d7002415fd26461588b33cec7b75ca9f	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:17] 8dd5b3b1293a4d4e8dbcd46500607b31	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:17] 913f19bef6f044b7986a6fda415f5b48	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:17] 9ff5e43254df4c3ebc00c8a9a0e0c2a9	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:17] bd5013c3547140399cc37fd0844a1033	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:18] e4ef8252013e42e498d32d27b239f9c7	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:18] 0898bce26d654d9cb175f7794f601910	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:18] 01f99bbd3e0143d7b8f60ae9b41264e2	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:18] 095901b6829b4f5e94c295f9db09344d	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:18] 8313befbff5445d5859d4123205bd5e3	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:19] 84453861d00f4a98b300ca2874aaa57e	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:19] da02c052d67e4b05ac805b6a22ffa323	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:19] fac9e70347db48e093ca4443e030d452	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:19] ac5e2728470c4e68af92ba1c449b7b8e	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:19] a7c1012c551e4d40acf83910836b3dcb	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:20] 89f86e74ddd546ca9da039b0db7e7e96	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:20] 86da4c54fb4249cebb2dfdd538fedb77	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:20] 560672f9f2d94fb19624c5d19d857277	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:20] be785ba33a1a4e1fb17c8e494e1ac588	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:21] 3470323af9324bb5ba6b3846054c0f02	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:21] f7005432fd5d470a8277cd9680816712	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:21] ac80784df489425a8013336f243084f1	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:21] c5e7618864d1426e8c1641a9b978c6a8	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:21] 668d4af2d571465890dfbe6c9d424b49	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:22] 7ec68b1a2dae4d8f85149d63db50b81c	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:22] abd56e3935bf4212858ba4e47f65142a	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:23] ec53154f92214e54aa1ebd2584231ae5	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:23] 21f4be8888ac4be18a94a299dc517327	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:23] 2a1c0d0f44a747cbb865f1c3d236d55f	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:23] 661c1c0eacaa4bfcb5bd446b4086b813	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:24] 218d8b9d44d64dbfa6380174306f7738	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:24] 147aaeb50f4b4b1f899a43d969656128	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:24] 72c82d5549df4fdc89d6135cec0215b9	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:24] 314e4dd655ad43e19457d3ac7d32f630	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:24] f4269cbcc60f4e29b65adc6643a95c27	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:25] 12595f3f0ff04caa894c9dead7a31beb	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:25] a1f3bfe33f914b67b3feba7fdffe2377	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:25] 6d6f9c8ed660460e80819f4fd78aea64	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:25] f02a9a7dc05f40f79fdcfef4f34a69e8	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:26] a755b3eab61d4c51b4f8a94b9d5074c2	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:26] 8629b232b2084543a5a959481b960433	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:26] 519043fde5db497cb487e41840674851	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:26] 92eae53d2fa64a9bb14687433a111f4d	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:26] 4994846586dd45198dc97e0b7f850ce1	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:27] cc936a5d2b8b4ebe9036e3c5260f51f7	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:27] 75d238e02cfb45918d94bc2edb9976da	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:27] 8e0089cc594a4315ad33d4eb37175832	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:27] 7d09f92b4e994bae806f97364f2c42e1	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:27] 4c1476abc9e944cbbd7ff6820c4a4021	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:29] a81ef7b59736451f8446392132179645	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:30] 89233053649d447f8ef92a32b6d45372	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:33] a7002f9bb5734d8c8583a38a9c1c68bb	 200 0ms GET /.well-known/health
-[38;5;6m INFO[0m [04:26:34] 58789ef506cb45c0b1bfa592d3b2c076	 200 0ms GET /.well-known/health
-[38;5;6m INFO[0m [04:26:34] d2401357166446d5940e5a1d09d8fb46	 200 0ms POST /graphql
-[38;5;6m INFO[0m [04:26:34] server shutting down
+[38;5;6m INFO[0m [01:16:50] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [01:16:50] config overriden ./configs/.dev.env file not found.
+[38;5;6m INFO[0m [01:16:52] generating database connection string for postgres
+[38;5;6m INFO[0m [01:16:52] connected to postgres user to zero_graphql database at '172.24.0.9:5432'
+[38;5;8mDEBUG[0m [01:16:52] redis is disabled, as redis host is not provided.
+[38;5;8mDEBUG[0m [01:16:52] file store is disabled, as FILE_STORE_ROOT is not provided.
+[38;5;8mDEBUG[0m [01:16:52] sqlite is disabled, as sqlite path is not provided.
+[38;5;8mDEBUG[0m [01:16:52] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [01:16:52] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [01:16:52] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [01:16:52] search is disabled, as SOLR_URL is not provided.
+[38;5;8mDEBUG[0m [01:16:52] nosql is disabled, as CONTACT_POINTS are not provided.
+[38;5;8mDEBUG[0m [01:16:52] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [01:16:52] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [01:16:52] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [01:16:52] container is created
+[38;5;6m INFO[0m [01:16:52] start app pid 6498
+[38;5;6m INFO[0m [01:16:52] no authentication mode found and disabled.
+[38;5;6m INFO[0m [01:16:52] migration table created
+[38;5;6m INFO[0m [01:16:52] 1760947200: migration completed  
+[38;5;6m INFO[0m [01:16:52] registered static files from directory ./static
+[38;5;8mDEBUG[0m [01:16:52] metrics server is initialized
+[38;5;8mDEBUG[0m [01:16:52] metrics server started
+[38;5;6m INFO[0m [01:16:52] Starting server on port: 8080
+[38;5;6m INFO[0m [01:16:52] 0bad87584111417ba4ca0d89811a14ee	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [01:16:52] 25f8d36f5a1f42dea2c4c2578d7f1384	 200 1ms POST /graphql
+[38;5;6m INFO[0m [01:16:52] 26da0d91060d445b865d40b129ded087	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:53] 51d4784e1bf34a20983eb7a4fe6e722c	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:53] e58fecbb87314e62896e2825151b95f2	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:53] 763b889f7c0245c5acbf110f238a240a	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:53] 7bd0a192bc164345b8497b34ee509673	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:53] e43d789de2cb4df6a25a0bd0785f30ad	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:54] 4d9ae6071e04448ea034e4a51134598c	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:54] 1557bcd281de476884189dba31d5e5eb	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:54] 7a349ee0049c4717ae9181c73428c387	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:54] 528e393928aa4f118431d8fa2987d1d7	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:54] 0c50380830a3438d9287ddfaeb5c2be1	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:55] b18e896b9b704ff7a5026d3f97ab7b0b	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:55] 4c92fe86c7da425a8134793c04846df6	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:55] c3d062c017e847c1b11e54e141edb7fb	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:55] 0217871a4c6e456883338d70ac02b83d	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:56] 3c77fee291f649e48cd46ca3e6ddaf1e	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:56] 52c53c4125de48c9b824b82e41cc021d	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:56] 80bd4c455553446db6a69c1c160a2e75	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:56] 6dfd36d955f342ff91393180aeeb7620	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:56] 05e41470bb7d4b61873ff5faa31b11c8	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:57] 4214e2ccb0a445178a59323b1d40c644	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:57] f2ed0d4ec26a408bbc3db18fb0a1ad05	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:57] f11e9713e0d846979a037ec79976de1d	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:57] 1909a253294c4ebfb634d64dbd059a8e	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:57] feb12b6d9f714fd382bae7c8acced0e5	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:58] 6c48a2e0749a474faa998804f035e664	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:58] a9599e5d5a6b451db8f670f537c5ddec	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:58] c0f9ca8598844ac6bc9766d8c3466063	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:58] 05e785670c9b4280bc233ff96b06abea	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:59] 34c89241191341b9bb06bb7f8f56dc3f	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:59] 15ca515e853545b4aa2c8493f1e08484	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:59] 5eac3fa1a3ee4c1e8b30e920cf5dedd7	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:59] 44d3d9e896544aa1a342af0f321c2ee2	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:16:59] 36e309580047485c917b4c0a71a991c8	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:00] adf4e29514234be3b5bfb141b4d779bc	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:00] a18f9188a79844049a14a97cb11f360f	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:00] 76ba485c0eee4f10b4b8d66bc89f3d97	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:00] 228449a95eac4344bfc29fc8ba2bb0e9	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:01] 629e5a2d773c4acdbac4ce4374ec2596	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:01] cab4101d4ff54ae2b79e72432f80e657	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:01] 9d434c2a40e7462f8c85b714a56c62c9	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:01] ba0bb79db154438eb7f235c9de257f89	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:01] 5986428b80694faa8cb726ba31e73dcc	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:02] a0575eb83700484e84f4d2657dd1347b	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:02] 4fa6cdf90fa84130a521f9b0c8c7adf9	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:02] 021cb5f5201b43819afcff6e92ce8791	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:02] 4043cfd6a49a40c19baa8824a5d05cd6	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:02] e9ffb3b8a4a149edb9b5af6f20ed4fa4	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:03] 2a58f6e17e884326b33bbc503fdcb312	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:03] 131a6ea52c9246a5a2ed0144902d07be	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:03] c5ebc50c6a794069946a23941296e7fc	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:03] ba0b4c578c7949369983ba9a2546363e	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:04] 2db9e2e621d94c529046f8ec8a554de2	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:04] ed48c2a005f145a1b7175f44e3f5a4eb	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:04] a1e86e8e0bb94e4f8eaff40512496c16	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:04] d5005c5b01ea423cab1f239ddd45cc69	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:04] 7b41ac18be894059af0070724df1a9b2	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:05] 2cbad89106874cd492d9ac48984f2fb3	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:05] 8c50cd85398842cabb19be815ae2fbcc	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:05] c0be63ae428247d9a24d19925002eb5f	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:05] a8e4a32bcd584d868d874d35cfbf1c4f	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:05] d4535d351a0440c3928f3928bde54a43	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:06] af6b0da7045a4f848037f88d7c2a6305	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:06] f096a0b746744e24849437931190ea05	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:06] ae2eb09b8559417793cda80f0a655163	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:06] e8265d699c1047049bcecae4a8213de0	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:08] c6756e56235b4e60918a7c27f1b02045	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:08] a45ecd5b94524827926fcc073956a344	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:11] 02c0e60fc1fe482cae99bbfbefa4257b	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [01:17:12] 0e8120a7fb6d48a2add6b3f6f1cfd97f	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [01:17:12] a7c3c0684fa3496d8d492690cc118a32	 200 0ms POST /graphql
+[38;5;6m INFO[0m [01:17:12] server shutting down
 received shutdown signalreceived shutdown signalreceived shutdown signal

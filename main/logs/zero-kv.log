@@ -1,102 +1,102 @@
-[38;5;6m INFO[0m [04:34:13] Loaded config from file: ./configs/.env
-[38;5;6m INFO[0m [04:34:13] config overriden ./configs/.dev.env file not found.
-[38;5;8mDEBUG[0m [04:34:13] database is disabled, as dialect is not provided.
-[38;5;8mDEBUG[0m [04:34:13] redis is disabled, as redis host is not provided.
-[38;5;6m INFO[0m [04:34:13] connected to local file store
-[38;5;8mDEBUG[0m [04:34:13] sqlite is disabled, as sqlite path is not provided.
-[38;5;8mDEBUG[0m [04:34:13] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
-[38;5;8mDEBUG[0m [04:34:13] time-series is disabled, as INFLUXDB_URL is not provided.
-[38;5;8mDEBUG[0m [04:34:13] opentsdb is disabled, as OPENTSDB_URL is not provided.
-[38;5;8mDEBUG[0m [04:34:13] search is disabled, as SOLR_URL is not provided.
-[38;5;8mDEBUG[0m [04:34:13] nosql is disabled, as CONTACT_POINTS are not provided.
-[38;5;8mDEBUG[0m [04:34:13] arangodb is disabled, as ARANGO_HOST is not provided.
-[38;5;8mDEBUG[0m [04:34:13] graph is disabled, as DGRAPH_URL is not provided.
-[38;5;8mDEBUG[0m [04:34:13] pubsub is disabled, as pubsub mode is not provided.
-[38;5;6m INFO[0m [04:34:13] container is created
-[38;5;6m INFO[0m [04:34:13] zero-kv app pid 12310
-[38;5;6m INFO[0m [04:34:13] no authentication mode found and disabled.
-[38;5;6m INFO[0m [04:34:13] registered static files from directory ./static
-[38;5;8mDEBUG[0m [04:34:13] metrics server is initialized
-[38;5;8mDEBUG[0m [04:34:13] metrics server started
-[38;5;6m INFO[0m [04:34:13] Starting server on port: 8080
-[38;5;6m INFO[0m [04:34:14] 0a7c8c6342fc418c87ac2bed283aaa84	 200 0ms GET /.well-known/health
-[38;5;6m INFO[0m [04:34:14] 36a6fd65c18e4d7e8e4a15d5b984a57b	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:14] 1021182d1b61483ba4a67e54c4a893cc	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:14] 14ab0697478b4baea98eea9f899e2136	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:14] 770568f8b53c4ff68465d0f4e0ff7b06	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:14] 22614737d2de45f291020adaee8736b8	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:14] dae2750800ad4c1cbcfbad266162e441	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:14] 32befb85ac7f4ac889904e516dc5162f	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:14] 8647d0a37ab4401b97657b95d61c693c	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:14] a2865a94e0944742ab20b19fa2eb11f2	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:14] a2263b915701437fa1f56d7af57278a8	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:14] dc6dae1d7a2649209fa218d1a287f34a	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:14] 138a690e854c44a49f046eb6202f2264	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:14] dce41fbbc3d040b183222511efdad240	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:14] 639ea596127d48fc9f7b727646a28e9e	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:14] c8236f4fbe0f49a6810942861a21eeca	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:14] c858caf854f64adb902f34a4438043e4	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:14] ff30632628e446cd88e05a4f00319ff7	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:14] fcfcdd73e5c544bf8910b545583de93a	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:14] 8494ef4619974b4c8b490e8c328e5c8c	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:14] 622429f834554ff896b78bb135d9699f	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:14] 60a0015beeaf4db8b1e01f5fb9681355	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:14] 5f7dba0a203b43db8ba357e34d21b3fc	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:14] 2d172fd6511f48708ab820bd08a43e1c	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:14] 6bc1533523a1421aa3c0d5260a285560	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:14] 103b77fc226949b0a86f89f3a1d1f0d1	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:14] 887445e530b246b7b02e7a18778f4426	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:14] 3a78b9df350f4a51bae3787dab599111	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:14] 420806a5651946619e5786f63ce62e17	 200 0ms GET /
-... [377739 lines of load/request noise omitted] ...
+[38;5;6m INFO[0m [01:24:46] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [01:24:46] config overriden ./configs/.dev.env file not found.
+[38;5;8mDEBUG[0m [01:24:46] database is disabled, as dialect is not provided.
+[38;5;8mDEBUG[0m [01:24:46] redis is disabled, as redis host is not provided.
+[38;5;6m INFO[0m [01:24:46] connected to local file store
+[38;5;8mDEBUG[0m [01:24:46] sqlite is disabled, as sqlite path is not provided.
+[38;5;8mDEBUG[0m [01:24:46] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [01:24:46] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [01:24:46] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [01:24:46] search is disabled, as SOLR_URL is not provided.
+[38;5;8mDEBUG[0m [01:24:46] nosql is disabled, as CONTACT_POINTS are not provided.
+[38;5;8mDEBUG[0m [01:24:46] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [01:24:46] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [01:24:46] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [01:24:46] container is created
+[38;5;6m INFO[0m [01:24:46] zero-kv app pid 12316
+[38;5;6m INFO[0m [01:24:46] no authentication mode found and disabled.
+[38;5;6m INFO[0m [01:24:46] registered static files from directory ./static
+[38;5;8mDEBUG[0m [01:24:46] metrics server is initialized
+[38;5;8mDEBUG[0m [01:24:46] metrics server started
+[38;5;6m INFO[0m [01:24:46] Starting server on port: 8080
+[38;5;6m INFO[0m [01:24:46] a672f16414ee435985281229c518ce6a	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [01:24:47] c7722b8668f14d4db3c631686015e3a6	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:24:47] 03d6d13402814bf89d8f7ec549d79aa3	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:24:47] 78c7a1594cff41d39e13eea04b0921e7	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:24:47] c971c7015c1e4d978ddbe4f5ca3f6b7b	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:24:47] 99eb5c238ca448ce96d6506c1e19e6c0	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:24:47] 93ad0b5842734e81abff96662d14e4e4	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:24:47] 0b9115d01a5e41a4ac8bcddfa86aafc2	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:24:47] a9676729cc39437e823aa128d9f5c16f	 200 0ms GET /
+[38;5;6m INFO[0m [01:24:47] 8c3377b235f64cebaeb4355d5ad69b7f	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:24:47] 628bead7e2494d32be041969acd6a30b	 200 0ms GET /
+[38;5;6m INFO[0m [01:24:47] a48e135ecf984093857221720ec67e36	 200 0ms GET /
+[38;5;6m INFO[0m [01:24:47] 9fdcfdb7c42e4ee2937e3a7a71608472	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:24:47] 6bac88a5972e41f396b5f190d7de7e50	 200 0ms GET /
+[38;5;6m INFO[0m [01:24:47] 5948d748556c4e749202b9d86a0932ec	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:24:47] 385d78bc078348b88fc5e688eecb8aeb	 200 0ms GET /
+[38;5;6m INFO[0m [01:24:47] 1f676e50f5054056a9b17abb896498b6	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:24:47] 25a2e0c1a5df43398a3223a0ace77bb3	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:24:47] c79ac1df14f04448af68bbf70e581529	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:24:47] 1f23593478df4444b99f7f35332f25e2	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:24:47] 465c4f1c976144b1a8493d7e5c7ea6f9	 200 0ms GET /
+[38;5;6m INFO[0m [01:24:47] 4542a254260b4be9884ce5d8e3ebbd3a	 200 0ms GET /
+[38;5;6m INFO[0m [01:24:47] 1f6f652c17e24b5e8d31172ec74ced31	 200 0ms GET /
+[38;5;6m INFO[0m [01:24:47] 45001b65c1e74167895ff59e8ecb2015	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:24:47] 47f2dfc6e7e7422d9d0971aa2384d97d	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:24:47] 30a3fbf5eab348618d95cc28eb44d0d9	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:24:47] 9216e890feaa4fa6aeecc6d9037c8c47	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:24:47] 0969a5774b27478a8b507220b036f526	 200 0ms GET /
+[38;5;6m INFO[0m [01:24:47] d349d0f1298149f9ade6d7c765941a38	 404 0ms GET /kv/mem/soak
+... [363780 lines of load/request noise omitted] ...
 ...
-[38;5;6m INFO[0m [04:34:29] ed457e5b4e7944079508cdc3e6efd9c8	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] ee06a80ed35640d082b7cf55fbf1f04a	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] f2f49b4681214262ae503517b56e8fe5	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] 5a15d04a80cc4951bf79a063cc118435	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:29] ff7232876f7b4355a9ea535e9d697e49	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:29] f76fbf6067a74931b08d70faecff134d	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] 5d27bad35ab04ea6b58fe7722d7e9616	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] 186c000a51fb49cea892ea081bc888ec	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:29] 9c8362b461e449db9853e0e0b9a4f00e	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:29] d8f42050262d4262a5c605a6784637f8	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:29] 5712b766c41641c591cc9ffc9b7694e1	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:29] 4050289bf55348a9b2a1aec5f990ec76	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] f5c8e24f0f864dcc85c7d92b661f9a02	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] 38f98dccb4bf47628689caae1300a09e	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] e2df1da6f6934f5186adf384517acf37	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:29] 562487a13ce74363b6bcc1ef6cb2f843	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] ceeb19fa4dbd4108b589b7b632cc5dbf	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] d87f9ad21b29438095a534029f15aeab	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:29] 7567a1affbb64f2c8328beb8bccda2b4	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:29] 7f91ba525334488fbe7b7cf9b007f64f	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:29] 96881f7e5a4f4b2aadd49cb62bb2a16a	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:29] 64de88db0b5d4e85ad0eef0517f6af83	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] f4d5b19655584c90a2133bf400d8da13	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] ffa98d16fab64e4db2952e562da92995	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] ebf4fc312f4742d1be5d2dcdc586be34	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] 748a56eea83e47268bfa76c7632f5ee0	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:29] 22afc884c8b84a8d8d8ed75c66f02822	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] e74c6a6df3544c4ea0d32b1c450fa3e8	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:29] 3697c806b7ff4db197bfe1cafdd8d29d	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] f1ab983da03343a5b11fcdc2bae8d5c9	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:29] f108bacf78c340df8384a944ffc0c78c	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:29] 593c09c962cc44d4acea1569262b541f	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] 0e816140a3024d6ab7c806c55c323ea3	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] 8f6e0dd44aa5447ea11000940333fda6	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:29] 9e196b91702545debd78216f12780f29	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] 53f0f4eb26804378875fc2f6e528d0ed	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:29] ac15fcc97280411a93218a74420917d6	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:29] b8b01bbefa554025a9385e0dc9c3fdea	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] d4608860fa454f369ee21b23f28590ee	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:29] 3b3dc34e4d354299ba292ab0a5ba8b18	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] 4739c9582cb04163a40046ae1fe8106e	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:29] 304d3d472c6e435f8d908192bf52f504	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] f6d31be9750f4a6aba56bd6c634de7f7	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] 4fd65503c7cd476da3e78ee81049d9b7	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] 8b206383696c4b96923cb4e71a8dc234	 404 0ms GET /kv/mem/soak
-[38;5;6m INFO[0m [04:34:29] c3aac691fd1446a29320576b0415eea5	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:29] d1e0e653e811475ba3e9cd6163e21b01	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:29] 953986af9b654410a8022b090a3205e6	 200 0ms GET /
-[38;5;6m INFO[0m [04:34:30] server shutting down
+[38;5;6m INFO[0m [01:25:02] 95571d94551e452bbcc160efa0365311	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:25:02] 02dcfdc770ee48eb901065fc23a185a9	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] 94332dbd772a4960af8b7246068bd898	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] 2e9f3ecadfdb46b98c2da415cb51760b	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:25:02] 6135d32252304f069278a24879b0fc66	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] 380c7dc1147441a09684e87f5ca76c90	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] 33a6594e8d4f492d81fecc06cb63b2dc	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:25:02] e0877b80bb7040909fe10a1e97d91307	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] d9e888db63ff4891af6e04cd960abbaf	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] 54f33c7abcb24d9fb2caa5a533017234	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:25:02] 650cab6115784b57b24bdcb748fba062	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] dbf0ffba89334526bb30228f196729db	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:25:02] 9db46e37b69e4b1b8404be48c3dfcb81	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] 9730558c8bd440439a30534d2a16509c	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] 8bc33482479b4e95aa1b3819c353e8f6	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:25:02] 1a49bccc86c14d18ad56ec01e570f717	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:25:02] a34b4912f4a2419f9549d98f97e676ff	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:25:02] 18e70ca22b6c4560a3dac3406d70b819	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:25:02] bd6747c39a0d4b9fa7814fae312e7a66	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] 22d1869ebbaf4d2e8403c964f7a07236	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] 135354d32d88400ba12cf271116a591a	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] d00b94374ede4589855223c0c4cb1dc9	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] e57401274eae471c822577368e75f964	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] 0c96ec71f3e4482582def6ddaf352bf9	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:25:02] cd183a3ab4a44fa38c15171f93f3e0d8	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] b248302236994f8e84eb748380a1766c	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:25:02] e8e9f5c8dccd41a78333e047b51e0876	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] 187eab19fb694d1c9d112d6af98a6555	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] daa3492b14ee4050b518f625fb13b6f1	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] 762e9ab7b1b7490abeb8b1b427a8df06	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:25:02] 6aad4dc067ad4465a3ca8cf7b1c4f996	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] 11162ae150284f98b7bbf820cb51cb36	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:25:02] 96b638ad2097425080bd40387e665040	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] 301a6840ce534ea8b6887cbc4625c805	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:25:02] a477b0b973684413acd71669b11c8771	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] ea6d205cdb534e99bd828f2dabd8101b	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] c240b578db7549a984c3616ba4e986d5	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] 1afc5a952ef04854ac43e4185d388e50	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] 1a8c7edb1b4d4ce3b0f7c795f5f3dd8a	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] f03b09f9a1824eac8cd42eb18edb64f8	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] 165d137691884f4c8fbee046f3928b45	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:25:02] 2c3fa19244b8448aa573ab4ed4d5b7de	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] fb5664c5c26a4baeaf06adc3e060590f	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] 9a9b15a2b1404752bb792e37fc99d43b	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] a06f20869e7c42b2a596fdfd2a1dfa0e	 404 0ms GET /kv/mem/soak
+[38;5;6m INFO[0m [01:25:02] ba4291edbd884223b166bb29bf8c6151	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] 10a5a541f40e48d29f519de2d1b546c7	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:02] 73a4e6f8498045b68f978dc5dc935822	 200 0ms GET /
+[38;5;6m INFO[0m [01:25:03] server shutting down
 received shutdown signalreceived shutdown signalreceived shutdown signal
