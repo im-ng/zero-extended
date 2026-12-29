@@ -1,39 +1,39 @@
 # zero head-to-head scorecard
 
-> Gate smoke · generated 2026-12-26 04:23 UTC · positioning, not ranking. Every axis names its own winner; losses stay visible.
+> Gate smoke · generated 2026-12-29 01:14 UTC · positioning, not ranking. Every axis names its own winner; losses stay visible.
 
 
 ## Run metadata
 
 | mode | generated | build | repo | framework |
 |---|---|---|---|---|
-| gate | 2026-12-26 04:23:33 UTC | 57 | ng/zero-soak | zero @ main (740b0e8) · https://gitea.pi/ng/zero.git |
+| gate | 2026-12-29 01:14:06 UTC | 60 | ng/zero-soak | zero @ main (740b0e8) · https://gitea.pi/ng/zero.git |
 
 ## Executive summary
 
 | Framework | Axes won |
 |---|---:|
-| zero | 10 of 10 |
-| gofr | 0 of 10 |
+| zero | 9 of 10 |
+| gofr | 1 of 10 |
 | fastapi | 0 of 10 |
 | axum | 0 of 10 |
 
-zero leads read-heavy throughput with **5,263 req/s** (3.1× GoFr). Remaining losses are listed in [Where we are behind](#where-we-are-behind-and-what-to-fix).
+zero leads read-heavy throughput with **5,513 req/s** (3.3× GoFr). Remaining losses are listed in [Where we are behind](#where-we-are-behind-and-what-to-fix).
 
 
 ## Honest scorecard (median of runs; raw JSON retained)
 
 | Metric | zero | gofr | fastapi | axum | Best |
 |---|---:|---:|---:|---:|---|
-| p50 [read-heavy] | 4.72 | 14.98 | 522.91 | 48.38 | zero |
-| p95 [read-heavy] | 20.22 | 62.66 | 814.09 | 67.56 | zero |
-| p99 [read-heavy] | 34.84 | 96.46 | 867.63 | 72.43 | zero |
-| rps [read-heavy] | 5263.38 | 1704.68 | 81.15 | 754.15 | zero |
+| p50 [read-heavy] | 4.69 | 15.03 | 381.12 | 53.03 | zero |
+| p95 [read-heavy] | 18.85 | 65.76 | 798.24 | 69.35 | zero |
+| p99 [read-heavy] | 29.52 | 101.80 | 912.65 | 74.72 | zero |
+| rps [read-heavy] | 5513.16 | 1673.17 | 76.97 | 708.15 | zero |
 | errors [read-heavy] | 0.00 | 0.00 | 0.00 | 0.00 | zero |
-| p50 [balanced] | 6.81 | 21.45 | 23.51 | 72.60 | zero |
-| p95 [balanced] | 28.71 | 92.88 | 1505.70 | 126.91 | zero |
-| p99 [balanced] | 48.64 | 145.00 | 2037.94 | 542.30 | zero |
-| rps [balanced] | 3602.82 | 1178.76 | 80.81 | 440.89 | zero |
+| p50 [balanced] | 7.42 | 19.70 | 75.63 | 65.68 | zero |
+| p95 [balanced] | 39.78 | 95.23 | 1773.82 | 112.38 | zero |
+| p99 [balanced] | 183.63 | 156.43 | 1893.71 | 346.65 | gofr |
+| rps [balanced] | 2373.08 | 1193.65 | 72.81 | 485.06 | zero |
 | errors [balanced] | 0.00 | 0.00 | 0.00 | 0.00 | zero |
 
 Latency in ms, throughput in req/s, errors as a rate. Percentiles use the steady stage only (warmup/spike excluded; the window is derived from each run's own timestamps, so the 10 s smoke gate and 60 s bench are both correct).
@@ -45,10 +45,10 @@ Latency in ms, throughput in req/s, errors as a rate. Percentiles use the steady
 
 | Framework | Idle MiB | Peak MiB | Cold start s | Binary MiB | Deps | Config lines | App LOC |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| zero | 43.81 | 60.65 | 1.00 | 32.08 | 1 | 23 | 234 |
-| gofr | 31.91 | 52.60 | 1.00 | 55.86 | 101 | 14 | 161 |
-| fastapi | 36.30 | 63.88 | 2.00 | — | 2 | 20 | 87 |
-| axum | 5.14 | 15.35 | 2.00 | 3.30 | 14 | 5 | 151 |
+| zero | 45.13 | 61.75 | 1.00 | 32.08 | 1 | 23 | 234 |
+| gofr | 33.71 | 50.94 | 1.00 | 55.86 | 101 | 14 | 161 |
+| fastapi | 36.44 | 64.10 | 2.00 | — | 2 | 20 | 87 |
+| axum | 4.51 | 15.53 | 2.00 | 3.30 | 14 | 5 | 151 |
 
 ## Run configuration
 
@@ -75,7 +75,7 @@ This CRUD scorecard is dominated by SQLite and JSON encoding. The framework's ow
 
 ## Where we are behind (and what to fix)
 
-- No axis lost in this run — check methodology before believing it.
+- **p99 [balanced]**: best `gofr` (156.43), zero 183.63. See `contract.md` workload notes; investigate before widening the claim.
 
 ## Reproduce
 
