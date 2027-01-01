@@ -1,0 +1,15 @@
+[38;5;6m INFO[0m [10:48:12] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [10:48:12] config loaded from: ./configs/.env
+[38;5;6m INFO[0m [10:48:12] connecting to MQTT at '172.25.0.8:1883'
+[38;5;160mERROR[0m [10:48:12] could not connect to MQTT at '172.25.0.8:1883'
+[38;5;6m INFO[0m [10:48:12] error.ConnectionRefused
+[38;5;6m INFO[0m [10:48:12] container is created
+[38;5;6m INFO[0m [10:48:12] pubsub-publisher app pid 16152
+[38;5;6m INFO[0m [10:48:12] no authentication mode found and disabled.
+[38;5;160mERROR[0m [10:48:12] pubsub is disabled, topic subscription is not available.
+PubSubNotConfigured/drone/src/zero/examples/zero-pubsub-subscriber/../../src/app.zig:1410:9: 0x1aff7e4 in addPubSubSubscription__func_964 (pubsub-subscriber)
+        return error.PubSubNotConfigured;
+        ^
+/drone/src/zero/ex[38;5;6m INFO[0m [10:48:14] server shutting down
+received shutdown signalreceived shutdown signalreceived shutdown signalfault_topic, onMessage);
+    ^

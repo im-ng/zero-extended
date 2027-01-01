@@ -1,0 +1,102 @@
+[38;5;6m INFO[0m [10:38:01] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [10:38:01] config overriden ./configs/.dev.env file not found.
+[38;5;6m INFO[0m [10:38:01] configured mysql pool (size 10) for user 'user1' at '172.25.0.7:3306'
+[38;5;8mDEBUG[0m [10:38:01] redis is disabled, as redis host is not provided.
+[38;5;6m INFO[0m [10:38:01] connected to local file store
+[38;5;8mDEBUG[0m [10:38:01] sqlite is disabled, as sqlite path is not provided.
+[38;5;8mDEBUG[0m [10:38:01] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [10:38:01] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [10:38:01] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [10:38:01] search is disabled, as SOLR_URL is not provided.
+[38;5;8mDEBUG[0m [10:38:01] nosql is disabled, as CONTACT_POINTS are not provided.
+[38;5;8mDEBUG[0m [10:38:01] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [10:38:01] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [10:38:01] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [10:38:01] container is created
+[38;5;6m INFO[0m [10:38:01] zero-sql app pid 7343
+[38;5;6m INFO[0m [10:38:01] no authentication mode found and disabled.
+[38;5;6m INFO[0m [10:38:01] migration table created
+[38;5;8mDEBUG[0m [10:38:01] 1700000001: migration is skipped  
+[38;5;8mDEBUG[0m [10:38:01] 1700000002: migration is skipped  
+[38;5;8mDEBUG[0m [10:38:01] 1700000003: migration is skipped  
+[38;5;8mDEBUG[0m [10:38:01] 1700000004: migration is skipped  
+[38;5;6m INFO[0m [10:38:01] 1700000005: migration completed  
+[38;5;6m INFO[0m [10:38:01] registered static files from directory ./static
+[38;5;8mDEBUG[0m [10:38:01] metrics server is initialized
+[38;5;8mDEBUG[0m [10:38:01] metrics server started
+[38;5;6m INFO[0m [10:38:01] Starting server on port: 8080
+[38;5;6m INFO[0m [10:38:02] 6ae8813bb27541eaa435ee0a00ce0073	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [10:38:02] 83f707b1d0f34ca184f85e50410d95dc	 200 5ms POST /users
+[38;5;6m INFO[0m [10:38:02] 465012600de24a698f471c795d2e9fed	 200 0ms GET /users/1
+[38;5;6m INFO[0m [10:38:02] 64371ea2651b44898a978f51f820b90e	 200 3ms DELETE /users/1
+[38;5;6m INFO[0m [10:38:02] 7cc253208c82494e8e8fe580ade06947	 200 0ms GET /
+[38;5;6m INFO[0m [10:38:02] e22444be1d214b66bf72867760e05adb	 200 0ms GET /
+[38;5;6m INFO[0m [10:38:02] 9923c147bc72478ba22fcc01c0fb1e42	 200 0ms GET /
+[38;5;6m INFO[0m [10:38:02] 22cac2f88fa1408fb0a24fa12ffd7687	 200 0ms GET /
+[38;5;6m INFO[0m [10:38:02] 57f7759441ea499d8b454a752fb5356f	 200 0ms GET /
+[38;5;6m INFO[0m [10:38:02] cc321aa4dd0c49c393d3a115254713ea	 200 0ms GET /
+[38;5;6m INFO[0m [10:38:02] f7b6b8acb2524beca2aa1ba4cd66254b	 200 0ms GET /
+[38;5;6m INFO[0m [10:38:02] dbdbd86fc5a24b1caf43cefabf0367ff	 200 0ms GET /
+[38;5;6m INFO[0m [10:38:02] 42ed04bd17584c7c9738cac7783726f1	 200 0ms GET /
+[38;5;6m INFO[0m [10:38:02] b6e48a578b6b4a0a9d35cd8897054387	 200 3ms GET /users
+[38;5;6m INFO[0m [10:38:02] d8eb3a1c300c4d218e407bcbdc13515f	 200 0ms GET /
+[38;5;6m INFO[0m [10:38:02] 173eda407a1142b993e422b380126fb3	 200 0ms GET /
+[38;5;6m INFO[0m [10:38:02] 4b8e664781d3422794617647a532171c	 200 0ms GET /
+[38;5;6m INFO[0m [10:38:02] 77ee01bda0a148b88df0d8fbd6bbecd3	 200 0ms GET /
+[38;5;6m INFO[0m [10:38:02] c955b2506c1a48d1aaa2c23e66d61a91	 200 2ms GET /users
+[38;5;6m INFO[0m [10:38:02] 6a8d145a5e9849ae86d3b3123f601f83	 200 4ms GET /users
+[38;5;6m INFO[0m [10:38:02] 0ca71f39a9404066babb9c4d66595786	 200 0ms GET /
+[38;5;6m INFO[0m [10:38:02] 7a7fa68666d84eaf91dfec570ee9dd19	 200 0ms GET /
+[38;5;6m INFO[0m [10:38:02] 34a8c45b3684490ebcdcefd4d457a27c	 200 0ms GET /
+... [212695 lines of load/request noise omitted] ...
+...
+/drone/src/zero/src/datasource/sql/mysql.zig:780:36: 0x1752596 in decodeRow__func_2905 (zero.zig)
+                try self.parseField(&@field(row, field_name), value, field_type);
+                                   ^
+/drone/src/zero/src/datasource/sql/mysql.zig:826:63: 0x1752cba in decodeRows__func_2904 (zero.zig)
+            try list.append(self.allocator, try self.decodeRow(Type, packet, fields));
+                                                              ^
+/drone/src/zero/src/datasource/sql/mysql.zig:844:35: 0x175336e in queryRows__func_2902 (zero.zig)
+        return try self.decodeRows(Type, res);
+                                  ^
+(additional stack frames may have been skipped...)
+memory address 0x7f7a752e2b40 leaked: 
+/opt/zig-x86_64-linux-0.17.0/lib/std/mem/Allocator.zig:481:40: 0x11e544e in dupe__func_98 (std.zig)
+    const new_buf = try allocator.alloc(T, m.len);
+                                       ^
+/drone/src/zero/src/datasource/sql/mysql.zig:813:53: 0x1751650 in parseScalar__func_2909 (zero.zig)
+                    dest.* = try self.allocator.dupe(u8, value);
+                                                    ^
+/drone/src/zero/src/datasource/sql/mysql.zig:795:29: 0x1751751 in parseField__func_2908 (zero.zig)
+        try self.parseScalar(dest, value, T);
+                            ^
+/drone/src/zero/src/datasource/sql/mysql.zig:780:36: 0x1752103 in decodeRow__func_2905 (zero.zig)
+                try self.parseField(&@field(row, field_name), value, field_type);
+                                   ^
+/drone/src/zero/src/datasource/sql/mysql.zig:826:63: 0x1752cba in decodeRows__func_2904 (zero.zig)
+            try list.append(self.allocator, try self.decodeRow(Type, packet, fields));
+                                                              ^
+/drone/src/zero/src/datasource/sql/mysql.zig:844:35: 0x175336e in queryRows__func_2902 (zero.zig)
+        return try self.decodeRows(Type, res);
+                                  ^
+(additional stack frames may have been skipped...)
+memory address 0x7f7a752e2b60 leaked: 
+/opt/zig-x86_64-linux-0.17.0/lib/std/mem/Allocator.zig:481:40: 0x11e544e in dupe__func_98 (std.zig)
+    const new_buf = try allocator.alloc(T, m.len);
+                                       ^
+/drone/src/zero/src/datasource/sql/mysql.zig:813:53: 0x1751650 in parseScalar__func_2909 (zero.zig)
+                    dest.* = try self.allocator.dupe(u8, value);
+                                                    ^
+/drone/src/zero/src/datasource/sql/mysql.zig:795:29: 0x1751751 in parseField__func_2908 (zero.zig)
+        try self.parseScalar(dest, value, T);
+                            ^
+/drone/src/zero/src/datasource/sql/mysql.zig:780:36: 0x1752596 in decodeRow__func_2905 (zero.zig)
+                try self.parseField(&@field(row, field_name), value, field_type);
+                                   ^
+/drone/src/zero/src/datasource/sql/mysql.zig:826:63: 0x1752cba in decodeRows__func_2904 (zero.zig)
+            try list.append(self.allocator, try self.decodeRow(Type, packet, fields));
+                                                              ^
+/drone/src/zero/src/datasource/sql/mysql.zig:844:35: 0x175336e in queryRows__func_2902 (zero.zig)
+        return try self.decodeRows(Type, res);
+                                  ^
+(additional stack frames may have been skipped...)

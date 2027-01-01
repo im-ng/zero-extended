@@ -1,0 +1,30 @@
+[38;5;6m INFO[0m [10:48:15] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [10:48:15] config overriden ./configs/.dev.env file not found.
+connect error: error.UnexpectedDBMessage[38;5;160mERROR[0m [10:48:15] Failed to connect: error.UnexpectedDBMessage
+UnexpectedDBMessage/drone/src/zero/examples/zero-sql/zig-pkg/pg-0.0.0-Wp_7geJVBwDaf2o8erlmelEP5RBEuMESnFWWrNLQneEy/src/auth.zig:45:21: 0x169b1e7 in auth (pg.zig)
+            else => return error.UnexpectedDBMessage,
+                    ^
+/drone/src/zero/examples/zero-sql/zig-pkg/pg-0.0.0-Wp_7geJVBwDaf2o8erlmelEP5RBEuMESnFWWrNLQneEy/src/conn.zig:248:13: 0x169c178 in auth (pg.zig)
+        if (try lib.auth.auth(self._io, &self._stream, &self._buf, &self._reader, opts)) |raw_pg_err| {
+            ^
+/drone/src/zero/examples/zero-sql/zig-pkg/pg-0.0.0-Wp_7geJVBwDaf2o8erlmelEP5RBEuMESnFWWrNLQneEy/src/pool.zig:331:9: 0x169cee0 in newConnection (pg.zig)
+        return err;
+        ^
+/drone/src/zero/examples/zero-sql/zig-pkg/pg-0.0.0-Wp_7geJVBwDaf2o8erlmelEP5RBEuMESnFWWrNLQneEy/src/pool.zig:132:24: 0x195ce08 in init (pg.zig)
+            conns[i] = try newConnection(pool, true);
+                       ^
+/drone/src/zero/src/containers/sql.zig:232:9: 0x1962fe2 in loadSQL (zero.zig)
+        return err;
+        ^
+/drone/src/zero/src/containers/container.zig:539:5: 0x19a8bfa in create (zero.zig)
+    try sql.loadSQL(c);
+    ^
+/drone/src/zero/src/app.zig:168:17: 0x139a7c5 in initBase (zero.zig)
+        else => return e,
+                ^
+/drone/src/zero/src/app.zig:237:17: 0x13a5bcf in new (zero.zig)
+    const app = try initBase(allocator, io, em);
+                ^
+/drone/src/zero/examples/zero-sql/src/main.zig:29:17: 0x13b66c9 in main (main.zig)
+    const app = try App.new(allocator, init.io, init.environ_map);
+                ^
