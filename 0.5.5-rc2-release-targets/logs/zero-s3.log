@@ -1,89 +1,102 @@
-[38;5;6m INFO[0m [10:35:23] Loaded config from file: ./configs/.env
-[38;5;6m INFO[0m [10:35:23] config overriden ./configs/.dev.env file not found.
-[38;5;8mDEBUG[0m [10:35:23] database is disabled, as dialect is not provided.
-[38;5;8mDEBUG[0m [10:35:23] redis is disabled, as redis host is not provided.
-[38;5;6m INFO[0m [10:35:23] connected to s3 file store
-[38;5;8mDEBUG[0m [10:35:23] sqlite is disabled, as sqlite path is not provided.
-[38;5;8mDEBUG[0m [10:35:23] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
-[38;5;8mDEBUG[0m [10:35:23] time-series is disabled, as INFLUXDB_URL is not provided.
-[38;5;8mDEBUG[0m [10:35:23] opentsdb is disabled, as OPENTSDB_URL is not provided.
-[38;5;8mDEBUG[0m [10:35:23] search is disabled, as SOLR_URL is not provided.
-[38;5;8mDEBUG[0m [10:35:23] nosql is disabled, as CONTACT_POINTS are not provided.
-[38;5;8mDEBUG[0m [10:35:23] arangodb is disabled, as ARANGO_HOST is not provided.
-[38;5;8mDEBUG[0m [10:35:23] graph is disabled, as DGRAPH_URL is not provided.
-[38;5;8mDEBUG[0m [10:35:23] pubsub is disabled, as pubsub mode is not provided.
-[38;5;6m INFO[0m [10:35:23] container is created
-[38;5;6m INFO[0m [10:35:23] zero-filestore app pid 5843
-[38;5;6m INFO[0m [10:35:23] no authentication mode found and disabled.
-[38;5;6m INFO[0m [10:35:23] registered static files from directory ./static
-[38;5;8mDEBUG[0m [10:35:23] metrics server is initialized
-[38;5;8mDEBUG[0m [10:35:23] metrics server started
-[38;5;6m INFO[0m [10:35:23] Starting server on port: 8080
-[38;5;6m INFO[0m [10:35:24] 7a389f46a7b6498fa9a2a5e4962533f1	 200 0ms GET /.well-known/health
-[38;5;6m INFO[0m [10:35:24] bc5e917f3f4a47428d8dd595b52ee117	 200 86ms POST /upload
-[38;5;6m INFO[0m [10:35:24] c68a01aea7e048e59f8ca1be04d666d0	 200 86ms POST /upload
-[38;5;6m INFO[0m [10:35:24] 7aa00f9d7c13410e9142aec855f4ec1a	 200 88ms POST /upload
-[38;5;6m INFO[0m [10:35:24] 80a4935c22d143e5bcaa789c82530810	 200 87ms POST /upload
-[38;5;6m INFO[0m [10:35:24] 63d64c2d0ffd43afad3794554edb1362	 200 88ms POST /upload
-[38;5;6m INFO[0m [10:35:24] 38235ee71b404a46b5836caa028ae571	 200 88ms POST /upload
-[38;5;6m INFO[0m [10:35:24] 2c9e7d91ca9345e2ac6c37897bd94df0	 200 31ms POST /upload
-[38;5;6m INFO[0m [10:35:24] 687efef2d6634828ad5f53c0a0849c95	 200 8ms POST /upload
-[38;5;6m INFO[0m [10:35:24] d7e585dbc8234ff9bc3a9e99438c6e68	 200 34ms GET /file/soak-6-1-5423.bin
-[38;5;6m INFO[0m [10:35:24] 72a00db4a9da43b2a2145587bd52e96c	 200 33ms GET /file/soak-2-1-5423.bin
-[38;5;6m INFO[0m [10:35:24] a80c6ac89fce413792544fb1b78c43ee	 200 33ms GET /file/soak-5-1-5423.bin
-[38;5;6m INFO[0m [10:35:24] 0c3417d7f7844544be298c56759fca03	 200 35ms GET /file/soak-1-1-5423.bin
-[38;5;6m INFO[0m [10:35:24] 99fe8b894e8e425cb77a32f9b7c66827	 200 35ms GET /file/soak-8-1-5423.bin
-[38;5;6m INFO[0m [10:35:24] 60fe61e3ac45402db1585d4daaa12f4f	 200 2ms GET /file/soak-3-1-5423.bin
-[38;5;6m INFO[0m [10:35:24] 465d37650cce465392c5f3a4f2257cf7	 200 2ms GET /file/soak-7-1-5423.bin
-[38;5;6m INFO[0m [10:35:24] 4d8b0f9873e44af2a7f464b886d0731b	 200 2ms GET /file/soak-4-1-5423.bin
-[38;5;6m INFO[0m [10:35:29] 3232c4fbfced4ceb83ef2a1e2d4365f5	 200 29ms POST /upload
-[38;5;6m INFO[0m [10:35:29] 023c7f7db92d4fccbf0b49322741eb2d	 200 31ms POST /upload
-[38;5;6m INFO[0m [10:35:29] 3a91fb6d3177421a842610a5f393d59e	 200 30ms POST /upload
-[38;5;6m INFO[0m [10:35:29] d7f144088a8b4d798cbcdb6728655374	 200 32ms POST /upload
-[38;5;6m INFO[0m [10:35:29] 211112a55da84eddb082cc2b10dc2cf8	 200 28ms POST /upload
-[38;5;6m INFO[0m [10:35:29] 8d4dccb2ea6c41adb64f24e937f371f0	 200 28ms POST /upload
-[38;5;6m INFO[0m [10:35:29] 66c691aa25f74246b1efd82d63bb2cc0	 200 24ms POST /upload
-[38;5;6m INFO[0m [10:35:29] a94ef9d646a646fa9b72b4e545cb79ab	 200 2ms GET /file/soak-7-2-5423.bin
-[38;5;6m INFO[0m [10:35:29] 66ed06ebc7704c52968041a9a578f213	 200 2ms GET /file/soak-2-2-5423.bin
-[38;5;6m INFO[0m [10:35:29] 529b0de7a3624652a88ca174cd413a18	 200 2ms GET /file/soak-6-2-5423.bin
-[38;5;6m INFO[0m [10:35:29] 3cac929a4feb499e8788e83c312512fc	 200 2ms GET /file/soak-5-2-5423.bin
-[38;5;6m INFO[0m [10:35:29] ca420bfccbf94258a1314885b2c9d9bc	 200 28ms POST /upload
-[38;5;6m INFO[0m [10:35:34] d0a745edd2d54e02bff71df2410d26d8	 200 23ms POST /upload
-[38;5;6m INFO[0m [10:35:34] 4f4b90490adc40a5b5809bcad5045b72	 200 23ms POST /upload
-[38;5;6m INFO[0m [10:35:34] 23dc51a337154745bd231da22e384993	 200 2ms GET /file/soak-2-3-5423.bin
-[38;5;6m INFO[0m [10:35:34] 7e65373fc4cf4ffc91208f83804a759a	 200 2ms GET /file/soak-6-3-5423.bin
-[38;5;6m INFO[0m [10:35:34] bd6d8850d5664060b6bb3ec65b0347fe	 200 37ms POST /upload
-[38;5;6m INFO[0m [10:35:34] bbb0b8e47715416b8419e5dc2f3e2f5a	 200 2ms GET /file/soak-8-2-5423.bin
-[38;5;6m INFO[0m [10:35:34] afcf1f07311047a1add963ed330b4049	 200 2ms GET /file/soak-4-2-5423.bin
-[38;5;6m INFO[0m [10:35:34] 39ae2f01b2454aa08d2f0c3f5523add4	 200 24ms POST /upload
-[38;5;6m INFO[0m [10:35:34] ae57c575770a49c7aebe55bceb24d4c4	 200 2ms GET /file/soak-5-3-5423.bin
-[38;5;6m INFO[0m [10:35:40] 12aeb9e9ad7944d683b1ca8b4fc20ef8	 200 95ms GET /file/soak-4-2-5423.bin
-[38;5;6m INFO[0m [10:35:45] 81f3040228c74d3fb51899bd338648ce	 200 2ms GET /file/soak-7-3-5423.bin
-[38;5;6m INFO[0m [10:35:45] 35a1313479174655a2cb422bd08c6d1a	 200 2ms GET /file/soak-8-2-5423.bin
-[38;5;6m INFO[0m [10:35:45] 61572079b21d46a0ab849c5e5d25809d	 200 2ms GET /file/soak-3-2-5423.bin
-[38;5;6m INFO[0m [10:35:45] a255f6ec18ee4bf38c9d28313aa8091a	 404 3ms GET /file/soak-7-3-5423.bin
-[38;5;6m INFO[0m [10:36:39] 6b17d0efbfa24778bf646f4ebbeba385	 200 75093ms DELETE /file/soak-7-1-5423.bin
-[38;5;6m INFO[0m [10:36:39] f02035100b6146c78801e471e45574c0	 200 75095ms DELETE /file/soak-2-1-5423.bin
-[38;5;6m INFO[0m [10:36:39] ec9a0558788c43958b21ddfc3c24a521	 200 75089ms DELETE /file/soak-3-1-5423.bin
-[38;5;6m INFO[0m [10:36:39] 583acba330b34d69bcd122cf69b068e1	 200 75090ms DELETE /file/soak-8-1-5423.bin
-[38;5;6m INFO[0m [10:36:39] bb84203776cb404bb556812d5fb8c7ef	 200 75095ms DELETE /file/soak-5-1-5423.bin
-[38;5;6m INFO[0m [10:36:39] 73415150e1f64fdab8325f57fbd26909	 200 75095ms DELETE /file/soak-6-1-5423.bin
-[38;5;6m INFO[0m [10:36:39] f7264da8686c4f439885b04fbec1ce26	 200 75094ms DELETE /file/soak-1-1-5423.bin
-[38;5;6m INFO[0m [10:36:39] e5d15191f2784d138217e44140edfa86	 200 75086ms DELETE /file/soak-4-1-5423.bin
-[38;5;6m INFO[0m [10:36:39] 5ec4939c47c0458791ee4e542f4090ea	 404 3ms GET /file/soak-4-2-5423.bin
-[38;5;6m INFO[0m [10:36:39] d82e8963ee36400e808dfa53339aca33	 404 3ms GET /file/soak-1-2-5423.bin
-[38;5;6m INFO[0m [10:36:39] 9e36ac5cbaf64ffda347d02e503f39d6	 200 4ms GET /file/soak-3-2-5423.bin
-[38;5;6m INFO[0m [10:36:39] 89ccf8413c024c328ea3ddb2cd530793	 404 2ms GET /file/soak-8-2-5423.bin
-[38;5;6m INFO[0m [10:36:39] 5315225fb250436c93bcca7ce21b1394	 404 3ms GET /file/soak-1-2-5423.bin
-[38;5;6m INFO[0m [10:36:39] f32c21ec5cc74c25b605e626fa1ad119	 200 0ms GET /.well-known/health
-[38;5;6m INFO[0m [10:36:39] d5ce6ebc01bc4cac84ef56e94630a043	 200 0ms GET /.well-known/health
-[38;5;6m INFO[0m [10:36:39] 3e24f4a980ae4ec1bd0f39183461ea69	 200 13ms POST /upload
-[38;5;6m INFO[0m [10:36:39] 78a0f00a9df94814a4e72e8367427c41	 200 17ms POST /upload
-[38;5;6m INFO[0m [10:36:39] a82007df58a94f6ba5a2d670efbfd92d	 404 1ms GET /file/soak-1-2-5423.bin
-[38;5;6m INFO[0m [10:36:39] 514ee02198d04bd7a147bc40beba09a9	 200 0ms GET /.well-known/health
-[38;5;6m INFO[0m [10:36:42] server shutting down
-received shutdown signalreceived shutdown signal[38;5;6m INFO[0m [10:36:49] 5c095c9c77514814a442c6d2cc6f6a21	 200 75029ms DELETE /file/soak-2-3-5423.bin
-[38;5;6m INFO[0m [10:36:49] d219755941fa4306b94412d1ed9bc985	 200 75030ms DELETE /file/soak-6-3-5423.bin
-[38;5;6m INFO[0m [10:36:49] f36081202d7a453bbe7439d8574fa5e6	 404 2ms GET /file/soak-8-2-5423.bin
-[38;5;6m INFO[0m [10:36:49] 26a9ac8e3e9e443a87db9f0237be8570	 404 10ms GET /file/soak-3-2-5423.bin
-[38;5;6m INFO[0m [10:36:49] 8dd92cd6e02e4388a0da3e376af7e57f	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [15:50:15] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [15:50:15] config overriden ./configs/.dev.env file not found.
+[38;5;8mDEBUG[0m [15:50:16] database is disabled, as dialect is not provided.
+[38;5;8mDEBUG[0m [15:50:16] redis is disabled, as redis host is not provided.
+[38;5;6m INFO[0m [15:50:16] connected to s3 file store
+[38;5;8mDEBUG[0m [15:50:16] sqlite is disabled, as sqlite path is not provided.
+[38;5;8mDEBUG[0m [15:50:16] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [15:50:16] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [15:50:16] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [15:50:16] search is disabled, as SOLR_URL is not provided.
+[38;5;8mDEBUG[0m [15:50:16] nosql is disabled, as CONTACT_POINTS are not provided.
+[38;5;8mDEBUG[0m [15:50:16] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [15:50:16] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [15:50:16] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [15:50:16] container is created
+[38;5;6m INFO[0m [15:50:16] zero-filestore app pid 5838
+[38;5;6m INFO[0m [15:50:16] no authentication mode found and disabled.
+[38;5;6m INFO[0m [15:50:16] registered static files from directory ./static
+[38;5;8mDEBUG[0m [15:50:16] metrics server is initialized
+[38;5;8mDEBUG[0m [15:50:16] metrics server started
+[38;5;6m INFO[0m [15:50:16] Starting server on port: 8080
+[38;5;6m INFO[0m [15:50:16] 7cfcda0112954937986381aa29d9302f	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [15:50:17] 41e1fca685bb41deaa827fcbd9b83145	 200 11ms POST /upload
+[38;5;6m INFO[0m [15:50:17] 3cad321dcc0646688b76b6061e7f66af	 200 3ms GET /file/soak-1-1-5418.bin
+[38;5;6m INFO[0m [15:50:17] 1e18e4973ec74eae82572068a4159704	 200 8ms POST /upload
+[38;5;6m INFO[0m [15:50:17] c35b74a0584a4807b3abbc3bc2f8fa2d	 200 3ms GET /file/soak-1-2-5418.bin
+[38;5;6m INFO[0m [15:50:17] 0435cc5160d44847aecdbdb832f89f91	 200 7ms POST /upload
+[38;5;6m INFO[0m [15:50:17] e9655d67d2794686b0a7ebb31ccb2849	 200 2ms GET /file/soak-1-3-5418.bin
+[38;5;6m INFO[0m [15:50:17] 022fe5dea63a45bb9e4b5bdd75413618	 200 7ms POST /upload
+[38;5;6m INFO[0m [15:50:17] 691cac8601bf4aa2bd838ac254a79dea	 200 2ms GET /file/soak-1-4-5418.bin
+[38;5;6m INFO[0m [15:50:17] 2f462142c9704c579656d7c89280cb2b	 200 8ms POST /upload
+[38;5;6m INFO[0m [15:50:17] dbb6d6e52fb64a969e596537ec4f434c	 200 2ms GET /file/soak-1-5-5418.bin
+[38;5;6m INFO[0m [15:50:17] 9b5153237f32454eb3df1e4aa967d408	 200 6ms POST /upload
+[38;5;6m INFO[0m [15:50:17] f924504d4db940298dd6e9f5c592b663	 200 2ms GET /file/soak-1-6-5418.bin
+[38;5;6m INFO[0m [15:50:17] d3104c9116984a2c8846618c78337f6d	 200 7ms POST /upload
+[38;5;6m INFO[0m [15:50:17] 03193e55796e4bcea684a3ead7ff91e2	 200 2ms GET /file/soak-1-7-5418.bin
+[38;5;6m INFO[0m [15:50:17] 3e1dfa2b7a6842a2988c01352abf6434	 200 6ms POST /upload
+[38;5;6m INFO[0m [15:50:17] 430a2ca11b6f4f6d91d7b84c6a9930b0	 200 2ms GET /file/soak-1-8-5418.bin
+[38;5;6m INFO[0m [15:50:17] d7badc9e8a154ac7b10243099d385502	 200 7ms POST /upload
+[38;5;6m INFO[0m [15:50:17] 2471552cf2384b8d9e06b68bf837b6c7	 200 2ms GET /file/soak-1-9-5418.bin
+[38;5;6m INFO[0m [15:50:17] 43a38ddcc79d4ad2839e37279bc1c4db	 200 5ms POST /upload
+[38;5;6m INFO[0m [15:50:17] 5fe1e63f8582455199875b5bc7946acd	 200 2ms GET /file/soak-1-10-5418.bin
+[38;5;6m INFO[0m [15:50:17] 17983a7369e34c5391f564b50abfb195	 200 6ms POST /upload
+[38;5;6m INFO[0m [15:50:17] 69cb4d86aefc4b8889c439f6ef342667	 200 2ms GET /file/soak-1-11-5418.bin
+[38;5;6m INFO[0m [15:50:17] 3e92e7aa0b504e16ad39461f3061027d	 200 6ms POST /upload
+[38;5;6m INFO[0m [15:50:17] 34305b0358c94c7c9d59f417e1ca8cc7	 200 2ms GET /file/soak-1-12-5418.bin
+[38;5;6m INFO[0m [15:50:17] d7cf14389b944cdbb5dd9071435e26f2	 200 6ms POST /upload
+[38;5;6m INFO[0m [15:50:17] 23c0b9cb5ecc413c90027855c77b3409	 200 2ms GET /file/soak-1-13-5418.bin
+[38;5;6m INFO[0m [15:50:17] d5b7eed40e8f4149af096f3147493334	 200 6ms POST /upload
+[38;5;6m INFO[0m [15:50:17] d3d1de40967f4e2db9aaf67984a20d48	 200 2ms GET /file/soak-1-14-5418.bin
+... [602 lines of load/request noise omitted] ...
+...
+[38;5;6m INFO[0m [15:50:29] 4b45cead142f46e99be08cb930c8d406	 200 6ms POST /upload
+[38;5;6m INFO[0m [15:50:29] e7788ef46b424b9fbc522ddb69580b92	 200 2ms GET /file/soak-1-316-5418.bin
+[38;5;6m INFO[0m [15:50:29] 0cd472fef3f94930a1b05f26a6bf7de7	 200 6ms POST /upload
+[38;5;6m INFO[0m [15:50:29] 2c567a00ad554c288a5dca595c7a07a4	 200 2ms GET /file/soak-1-317-5418.bin
+[38;5;6m INFO[0m [15:50:29] 6fe4f76a0b204c67bb0bff7797b620a2	 200 6ms POST /upload
+[38;5;6m INFO[0m [15:50:29] e2e72df131bf4cd2873a5b533944a9a5	 200 1ms GET /file/soak-1-318-5418.bin
+[38;5;6m INFO[0m [15:50:29] 57fbab9296244c01b59e07d31fbc4a98	 200 7ms POST /upload
+[38;5;6m INFO[0m [15:50:29] ba85b4738bd24f7689dd2e2f9f19a848	 200 2ms GET /file/soak-1-319-5418.bin
+[38;5;6m INFO[0m [15:50:29] c24b31e6d3c148cd83c0ab913cff9d7e	 200 7ms POST /upload
+[38;5;6m INFO[0m [15:50:30] 6a674e3db5a64245a105c618f0f12aed	 200 2ms GET /file/soak-1-320-5418.bin
+[38;5;6m INFO[0m [15:50:30] 35084da6d72340c9b37296971b1df34f	 200 8ms POST /upload
+[38;5;6m INFO[0m [15:50:30] 94a32e239bf6438d85dbf3fc1d09e9c9	 200 2ms GET /file/soak-1-321-5418.bin
+[38;5;6m INFO[0m [15:50:30] 982d2778d10e47bb869927278009de9d	 200 6ms POST /upload
+[38;5;6m INFO[0m [15:50:30] 1ac2a83933e240a7a2e8b0fa694f46f4	 200 2ms GET /file/soak-1-322-5418.bin
+[38;5;6m INFO[0m [15:50:30] 0fb39fb72f054657aa9fdf5d5608ddad	 200 6ms POST /upload
+[38;5;6m INFO[0m [15:50:30] 597236ca74ef44dfb7929595be8c63fb	 200 1ms GET /file/soak-1-323-5418.bin
+[38;5;6m INFO[0m [15:50:30] 64eea7232b2849b0acfebd4f0c685a3c	 200 6ms POST /upload
+[38;5;6m INFO[0m [15:50:30] 0e9c140d66f040b9a63eb1b22a1301e2	 200 2ms GET /file/soak-1-324-5418.bin
+[38;5;6m INFO[0m [15:50:30] f6e74f70e2f742858d528e269a4b2a58	 200 6ms POST /upload
+[38;5;6m INFO[0m [15:50:30] bdc57544e1f94c0280c113075c0fd19a	 200 2ms GET /file/soak-1-325-5418.bin
+[38;5;6m INFO[0m [15:50:30] 3e659c9b39f747f18ec448a3b784e22a	 200 6ms POST /upload
+[38;5;6m INFO[0m [15:50:30] 1385fcc581e74b5794eba12022f9dd3a	 200 2ms GET /file/soak-1-326-5418.bin
+[38;5;6m INFO[0m [15:50:30] 0f05b36bfe8841b09001980907396674	 200 6ms POST /upload
+[38;5;6m INFO[0m [15:50:30] f69b94fa81014e8f95cddf7c124bdea4	 200 2ms GET /file/soak-1-327-5418.bin
+[38;5;6m INFO[0m [15:50:30] 39f1c908fd44479f98045f71caf4dc5d	 200 6ms POST /upload
+[38;5;6m INFO[0m [15:50:30] 6285c426b74a4e6d80aff62a4d025241	 200 2ms GET /file/soak-1-328-5418.bin
+[38;5;6m INFO[0m [15:50:30] 08f94894accd47cc934dbb9bd5924ec9	 200 6ms POST /upload
+[38;5;6m INFO[0m [15:50:30] 4205ee9e5c0143ba9aa808a12ab46e68	 200 2ms GET /file/soak-1-329-5418.bin
+[38;5;6m INFO[0m [15:50:30] 595a5bacb5ff43e5b203370ded913e74	 200 7ms POST /upload
+[38;5;6m INFO[0m [15:50:30] 87ad73ab35ef4c5fa2acc6bd057b1c1b	 200 2ms GET /file/soak-1-330-5418.bin
+[38;5;6m INFO[0m [15:50:30] d1de708fd05c4c8c82fe7477260430a4	 200 6ms POST /upload
+[38;5;6m INFO[0m [15:50:30] 65e7961959c04e13b7a3e5b6a65cd6dd	 200 1ms GET /file/soak-1-331-5418.bin
+[38;5;6m INFO[0m [15:50:30] df2d92941bec4be8823dce039300c223	 200 6ms POST /upload
+[38;5;6m INFO[0m [15:50:30] 75d29ddc8ea74f29bc0669e331e51efb	 200 2ms GET /file/soak-1-332-5418.bin
+[38;5;6m INFO[0m [15:50:30] 5a022f8bc77b4f6caac1216d33d569da	 200 112ms POST /upload
+[38;5;6m INFO[0m [15:50:30] d2a63f81e5804424b01da677a16e5500	 200 2ms GET /file/soak-1-333-5418.bin
+[38;5;6m INFO[0m [15:50:30] 417adc10db7b432d91f10001767c39b4	 200 239ms POST /upload
+[38;5;6m INFO[0m [15:50:30] cea4e6d036e041299a9e2930b7e10c52	 200 2ms GET /file/soak-1-334-5418.bin
+[38;5;6m INFO[0m [15:50:30] 67f2d1f2e8534ef39768c73aa225e052	 200 6ms POST /upload
+[38;5;6m INFO[0m [15:50:30] 985ebc0c476140a3a91dbb48fdc7d94f	 200 1ms GET /file/soak-1-335-5418.bin
+[38;5;6m INFO[0m [15:50:31] dba9a861a8754cc0898b85cb2e617680	 200 6ms POST /upload
+[38;5;6m INFO[0m [15:50:31] 8ddac3390b914f0c8a6ca122cd3629f8	 200 2ms GET /file/soak-1-336-5418.bin
+[38;5;6m INFO[0m [15:50:31] 8d760d6939684612a60e152a206007d5	 200 7ms POST /upload
+[38;5;6m INFO[0m [15:50:31] 9e5cc59054c14355bb02e68c591f4dfd	 200 2ms GET /file/soak-verify-5418.txt
+[38;5;6m INFO[0m [15:50:31] d054e2b7bc854a299f9b8481cc449680	 200 7ms POST /upload
+[38;5;6m INFO[0m [15:50:34] bd1214d8c6214fac9b39034dfb7fa9a9	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [15:50:35] 0be05ecc252f4f8b97b09f6519e58410	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [15:50:35] b584b7abeb0346e881feaaf3ba800d34	 200 9ms POST /upload
+[38;5;6m INFO[0m [15:50:35] server shutting down
+received shutdown signalreceived shutdown signalreceived shutdown signal
