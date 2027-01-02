@@ -1,0 +1,102 @@
+[38;5;6m INFO[0m [09:44:39] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [09:44:39] config overriden ./configs/.dev.env file not found.
+[38;5;6m INFO[0m [09:44:39] connected to sqlite at '/drone/src/zero/examples/zero-kv/data/kv.db' (pool size 4)
+[38;5;6m INFO[0m [09:44:39] connected to redis at '172.24.0.10:6379' on database 0
+[38;5;6m INFO[0m [09:44:39] connected to local file store
+[38;5;8mDEBUG[0m [09:44:39] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [09:44:39] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [09:44:39] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [09:44:39] search is disabled, as SOLR_URL is not provided.
+[38;5;8mDEBUG[0m [09:44:39] nosql is disabled, as CONTACT_POINTS are not provided.
+[38;5;8mDEBUG[0m [09:44:39] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [09:44:39] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;6m INFO[0m [09:44:39] connected to NATS at 'nats://nats:4222'
+[38;5;6m INFO[0m [09:44:39] container is created
+[38;5;6m INFO[0m [09:44:39] zero-kv app pid 15623
+[38;5;6m INFO[0m [09:44:39] no authentication mode found and disabled.
+[38;5;6m INFO[0m [09:44:39] registered static files from directory ./static
+[38;5;6m INFO[0m [09:44:39] starting nats subscriptions
+[38;5;8mDEBUG[0m [09:44:39] metrics server is initialized
+[38;5;8mDEBUG[0m [09:44:40] metrics server started
+[38;5;6m INFO[0m [09:44:40] Starting server on port: 8080
+[38;5;6m INFO[0m [09:44:40] e158cf4a59e540028ff5a14f5ce1b6d1	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [09:44:40] 1fd531902f9a4f469b9115aab3e83fa4	 404 0ms PUT /kv/natskv/soak-1798883080-15709
+[38;5;6m INFO[0m [09:44:40] 4f46c0ebbc0c479fa9e48d8a3426cf0e	 404 0ms GET /kv/natskv/soak-1798883080-15709
+[38;5;6m INFO[0m [09:44:40] 1330178b3f5f4335b26feb81be7f4b5b	 404 0ms DELETE /kv/natskv/soak-1798883080-15709
+[38;5;6m INFO[0m [09:44:40] 9c881b6996ac446b9dfcec397c7f87de	 404 0ms GET /kv/natskv/soak-1798883080-15709
+[38;5;6m INFO[0m [09:44:41] 2cbb3bae86a84e88b703c1acee6e7c6c	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] 56e7525934ad4ed892b170dff49cd749	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] 990479edc4e4490c9314e74de7983ff3	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] 69129be017aa40b7b9336ac149a907de	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] 12032fd3f958445ea06dcb6b90fb4fd6	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] cdc26b8dce54466283cd1e1ae606fcc8	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] d3a2f435d2f24bf88dd58ee60c19613b	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] 2a92688169cf4278ba52f220c94c2917	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] c47b8678bc33407e8ea78549aa51ba3a	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] f686fbc6258044ba9c50537be9e856c2	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] b39dbbbb63c042f182418fb51506e22c	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] fc6c98ff5dce4987aeadee786ba5d398	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] 445eec96ccd84e2ba676cc4ba5c2a957	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] 77c90abc55b243a588ed9db1de5212bb	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] f198f292286d40ed9e96cd8238e7443d	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] 8d74132a686245bcafda4b87f9baa0c4	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] 13fbe2cb0f4549edb284c75783433379	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] aa003d9c6de2464ba69d855fc691b038	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] 6af249f6b9664dcc87d6b8af026ea046	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] 0219659df433413fac74b3983ad8b626	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] 3de1dc2a4cd949d89495eb2ab033e2c6	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] 907fd2ec152649ef8d2f11611cb630de	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] cf68d973c63f4056b23ec993de513441	 200 0ms GET /
+[38;5;6m INFO[0m [09:44:41] 92919e8cf32e489bbe4672e47a88e459	 200 0ms GET /
+... [348241 lines of load/request noise omitted] ...
+...
+/opt/zig-x86_64-linux-0.17.0/lib/std/array_list.zig:484:67: 0x1524a4e in ensureTotalCapacityPrecise (std.zig)
+                const new_memory = try self.allocator.alignedAlloc(T, alignment, new_capacity);
+                                                                  ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/array_list.zig:460:51: 0x1524528 in ensureTotalCapacity (std.zig)
+            return self.ensureTotalCapacityPrecise(better_capacity);
+                                                  ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/array_list.zig:495:44: 0x1583315 in ensureUnusedCapacity (std.zig)
+            return self.ensureTotalCapacity(try addOrOom(self.items.len, additional_count));
+                                           ^
+(additional stack frames may have been skipped...)
+memory address 0x7f4de1100a00 leaked: 
+/opt/zig-x86_64-linux-0.17.0/lib/std/mem/Allocator.zig:147:26: 0x11d0192 in rawAlloc (std.zig)
+    return a.vtable.alloc(a.ptr, len, alignment, ret_addr);
+                         ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/mem/Allocator.zig:311:34: 0x11d0015 in allocWithSizeAndAlignment__func_101 (std.zig)
+    return self.allocBytesAligned(alignment, byte_count, return_address);
+                                 ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/mem/Allocator.zig:299:89: 0x14bef1b in allocAdvancedWithRetAddr (std.zig)
+    const ptr: [*]align(a.toByteUnits()) T = @ptrCast(try self.allocWithSizeAndAlignment(@sizeOf(T), a, n, return_address));
+                                                                                        ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/array_list.zig:484:67: 0x1524a4e in ensureTotalCapacityPrecise (std.zig)
+                const new_memory = try self.allocator.alignedAlloc(T, alignment, new_capacity);
+                                                                  ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/array_list.zig:460:51: 0x1524528 in ensureTotalCapacity (std.zig)
+            return self.ensureTotalCapacityPrecise(better_capacity);
+                                                  ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/array_list.zig:495:44: 0x1583315 in ensureUnusedCapacity (std.zig)
+            return self.ensureTotalCapacity(try addOrOom(self.items.len, additional_count));
+                                           ^
+(additional stack frames may have been skipped...)
+memory address 0x7f4de03e1800 leaked: 
+/opt/zig-x86_64-linux-0.17.0/lib/std/mem/Allocator.zig:147:26: 0x11d0192 in rawAlloc (std.zig)
+    return a.vtable.alloc(a.ptr, len, alignment, ret_addr);
+                         ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/mem/Allocator.zig:311:34: 0x11d0015 in allocWithSizeAndAlignment__func_101 (std.zig)
+    return self.allocBytesAligned(alignment, byte_count, return_address);
+                                 ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/mem/Allocator.zig:299:89: 0x14bef1b in allocAdvancedWithRetAddr (std.zig)
+    const ptr: [*]align(a.toByteUnits()) T = @ptrCast(try self.allocWithSizeAndAlignment(@sizeOf(T), a, n, return_address));
+                                                                                        ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/array_list.zig:484:67: 0x1524a4e in ensureTotalCapacityPrecise (std.zig)
+                const new_memory = try self.allocator.alignedAlloc(T, alignment, new_capacity);
+                                                                  ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/array_list.zig:460:51: 0x1524528 in ensureTotalCapacity (std.zig)
+            return self.ensureTotalCapacityPrecise(better_capacity);
+                                                  ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/array_list.zig:495:44: 0x1583315 in ensureUnusedCapacity (std.zig)
+            return self.ensureTotalCapacity(try addOrOom(self.items.len, additional_count));
+                                           ^
+(additional stack frames may have been skipped...)

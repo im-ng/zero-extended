@@ -1,54 +1,54 @@
-[38;5;6m INFO[0m [15:51:44] Loaded config from file: ./configs/.env
-[38;5;6m INFO[0m [15:51:44] config overriden ./configs/.dev.env file not found.
-[38;5;6m INFO[0m [15:51:44] configured mysql pool (size 10) for user 'user1' at '172.24.0.6:3306'
-[38;5;8mDEBUG[0m [15:51:44] redis is disabled, as redis host is not provided.
-[38;5;6m INFO[0m [15:51:44] connected to local file store
-[38;5;8mDEBUG[0m [15:51:44] sqlite is disabled, as sqlite path is not provided.
-[38;5;8mDEBUG[0m [15:51:44] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
-[38;5;8mDEBUG[0m [15:51:44] time-series is disabled, as INFLUXDB_URL is not provided.
-[38;5;8mDEBUG[0m [15:51:44] opentsdb is disabled, as OPENTSDB_URL is not provided.
-[38;5;8mDEBUG[0m [15:51:44] search is disabled, as SOLR_URL is not provided.
-[38;5;8mDEBUG[0m [15:51:44] nosql is disabled, as CONTACT_POINTS are not provided.
-[38;5;8mDEBUG[0m [15:51:44] arangodb is disabled, as ARANGO_HOST is not provided.
-[38;5;8mDEBUG[0m [15:51:44] graph is disabled, as DGRAPH_URL is not provided.
-[38;5;8mDEBUG[0m [15:51:44] pubsub is disabled, as pubsub mode is not provided.
-[38;5;6m INFO[0m [15:51:44] container is created
-[38;5;6m INFO[0m [15:51:44] zero-sql app pid 8537
-[38;5;6m INFO[0m [15:51:44] no authentication mode found and disabled.
-[38;5;6m INFO[0m [15:51:44] migration table created
-[38;5;8mDEBUG[0m [15:51:44] 1700000001: migration is skipped  
-[38;5;8mDEBUG[0m [15:51:44] 1700000002: migration is skipped  
-[38;5;8mDEBUG[0m [15:51:44] 1700000003: migration is skipped  
-[38;5;8mDEBUG[0m [15:51:44] 1700000004: migration is skipped  
-[38;5;6m INFO[0m [15:51:44] 1700000005: migration completed  
-[38;5;6m INFO[0m [15:51:44] registered static files from directory ./static
-[38;5;8mDEBUG[0m [15:51:44] metrics server is initialized
-[38;5;8mDEBUG[0m [15:51:44] metrics server started
-[38;5;6m INFO[0m [15:51:44] Starting server on port: 8080
-[38;5;6m INFO[0m [15:51:45] 9a065b66b3354b66afa5ff874344cac4	 200 0ms GET /.well-known/health
-[38;5;6m INFO[0m [15:51:45] 934249c6b0664fa598e22c183f3db9a6	 200 6ms POST /users
-[38;5;6m INFO[0m [15:51:45] 497613a5f6074294b8ee4cc28a66230b	 200 0ms GET /users/1
-[38;5;6m INFO[0m [15:51:45] 54b6a55aeba641e1bcab30375f6a721d	 200 4ms DELETE /users/1
-[38;5;6m INFO[0m [15:51:45] 27e868c44b7e4852877a43e4679c46c0	 200 0ms GET /
-[38;5;6m INFO[0m [15:51:45] d454aa596acb4001b2011cea7f69339a	 200 0ms GET /
-[38;5;6m INFO[0m [15:51:45] 1bbb0f864a79453bbf3625435196a3f3	 200 0ms GET /
-[38;5;6m INFO[0m [15:51:45] e5cca116bb75440baf1211d89fe6d808	 200 0ms GET /
-[38;5;6m INFO[0m [15:51:45] 9f54393781c14d7bba6bde99b81504d2	 200 0ms GET /
-[38;5;6m INFO[0m [15:51:45] 234cd4ef84004200b5cd5c7bd22913e6	 200 0ms GET /
-[38;5;6m INFO[0m [15:51:45] da8c2852e6354e0085d7fb959e86d045	 200 4ms GET /users
-[38;5;6m INFO[0m [15:51:45] 38f830daec4b4e56b3ac97d1b94319ad	 200 3ms GET /users
-[38;5;6m INFO[0m [15:51:45] 68433979c3e24e208eecd9a710b623db	 200 0ms GET /
-[38;5;6m INFO[0m [15:51:45] ef3dce0adeaf471b8344123ba3d71490	 200 0ms GET /
-[38;5;6m INFO[0m [15:51:45] fb35de2a72714d60bab58f9ed43a3808	 200 0ms GET /
-[38;5;6m INFO[0m [15:51:45] d02d6bbdd59443b59ae718f54a01f4e7	 200 5ms GET /users
-[38;5;6m INFO[0m [15:51:45] 07ce58c0c14d46988887a8965e309b7c	 200 3ms GET /users
-[38;5;6m INFO[0m [15:51:45] 96b26f7aa27a4516b05d7fcf38036cb1	 200 2ms GET /users
-[38;5;6m INFO[0m [15:51:45] 50a085ba9cff49aea810296523486760	 200 0ms GET /
-[38;5;6m INFO[0m [15:51:45] 07f54593df0046fd97ba7177d4cf6ed4	 200 0ms GET /
-[38;5;6m INFO[0m [15:51:45] b586ac4caece4f438864dd1a440699ac	 200 0ms GET /
-[38;5;6m INFO[0m [15:51:45] 95faeba9ea7c4291b5b63dc597e9d5b2	 200 0ms GET /
-[38;5;6m INFO[0m [15:51:45] 1cd13320a2dd4e2ea073d33eb530f650	 200 0ms GET /
-... [182964 lines of load/request noise omitted] ...
+[38;5;6m INFO[0m [09:35:53] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [09:35:53] config overriden ./configs/.dev.env file not found.
+[38;5;6m INFO[0m [09:35:53] configured mysql pool (size 10) for user 'user1' at '172.24.0.13:3306'
+[38;5;8mDEBUG[0m [09:35:53] redis is disabled, as redis host is not provided.
+[38;5;6m INFO[0m [09:35:53] connected to local file store
+[38;5;8mDEBUG[0m [09:35:53] sqlite is disabled, as sqlite path is not provided.
+[38;5;8mDEBUG[0m [09:35:53] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [09:35:53] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [09:35:53] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [09:35:53] search is disabled, as SOLR_URL is not provided.
+[38;5;8mDEBUG[0m [09:35:53] nosql is disabled, as CONTACT_POINTS are not provided.
+[38;5;8mDEBUG[0m [09:35:53] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [09:35:53] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [09:35:53] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [09:35:53] container is created
+[38;5;6m INFO[0m [09:35:53] zero-sql app pid 8114
+[38;5;6m INFO[0m [09:35:53] no authentication mode found and disabled.
+[38;5;6m INFO[0m [09:35:53] migration table created
+[38;5;8mDEBUG[0m [09:35:53] 1700000001: migration is skipped  
+[38;5;8mDEBUG[0m [09:35:53] 1700000002: migration is skipped  
+[38;5;8mDEBUG[0m [09:35:53] 1700000003: migration is skipped  
+[38;5;8mDEBUG[0m [09:35:53] 1700000004: migration is skipped  
+[38;5;6m INFO[0m [09:35:53] 1700000005: migration completed  
+[38;5;6m INFO[0m [09:35:53] registered static files from directory ./static
+[38;5;8mDEBUG[0m [09:35:53] metrics server is initialized
+[38;5;8mDEBUG[0m [09:35:53] metrics server started
+[38;5;6m INFO[0m [09:35:53] Starting server on port: 8080
+[38;5;6m INFO[0m [09:35:54] f5e0b2c86a724ffaacbd17a809f04f1c	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [09:35:54] eb1e88e82e5d4daf8b0fdcd7b56162d3	 200 7ms POST /users
+[38;5;6m INFO[0m [09:35:54] d449c53a9f454e91a1da1568b771e5a0	 200 0ms GET /users/1
+[38;5;6m INFO[0m [09:35:54] f4932ff31a564964a1a219e397080f5c	 200 4ms DELETE /users/1
+[38;5;6m INFO[0m [09:35:54] cd3d8be4371f4d338abacf344a17e257	 200 0ms GET /
+[38;5;6m INFO[0m [09:35:54] 332bb565f7f348fc94d284a701970560	 200 0ms GET /
+[38;5;6m INFO[0m [09:35:54] ea33071eea214b068c312c0d53549925	 200 0ms GET /
+[38;5;6m INFO[0m [09:35:54] e71b257d0ac140068fdd2daf4097cb3e	 200 0ms GET /
+[38;5;6m INFO[0m [09:35:54] 2fb328441dad4dc693af7ba40b968625	 200 0ms GET /
+[38;5;6m INFO[0m [09:35:54] 0647d659f77c4ecc823634c6b29c045a	 200 0ms GET /
+[38;5;6m INFO[0m [09:35:54] 5e71f2ab4fb64d1e9c2da571f25478ef	 200 0ms GET /
+[38;5;6m INFO[0m [09:35:54] 1a0345daeb4f49f98bb60f94e1e3275e	 200 0ms GET /
+[38;5;6m INFO[0m [09:35:54] c01c75cff2744b4aa7577aee720c3394	 200 0ms GET /
+[38;5;6m INFO[0m [09:35:54] e8093e33e6f646e38a285d4606053a8b	 200 0ms GET /
+[38;5;6m INFO[0m [09:35:54] 40d0b2ea2d5f41bdb09c0cb23bc09499	 200 0ms GET /
+[38;5;6m INFO[0m [09:35:54] a4d58c1df98a4a41a7ca8362b0b2ed96	 200 0ms GET /
+[38;5;6m INFO[0m [09:35:54] 84aeb05105d543b69e2ef7e34853a794	 200 0ms GET /
+[38;5;6m INFO[0m [09:35:54] 41e7beb3c89145bea4bea9e0b1aa4096	 200 0ms GET /
+[38;5;6m INFO[0m [09:35:54] 9c5c43e09b204a5285de05798488b66c	 200 0ms GET /
+[38;5;6m INFO[0m [09:35:54] 77d635fe76b34b4d8ca9f8f823339948	 200 0ms GET /
+[38;5;6m INFO[0m [09:35:54] efd9e7f7b482499086a1ea5d95fdf7b6	 200 0ms GET /
+[38;5;6m INFO[0m [09:35:54] 4be70d25b2024d6dbbf5fbb920e9655a	 200 0ms GET /
+[38;5;6m INFO[0m [09:35:54] e205aa8f51d642f9b7d9e7332d4a4a28	 200 0ms GET /
+... [217105 lines of load/request noise omitted] ...
 ...
 /drone/src/zero/src/datasource/sql/mysql.zig:780:36: 0x1752596 in decodeRow__func_2905 (zero.zig)
                 try self.parseField(&@field(row, field_name), value, field_type);
@@ -60,7 +60,7 @@
         return try self.decodeRows(Type, res);
                                   ^
 (additional stack frames may have been skipped...)
-memory address 0x7f7cf9ee2b40 leaked: 
+memory address 0x7ff2320e2b40 leaked: 
 /opt/zig-x86_64-linux-0.17.0/lib/std/mem/Allocator.zig:481:40: 0x11e544e in dupe__func_98 (std.zig)
     const new_buf = try allocator.alloc(T, m.len);
                                        ^
@@ -80,7 +80,7 @@ memory address 0x7f7cf9ee2b40 leaked:
         return try self.decodeRows(Type, res);
                                   ^
 (additional stack frames may have been skipped...)
-memory address 0x7f7cf9ee2b60 leaked: 
+memory address 0x7ff2320e2b60 leaked: 
 /opt/zig-x86_64-linux-0.17.0/lib/std/mem/Allocator.zig:481:40: 0x11e544e in dupe__func_98 (std.zig)
     const new_buf = try allocator.alloc(T, m.len);
                                        ^

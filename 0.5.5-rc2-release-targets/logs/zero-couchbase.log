@@ -1,0 +1,40 @@
+[38;5;6m INFO[0m [09:47:45] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [09:47:45] config loaded from: ./configs/.dev.env
+[38;5;8mDEBUG[0m [09:47:45] database is disabled, as dialect is not provided.
+[38;5;8mDEBUG[0m [09:47:45] redis is disabled, as redis host is not provided.
+[38;5;6m INFO[0m [09:47:45] connected to local file store
+[38;5;8mDEBUG[0m [09:47:45] sqlite is disabled, as sqlite path is not provided.
+[38;5;8mDEBUG[0m [09:47:45] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [09:47:45] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [09:47:45] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [09:47:45] search is disabled, as SOLR_URL is not provided.
+[38;5;6m INFO[0m [09:47:45] connected to couchbase at '172.24.0.26:8093' (bucket 'demo') via N1QL/HTTP
+[38;5;8mDEBUG[0m [09:47:45] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [09:47:45] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [09:47:45] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [09:47:45] container is created
+[38;5;6m INFO[0m [09:47:45] nosql-example-overriden app pid 21231
+[38;5;6m INFO[0m [09:47:45] no authentication mode found and disabled.
+[38;5;160mERROR[0m [09:47:45] migration execution error
+[38;5;6m INFO[0m [09:47:45] error.CouchbaseQueryFailed
+CouchbaseQueryFailed/drone/src/zero/src/datasource/nosql/couchbase.zig:82:13: 0x1695d1c in runN1ql (zero.zig)
+            return error.CouchbaseQueryFailed;
+            ^
+/drone/src/zero/src/datasource/nosql/couchbase.zig:126:13: 0x1714d29 in put (zero.zig)
+        _ = try self.runN1ql(ctx, statement);
+            ^
+/drone/src/zero/src/datasource/nosql/nosqlInterface.zig:226:13: 0x171625c in put (zero.zig)
+            return e;
+            ^
+/drone/src/zero/src/migration/NoSQL.zig:15:5: 0x178c2b6 in checkAndCreateMigrationTable (zero.zig)
+    try n.put(ctx, "CREATE TABLE IF NOT EXISTS zero_migrations (" ++
+    ^
+/drone/src/zero/src/migration/migration.zig:89:9: 0x17b0639 in run (zero.zig)
+        try nosqlMigrator.checkAndCreateMigrationTable(ctx);
+        ^
+/drone/src/zero/src/app.zig:1153:13: 0x13ad8fc in runMigrations (zero.zig)
+            return err;
+            ^
+/drone/src/zero/examples/zero-nosql/src/main.zig:21:5: 0x13bd2a6 in main (main.zig)
+    try app.runMigrations();
+    ^
