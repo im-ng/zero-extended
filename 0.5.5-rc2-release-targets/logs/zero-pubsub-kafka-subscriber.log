@@ -1,102 +1,102 @@
-[38;5;6m INFO[0m [10:36:22] Loaded config from file: ./configs/.env
-[38;5;6m INFO[0m [10:36:22] config loaded from: ./configs/.env
-[38;5;6m INFO[0m [10:36:22] connecting to kafka at 'kafka:9092'
-%4|1798886182.220|CONFWARN|rdkafka#consumer-1| [thrd:app]: Configuration property `sasl.mechanism` set to `PLAINTEXT` but `security.protocol` is not configured for SASL: recommend setting `security.protocol` to SASL_SSL or SASL_PLAINTEXT
-[38;5;6m INFO[0m [10:36:22] kafka pubsub connected
-[38;5;6m INFO[0m [10:36:22] connected to kafka at 'kafka:9092'
-[38;5;6m INFO[0m [10:36:22] kafka subscriber mode enabled
-[38;5;6m INFO[0m [10:36:22] container is created
-[38;5;6m INFO[0m [10:36:22] pubsub-publisher app pid 16951
-[38;5;6m INFO[0m [10:36:22] no authentication mode found and disabled.
-[38;5;6m INFO[0m [10:36:22] topic:zero pubsub subscriber added
-[38;5;6m INFO[0m [10:36:22] registered static files from directory ./static
-[38;5;6m INFO[0m [10:36:22] starting kafka subscriptions
-[38;5;6m INFO[0m [10:36:22] kafka consumer subscribed
-[38;5;6m INFO[0m [10:36:22] Starting server on port: 808[38;5;6m INFO[0m [10:36:23] Message published successfully!
-[38;5;6m INFO[0m [10:36:23] fec2ad1648a8476aaccbc2dbdff813ff	 200 0ms POST /publish
-[38;5;6m INFO[0m [10:36:23] Message published successfully!
-[38;5;6m INFO[0m [10:36:23] 61ddccab61a44f4abed9bcdb0691d140	 200 0ms POST /publish
-[38;5;6m INFO[0m [1[38;5;6m INFO[0m [10:36:29] received on [zero] soak-pubsub-1798886183-17037
-[38;5;6m INFO[0m [10:36:29] Offset 8 commited
-[38;5;6m INFO[0m [10:36:30] 5d3b6a54f3474e868d186065f67ca72d	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:30] ca7077432edf4430b43c3ff8c9f74f03	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:30] 4ab3aae4ed08490884f82c5d6e7cc07a	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:30] 5378e53157784cd3a203bda5e9f4f753	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:30] 942eeae45ca543b796c832c948fd4e4c	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:30] 4e91a57af7e84fec80e66a0043488179	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:30] 04a0c056904e4a58b79fc7153e042ce8	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:30] 65ac8cb753f54e25bee879531bead4d7	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:30] de9457fbfc02421891f4263a96cab5c8	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:30] 8d1ab5e51dee412aa55e4d5eeace84c6	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:30] cbf53770ba434c81bed4a7fb3e110aa1	 200 0ms GET /
-[38;5;6m IN[38;5;6m INFO[0m [10:36:30] Message published successfully!
-[38;5;6m INFO[0m [10:36:30] completed cron job: heartbeat in 0ms
-[38;5;6m INFO[0m [10:36:35] Message published successfully!
-[38;5;6m INFO[0m [10:36:35] completed cron job: heartbeat in 0ms
-[38;5;6m INFO[0m [10:36:40] Message published successfully!
-[38;5;6m INFO[0m [10:36:40] completed cron job: heartbeat in 0ms
-[38;5;6m INFO[0m [10:36:45] Message published successfully!
-[38;5;6m INFO[0m [10:36:45] completed cron job: heartbeat in 0ms
-[38;5;6m INFO[0m [10:36:46] server shutting down
-received shutdown signalreceived shutdown signalreceived shutdown signal0] 4eab5546c7204a99ad2a03c8252f5dc0	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:30] b9b6b97db5b44abda22c48d89c77840d	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:30] cb70105c4f684c0ca2b25fdae1aa3141	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:30] 5850b18d5633427ba4b319472d37235b	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:30] 4eff41d47b354120a9a15f6d6f08fef5	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:30] ab5d9725519d4dfa9699bb1ac4579aaa	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:30] 44a929beadf942208ae0e5c1d73fd6c9	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:30] 025fe8d59b2847e19d6333f60b512f7f	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:30] ef47784ada6848fb833a69838bdb65a6	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:30] 829428267ec744c3a0616db5beb5ca4e	 200 0ms GET /
-... [263192 lines of load/request noise omitted] ...
+[38;5;6m INFO[0m [13:10:07] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [13:10:07] config loaded from: ./configs/.env
+[38;5;6m INFO[0m [13:10:07] connecting to kafka at 'kafka:9092'
+%4|1798895407.764|CONFWARN|rdkafka#consumer-1| [thrd:app]: Configuration property `sasl.mechanism` set to `PLAINTEXT` but `security.protocol` is not configured for SASL: recommend setting `security.protocol` to SASL_SSL or SASL_PLAINTEXT
+[38;5;6m INFO[0m [13:10:07] kafka pubsub connected
+[38;5;6m INFO[0m [13:10:07] connected to kafka at 'kafka:9092'
+[38;5;6m INFO[0m [13:10:07] kafka subscriber mode enabled
+[38;5;6m INFO[0m [13:10:07] container is created
+[38;5;6m INFO[0m [13:10:07] pubsub-publisher app pid 16477
+[38;5;6m INFO[0m [13:10:07] no authentication mode found and disabled.
+[38;5;6m INFO[0m [13:10:07] topic:zero pubsub subscriber added
+[38;5;6m INFO[0m [13:10:07] registered static files from directory ./static
+[38;5;6m INFO[0m [13:10:07] starting kafka subscriptions
+[38;5;6m INFO[0m [13:10:07] kafka consumer subscribed
+[38;5;6m INFO[0m [13:10:07] Starting server on port: 808[38;5;6m INFO[0m [13:10:08] Message published successfully!
+[38;5;6m INFO[0m [13:10:08] 53f19a7cf8fd40d9b12b0a0bc90b97bb	 200 0ms POST /publish
+[38;5;6m INFO[0m [13:10:08] Message published successfully!
+[38;5;6m INFO[0m [13:10:08] 55dbdb4350f84fe49e6a0f04f71d05f3	 200 0ms POST /publish
+[38;5;6m INFO[0m [1[38;5;6m INFO[0m [13:10:14] received on [zero] soak-pubsub-1798895408-16563
+[38;5;6m INFO[0m [13:10:14] Offset 8 commited
+[38;5;6m INFO[0m [13:10:15] received on [zero] 2027-01-02T13:10:15
+[38;5;6m INFO[0m [13:10:15] Offset 9 commited
+[38;5;6m INFO[0m [13:10:15] 0fb3c3a957684589ae4be6c503af16f0	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:15] 1f1ebafaaac8431eb38200f2a121a5b7	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:15] 878390d3268d43869a1e5edf6bfeefe4	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:15] f8f2c1ed63674b4e9e61497a9a03ef16	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:15] 592774e51fad415898def956104a2ad5	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:15] 9d04313f74844ef2a02cf6a114daf4f7	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:15] 5a54c3b1f316416697a4f0eef6ac0302	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:15] f2e7e8aff000430a8d389b23a84e28e2	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:15] 11e7dde695504539a018746e62a6ba1b	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:15] 0b4ae0ac32034362a4c5c0ee1b36e36c	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:15] eedfc361a2344d838ab6ce87e4f3fc0f	 200 0ms GET /
+[38;5;6m INFO[0m [13:1[38;5;6m INFO[0m [13:10:20] Message published successfully!
+[38;5;6m INFO[0m [13:10:20] completed cron job: heartbeat in 0ms
+[38;5;6m INFO[0m [13:10:25] Message published successfully!
+[38;5;6m INFO[0m [13:10:25] completed cron job: heartbeat in 0ms
+[38;5;6m INFO[0m [13:10:30] Message published successfully!
+[38;5;6m INFO[0m [13:10:30] completed cron job: heartbeat in 0ms
+[38;5;6m INFO[0m [13:10:32] server shutting down
+received shutdown signalreceived shutdown signalreceived shutdown signal0 0ms GET /
+[38;5;6m INFO[0m [13:10:15] 0bbe0112f16546578ca4e2c0261c5bfb	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:15] 1b280858be93457db0c34c549b009e38	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:15] 3a514f07cf0c491ea265e28e4e7f39a2	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:15] 3906584b9e6342f184bb439a3bfb71bf	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:15] fe10391f7d5842f19735ea07aef11106	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:15] 63d33ea115114ce6bf692aa658e5062a	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:15] f5fd8e33a7444eb0a201da753876c042	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:15] b15a48bf66cc41cbb06df007b9bf15b6	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:15] 3bd1bd26f09146b3bce33bce003117a9	 200 0ms GET /
+... [262957 lines of load/request noise omitted] ...
 ...
-[38;5;6m INFO[0m [10:36:45] 2ea0611a515e450893bb41414296d4a2	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 25ab9d1c44b04cc59318c03aceeebec0	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] d79111e9f3ed410ca914a219ebdb250a	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] ef2928e7f52f4a23ba40c8609f463b5e	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 9f68304118a141f381613bf9faba5ece	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] f9b0826f1f30433a849e4190d5a93b39	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] dd9f2e4def604605ba045066d687e7fc	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] b096828c0fbe4d4ab758ef0054deae1d	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 9fe89caeeff24a2890f24f6e5b65d7a2	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 099aa42f0eb94f978bc84c9601cfa484	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 6b5e827e5af74a4f988effb723f95172	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] a08167b2752941c7b948584fabb4fab1	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] d8660dc5aadc42ab92b08719916e914e	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 38e58d7da69e41b8932d7c6fef6ac555	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] af262e20f958413998f9610acacf6784	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 858d2b379d4746bbad3960933c8353ab	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] dc4d24d72aa043dbb81077956ea6cf47	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 08938b257010408484cecc71aa36ea71	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 4db15c9502cb486298bc7c813607c335	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 057b3e6a6a5b4da59507e4b8214ca7ac	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 762d1da282cc4f8eaa40a892ac76fe59	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] a5a3ad00916d4c2ba75928bccc986440	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] a12bbd714634452e82ce1ca3c4b0073e	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] ec2c2faefa494f7898ddad5056fb21c6	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 3f063c3a5ed24e42a6755d2246aea2f2	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] d59915471b0f4c2bab9df929c67952aa	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 649e5e130dc34f8aa2ef88eb35899d42	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 05c9a2327dab4cba9e75530c936c9646	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 8ac0749330c94f5b885a8ca6feb09d0d	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 7ec26aef45f840078e2210cc3f45c058	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] b09d7bc2778f44369f11f949b4f69aeb	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] cf12e18c1e4c4aca81701bbe11af8e24	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] a3bd0549bb764a6f9fa50b1d8a6a1529	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 715d9de439574d1bbfd57537b51395e4	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 32fec6844ca34996aa5c03e34a5f7fb2	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] abb976dfa9af43f1888663afe3e347ab	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 34e9ddc8755741118b579b3fd5cab1d5	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 09dcd8247dc5425ebfe5a34bb2d71f20	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] fa404584f6994017b5ec26658bd4ba89	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 2605601a30a14e4fa963dd71b39699cc	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] e8c4639580ad40b2a52a73fdec66eeea	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 9e5a6285635641b2a6da37759858f2bc	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 7e2707515c404f5c951b9cab80c8e2b9	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 333295621ec8465c8230e452fffb568c	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 355907c64738471686bdeba41bd482f8	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] 66b4c223dbb64efda04856e3ace2e2c0	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:45] received on [zero] 2027-01-02T10:36:45
-[38;5;6m INFO[0m [10:36:45] Offset 12 commited
-[38;5;6m INFO[0m [10:36:46] server shutting down
+[38;5;6m INFO[0m [13:10:30] 87fa613fa3384472bc092747afb45255	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 5380725d7c88431fbdb07dbcaaf074d6	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] e06ce3fd12a14c109269d86ca2d3e4a6	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 21e2093da0e5449b8f434be63de32e61	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] e1673faf16e8468da213a2e64ff895dd	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 8bb5275b9d9849f4844e05f8ddb605ab	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 1bb11bd68e72420e9058f20da7098260	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 926da741d139431f808a433b125a2081	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] f9d7ee6df2794202b0e1dd7cbd68dbb7	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 9a1b0315ddc04cb18f85e8995bdaea0a	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] d1307c159aad4ad88b5f761ff06be902	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] fae29f77c71245f8818821f3481cc080	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 2eb9546bbb9d47bc890a890bc8c68759	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 8471a20323d140b1830bb5c038d7e2e3	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 3903aaa3af624552b80e014f1dc002d0	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 3957dd5428924825b2915a9507d37538	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 0e23b601c91e42c395a7635b9ed017f2	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] e35418c6922145d78f962594656dc2b8	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 457e7b5a147549b880f70411e38b2865	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 5ce15076be554d6b8fd80cfa0fda2872	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] b9055d62061f45e6b2a5b743652c9b8c	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 86b84b4ea602432c807921393c2028c7	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] f1198699ac864d4fb58461de30647991	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 76ee5aa932cf40fe8eae0473af407380	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] a10d1331fdf045b8a159245d426648dc	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 22f3f712f01d4d05ad0ec597d3049e36	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 6ad860926aad4533a791b00988dd927c	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] f672853fdf0240258c1abcc184be339a	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] fbeab0654bab4b56ae5bb51e89d0c18d	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 952bb3ee027b40188ef94ab17ac4f654	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] fea08011ba794357881c0a04264f844b	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 563a56c738164fb291263bfac539b48e	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 2b0682348b574a098bd3df5ab8163820	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 9a5288a72860495886b2faf69a8ec44c	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 04170552972344cea8221073522941c1	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 60b36f78455a4f8f8c0538b0528546c2	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 2b0c57d274134e15ad74ae10ff3214e2	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 7a51f77f449248c6bf6ddccb40afdd86	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 6d8ed1acccc8438bae9f3545e041165b	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 92a2bde2bd46452a89b8703cbd212793	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 9224f63732984aa9b4bff461c3c56248	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 7a89815e23a6418f97e5c06faef99e0b	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 661fca0ef3bb422597a8b61f20dee98c	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] b466918e47164328a31bdc914e417d0d	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 3fa8f50e9f8a458e955d3aba5cfb8074	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 4f1430e5a2264f82b74a40e7d6be3ba5	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] 9ccc3cf8eda8496fa8df2d0ca76a7903	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:30] e229ef14ad9b460b8103dbee1249e00a	 200 0ms GET /
+[38;5;6m INFO[0m [13:10:32] server shutting down
 received shutdown signalreceived shutdown signalreceived shutdown signal

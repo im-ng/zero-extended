@@ -1,54 +1,54 @@
-[38;5;6m INFO[0m [10:39:11] Loaded config from file: ./configs/.env
-[38;5;6m INFO[0m [10:39:11] config loaded from: ./configs/.dev.env
-[38;5;8mDEBUG[0m [10:39:11] database is disabled, as dialect is not provided.
-[38;5;8mDEBUG[0m [10:39:11] redis is disabled, as redis host is not provided.
-[38;5;6m INFO[0m [10:39:12] connected to local file store
-[38;5;8mDEBUG[0m [10:39:12] sqlite is disabled, as sqlite path is not provided.
-[38;5;8mDEBUG[0m [10:39:12] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
-[38;5;8mDEBUG[0m [10:39:12] time-series is disabled, as INFLUXDB_URL is not provided.
-[38;5;8mDEBUG[0m [10:39:12] opentsdb is disabled, as OPENTSDB_URL is not provided.
-[38;5;8mDEBUG[0m [10:39:12] search is disabled, as SOLR_URL is not provided.
-[38;5;6m INFO[0m [10:39:12] connected to couchbase at '172.24.0.10:8093' (bucket 'demo') via N1QL/HTTP
-[38;5;8mDEBUG[0m [10:39:12] arangodb is disabled, as ARANGO_HOST is not provided.
-[38;5;8mDEBUG[0m [10:39:12] graph is disabled, as DGRAPH_URL is not provided.
-[38;5;8mDEBUG[0m [10:39:12] pubsub is disabled, as pubsub mode is not provided.
-[38;5;6m INFO[0m [10:39:12] container is created
-[38;5;6m INFO[0m [10:39:12] nosql-example-overriden app pid 21682
-[38;5;6m INFO[0m [10:39:12] no authentication mode found and disabled.
-[38;5;8mDEBUG[0m [10:39:12] 1790080271: migration is skipped  
-[38;5;6m INFO[0m [10:39:14] 1790080272: migration completed  
-[38;5;6m INFO[0m [10:39:14] registered static files from directory ./static
-[38;5;8mDEBUG[0m [10:39:14] metrics server is initialized
-[38;5;8mDEBUG[0m [10:39:14] metrics server started
-[38;5;6m INFO[0m [10:39:14] Starting server on port: 8080
-[38;5;6m INFO[0m [10:39:14] e80a709d977643529cf65c1ca61f22fa	 200 0ms GET /.well-known/health
-[38;5;6m INFO[0m [10:39:15] 94a13cfca774494d9e0c2ff57923547f	 200 44ms PUT /users/soak-1798886355-21769
-[38;5;6m INFO[0m [10:39:15] 594ce3bb3d574b51b1e9d83cbfd21dbb	 200 42ms GET /users/soak-1798886355-21769
-[38;5;6m INFO[0m [10:39:15] 4662d15bf95d4766bedb81b417ba14e6	 200 96ms GET /users
-[38;5;6m INFO[0m [10:39:15] 1d660b359bab45369aae336170fb4550	 200 2ms DELETE /users/soak-1798886355-21769
-[38;5;6m INFO[0m [10:39:15] cfffbc319db344ef883881b858e735e5	 404 44ms GET /users/soak-1798886355-21769
-[38;5;6m INFO[0m [10:39:15] 309a27edbfc5441ca07d5156d8ace9ec	 200 0ms GET /
-[38;5;6m INFO[0m [10:39:15] b0c09a37362a4eea82426cadd86500c7	 200 0ms GET /
-[38;5;6m INFO[0m [10:39:15] 5aed0fc496ad4c0da6d4ac39d834c52c	 200 0ms GET /
-[38;5;6m INFO[0m [10:39:15] 005e1ebe838b4b0b90e4238537967481	 200 0ms GET /
-[38;5;6m INFO[0m [10:39:15] 4b136dd5ae694148947cc6f485ae6b76	 200 0ms GET /
-[38;5;6m INFO[0m [10:39:15] abea879327b0429a95cbb69f7a292992	 200 0ms GET /
-[38;5;6m INFO[0m [10:39:15] 0e8980ead0404c56be785e403f258df9	 200 0ms GET /
-[38;5;6m INFO[0m [10:39:15] 082c0bf46dad406e97aca95ad67c5306	 200 0ms GET /
-[38;5;6m INFO[0m [10:39:15] 26eb4f70d38a4334af073fafafc2f43f	 200 0ms GET /
-[38;5;6m INFO[0m [10:39:15] 723f89a26b9b4d319d2b74ba8e878724	 200 0ms GET /
-[38;5;6m INFO[0m [10:39:15] e8b6ef79f43a4f49a7a67a1ed0d9fd1d	 200 0ms GET /
-[38;5;6m INFO[0m [10:39:15] 8975ddb10f1445b08152b312854b6371	 200 0ms GET /
-[38;5;6m INFO[0m [10:39:15] b018b53f52c24b2ea706f54977d93cae	 200 0ms GET /
-[38;5;6m INFO[0m [10:39:15] d0566428ecd34c259f84a5e3712c6406	 200 0ms GET /
-[38;5;6m INFO[0m [10:39:15] e9d8c17266464e78b7f96e0ec3f88268	 200 0ms GET /
-[38;5;6m INFO[0m [10:39:15] 25a3527b558442c1b6d7f3997d1f7812	 200 0ms GET /
-[38;5;6m INFO[0m [10:39:15] dae8adc42127423697ac1b47e3956b12	 200 0ms GET /
-[38;5;6m INFO[0m [10:39:15] 2bb4b4a730cd457dae9c6c1127aad94d	 200 0ms GET /
-[38;5;6m INFO[0m [10:39:15] 5caf3532f8dd4834837a65987837a919	 200 0ms GET /
-[38;5;6m INFO[0m [10:39:15] f1287bad7c054b5291ea055e86947db4	 200 0ms GET /
-[38;5;6m INFO[0m [10:39:15] a1fa39b821e943d3aa5120e1b9eb3766	 200 0ms GET /
-... [161406 lines of load/request noise omitted] ...
+[38;5;6m INFO[0m [13:12:55] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [13:12:55] config loaded from: ./configs/.dev.env
+[38;5;8mDEBUG[0m [13:12:55] database is disabled, as dialect is not provided.
+[38;5;8mDEBUG[0m [13:12:55] redis is disabled, as redis host is not provided.
+[38;5;6m INFO[0m [13:12:55] connected to local file store
+[38;5;8mDEBUG[0m [13:12:55] sqlite is disabled, as sqlite path is not provided.
+[38;5;8mDEBUG[0m [13:12:55] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [13:12:55] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [13:12:55] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [13:12:55] search is disabled, as SOLR_URL is not provided.
+[38;5;6m INFO[0m [13:12:55] connected to couchbase at '172.24.0.14:8093' (bucket 'demo') via N1QL/HTTP
+[38;5;8mDEBUG[0m [13:12:55] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [13:12:55] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [13:12:55] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [13:12:55] container is created
+[38;5;6m INFO[0m [13:12:55] nosql-example-overriden app pid 21288
+[38;5;6m INFO[0m [13:12:55] no authentication mode found and disabled.
+[38;5;8mDEBUG[0m [13:12:55] 1790080271: migration is skipped  
+[38;5;6m INFO[0m [13:12:57] 1790080272: migration completed  
+[38;5;6m INFO[0m [13:12:57] registered static files from directory ./static
+[38;5;8mDEBUG[0m [13:12:57] metrics server is initialized
+[38;5;8mDEBUG[0m [13:12:57] metrics server started
+[38;5;6m INFO[0m [13:12:57] Starting server on port: 8080
+[38;5;6m INFO[0m [13:12:58] a765e82b6d3f4682b625f07311bd7ed2	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [13:12:58] 6f28d51145d44dbe95a652dff6dadca1	 200 43ms PUT /users/soak-1798895578-21375
+[38;5;6m INFO[0m [13:12:58] a0fcabcd953840ba8d14aa3f69692676	 200 46ms GET /users/soak-1798895578-21375
+[38;5;6m INFO[0m [13:12:58] 0dc7ffdb315b4153bdc984c88aca7934	 200 138ms GET /users
+[38;5;6m INFO[0m [13:12:58] 5d79a60ab03742ac82748ba0e223861b	 200 2ms DELETE /users/soak-1798895578-21375
+[38;5;6m INFO[0m [13:12:58] 2b153ad354ae40078cc5525d1728a257	 404 42ms GET /users/soak-1798895578-21375
+[38;5;6m INFO[0m [13:12:58] 7e09466b491c4f26805868b8b5f5f30e	 200 0ms GET /
+[38;5;6m INFO[0m [13:12:58] 4b7397a546384ba8bc391941734571f7	 200 0ms GET /
+[38;5;6m INFO[0m [13:12:58] 69b881a2449e404698fb28438b70ae8d	 200 0ms GET /
+[38;5;6m INFO[0m [13:12:58] e5750103ddcc48dd9e201b78160dc4c7	 200 0ms GET /
+[38;5;6m INFO[0m [13:12:58] a0142628264a43a4b6a7acc85451758f	 200 0ms GET /
+[38;5;6m INFO[0m [13:12:58] bef7f6b94cf946d287fce59c8f1d96e5	 200 0ms GET /
+[38;5;6m INFO[0m [13:12:58] 855dc8cae7634546b8803d88406b47e6	 200 0ms GET /
+[38;5;6m INFO[0m [13:12:58] 401c8b37bbd74bf6b3e06a919494db99	 200 0ms GET /
+[38;5;6m INFO[0m [13:12:58] 66c8e96acf3145e69e3c2b5e13c40bed	 200 0ms GET /
+[38;5;6m INFO[0m [13:12:58] 10e3c5fab1c9488993245a5632bdb68f	 200 0ms GET /
+[38;5;6m INFO[0m [13:12:58] 4e347b2a095949d6848f5047177d7cb7	 200 0ms GET /
+[38;5;6m INFO[0m [13:12:58] 5e33872fb8074800b4bd6d499bd62472	 200 0ms GET /
+[38;5;6m INFO[0m [13:12:58] ec9ea583c49d4f0d909f96d871ece435	 200 0ms GET /
+[38;5;6m INFO[0m [13:12:58] 2e346804f1de478da3fbd1310d76e131	 200 0ms GET /
+[38;5;6m INFO[0m [13:12:58] 51976232c7a24ec9882f93f11308ba37	 200 0ms GET /
+[38;5;6m INFO[0m [13:12:58] 422829cf45f3431d88b16003a65f6cb3	 200 0ms GET /
+[38;5;6m INFO[0m [13:12:58] 58b4ae710d0c421f9e65c581d32bf36d	 200 0ms GET /
+[38;5;6m INFO[0m [13:12:58] de754091fbae429ea6c223e44b23939c	 200 0ms GET /
+[38;5;6m INFO[0m [13:12:58] 22f0fa9f5c494df096e339265c5ee3dc	 200 0ms GET /
+[38;5;6m INFO[0m [13:12:58] cd8ff48c73fb450b9b89d438e126f9f9	 200 0ms GET /
+[38;5;6m INFO[0m [13:12:58] 5f3ee66b1541465086a3e8471ce43ffa	 200 0ms GET /
+... [48589 lines of load/request noise omitted] ...
 ...
 /opt/zig-x86_64-linux-0.17.0/lib/std/array_hash_map.zig:319:44: 0x167259b in getOrPutContextAdapted__func_2538 (std.zig)
             self.ensureTotalCapacityContext(gpa, self.entries.len + 1, ctx) catch |err| {
@@ -60,7 +60,7 @@
             return self.getOrPutContext(gpa, key, undefined);
                                        ^
 (additional stack frames may have been skipped...)
-memory address 0x7fb398f81400 leaked: 
+memory address 0x7f8a1d581400 leaked: 
 /opt/zig-x86_64-linux-0.17.0/lib/std/multi_array_list.zig:545:51: 0x1679758 in setCapacity (std.zig)
             const new_bytes = try gpa.alignedAlloc(u8, sizes.big_align, capacityInBytes(new_capacity));
                                                   ^
@@ -80,7 +80,7 @@ memory address 0x7fb398f81400 leaked:
             return self.getOrPutContext(gpa, key, undefined);
                                        ^
 (additional stack frames may have been skipped...)
-memory address 0x7fb398f81800 leaked: 
+memory address 0x7f8a1d581800 leaked: 
 /opt/zig-x86_64-linux-0.17.0/lib/std/multi_array_list.zig:545:51: 0x1679758 in setCapacity (std.zig)
             const new_bytes = try gpa.alignedAlloc(u8, sizes.big_align, capacityInBytes(new_capacity));
                                                   ^

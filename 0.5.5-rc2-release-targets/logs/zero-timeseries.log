@@ -1,102 +1,102 @@
-[38;5;6m INFO[0m [10:19:00] Loaded config from file: ./configs/.env
-[38;5;6m INFO[0m [10:19:00] config loaded from: ./configs/.dev.env
-[38;5;8mDEBUG[0m [10:19:00] database is disabled, as dialect is not provided.
-[38;5;8mDEBUG[0m [10:19:00] redis is disabled, as redis host is not provided.
-[38;5;6m INFO[0m [10:19:00] connected to local file store
-[38;5;8mDEBUG[0m [10:19:00] sqlite is disabled, as sqlite path is not provided.
-[38;5;8mDEBUG[0m [10:19:00] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
-[38;5;6m INFO[0m [10:19:00] connected to influxdb at 'http://influxdb:8181' (db 'demo')
-[38;5;8mDEBUG[0m [10:19:00] opentsdb is disabled, as OPENTSDB_URL is not provided.
-[38;5;8mDEBUG[0m [10:19:00] search is disabled, as SOLR_URL is not provided.
-[38;5;8mDEBUG[0m [10:19:00] nosql is disabled, as CONTACT_POINTS are not provided.
-[38;5;8mDEBUG[0m [10:19:00] arangodb is disabled, as ARANGO_HOST is not provided.
-[38;5;8mDEBUG[0m [10:19:00] graph is disabled, as DGRAPH_URL is not provided.
-[38;5;8mDEBUG[0m [10:19:00] pubsub is disabled, as pubsub mode is not provided.
-[38;5;6m INFO[0m [10:19:00] container is created
-[38;5;6m INFO[0m [10:19:00] timeseries-example-overriden app pid 1162
-[38;5;6m INFO[0m [10:19:00] no authentication mode found and disabled.
-[38;5;6m INFO[0m [10:19:00] registered static files from directory ./static
-[38;5;8mDEBUG[0m [10:19:00] metrics server is initialized
-[38;5;8mDEBUG[0m [10:19:00] metrics server started
-[38;5;6m INFO[0m [10:19:00] Starting server on port: 8080
-[38;5;6m INFO[0m [10:19:01] 18006df76fc94003a4e07cacb6491903	 200 0ms GET /.well-known/health
-[38;5;6m INFO[0m [10:19:02] c7a906194d9d446eadc49a72a754ac91	 200 250ms POST /write
-[38;5;6m INFO[0m [10:19:02] 891a9186c6ca4929bc211031dd5693ff	 200 13ms POST /query
-[38;5;6m INFO[0m [10:19:02] 1ea0f1a90fee41c6aeb3d5ecb5d8c1d2	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] 63a3908e36c146e8bf07e090004e9343	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] e15caaa2595243ca82629badca82e2e3	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] c69bcb9a6ec34cdeb07822b422a31470	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] 6e983aabe4274a4f9314f2a11d576fd8	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] f58b1f52f78c461f8b26a3688fd04099	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] 8dd364c57cc9429ba38f0a93f7e33b85	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] f05e00a2cccb4edfb52e056b940949d9	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] 75648bb10f8b4e6690fcbfacaa69511d	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] dc4c9a181dae4e329b10969ad96706f5	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] 3340f065f0024d3f96a14b03f65afb65	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] fd9d783fcd874b4395173d591d689c10	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] 9d697ca8661d4245ad8233d52136ea82	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] b3df796817c042b4bf94dd50708a9038	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] b29dde4eb1ea4454b092f7a1d89299d5	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] 1e5ba97c3a5b46d1a99ea56cb267c7cf	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] ddd450e0f92c4aa28c4b70c58d5ddbbb	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] 3d906c7def0b44eead5dfd57d024c06d	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] 4042f0284df6437c9e7931c9af86a0ef	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] b4bfe33e78e34759a75e3ae3eddc03fb	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] 1d341a0c34494ddea3587e150ab7a33d	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] b77edd63354d420096d861ff1156f547	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] 7463c342ccd043f998ff87a47bbf55fa	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] d4e997b8215c469680d2b2a871797de6	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] 49dbded193e04b63aa6fd5f82bbc1a7e	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:02] 42b379940dc94a0ebea66309b8ca2caa	 200 0ms GET /
-... [194198 lines of load/request noise omitted] ...
+[38;5;6m INFO[0m [12:52:45] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [12:52:45] config loaded from: ./configs/.dev.env
+[38;5;8mDEBUG[0m [12:52:45] database is disabled, as dialect is not provided.
+[38;5;8mDEBUG[0m [12:52:45] redis is disabled, as redis host is not provided.
+[38;5;6m INFO[0m [12:52:45] connected to local file store
+[38;5;8mDEBUG[0m [12:52:45] sqlite is disabled, as sqlite path is not provided.
+[38;5;8mDEBUG[0m [12:52:45] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;6m INFO[0m [12:52:45] connected to influxdb at 'http://influxdb:8181' (db 'demo')
+[38;5;8mDEBUG[0m [12:52:45] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [12:52:45] search is disabled, as SOLR_URL is not provided.
+[38;5;8mDEBUG[0m [12:52:45] nosql is disabled, as CONTACT_POINTS are not provided.
+[38;5;8mDEBUG[0m [12:52:45] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [12:52:45] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [12:52:45] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [12:52:45] container is created
+[38;5;6m INFO[0m [12:52:45] timeseries-example-overriden app pid 1165
+[38;5;6m INFO[0m [12:52:45] no authentication mode found and disabled.
+[38;5;6m INFO[0m [12:52:45] registered static files from directory ./static
+[38;5;8mDEBUG[0m [12:52:45] metrics server is initialized
+[38;5;8mDEBUG[0m [12:52:45] metrics server started
+[38;5;6m INFO[0m [12:52:45] Starting server on port: 8080
+[38;5;6m INFO[0m [12:52:46] d2dc6fa85b64447ebb27e844217bcfb7	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [12:52:47] 8ee66d464c4d436c8f4cd6e2294c60bc	 200 163ms POST /write
+[38;5;6m INFO[0m [12:52:47] c524bb112b4c492081db3f07fcd3a230	 200 14ms POST /query
+[38;5;6m INFO[0m [12:52:47] 248f9c694ff8461ba3b5e18061c3a168	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] b7a351d299d64e05a874d204778f0a70	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] 2c533453a9754d0e98d656d86f917796	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] 4b713e4b52034374b0aa3e5dd3b0bf7c	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] ffc338ec9a4448adb8971012cf169131	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] 673fac1979454cc8851e1972bee5e5ef	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] 6a9f8638ece84efe9ef91928d7ef176a	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] 99eadbcd979546758b719ef088a4e399	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] 1d0abe41c8834f28b682546128e5d0db	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] 692ff76bec8f48faa7c920e5d29778cd	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] b757e20b16d348edb9a24393479fd15a	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] 97610e22e7ed45aabf147573b8f9d03d	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] 69ca6ad077964213b73815339a14ec35	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] be213a4f306c4208a91889dacbd892ec	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] 630bfcf27c3041cca4527e8c6f8cad4b	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] ce2b095d3b4d46adaf6862181f9e7a50	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] 1bfff939fcd74d50ac0bb332aceb0547	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] 789c470cc16a40ae8cd731fae46736c3	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] 87f0be511f9442759dce029dd5bdbfda	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] 64bc724d4ef3414bb2cf1954dc2d8116	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] dcdf05b121ae466fbc7b923bbb1a2d2d	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] a7c8189c7ade45cf802bdbfd74beccbf	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] 64ae90ebfc384242bc650ea0939437a0	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] 3a99d97253dc4f48bb0ca509bbb5c5d1	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] d8988310c9b14e2ba80acf78ddf364ef	 200 0ms GET /
+[38;5;6m INFO[0m [12:52:47] 8745bf2369fa41ab8addd020ad7beaa1	 200 0ms GET /
+... [238704 lines of load/request noise omitted] ...
 ...
-[38;5;6m INFO[0m [10:19:17] 307944eb0b374a17b76006b6e83cd4dc	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 02fdb090458647c880c14b81ca4fd2a3	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 72d822d5aed9493fbdd4eaab14993312	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 7e52b9abbb4649c898d7d06ff3299073	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 50a707022ea84cef8a70ec8ac0cb90d9	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 220c1de31e9e4b50b7566cbf42a82e76	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 48a4f495ecdc4dbaba27f03ea8d4145a	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] e6ef1cd8d8ef4e949bfb6f6099513e0a	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] e09418b7c9974653a34b18609ec66fdf	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 020e45e5fb4e4a35ae52447bce0bff00	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 4cce837d46464b6a8cae769aa6bade8f	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] c76aea694b6a45e8b5e25c4d250ab0c0	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] baa9fa770d044fbf8dfeda56ec65fafd	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 6f44b72309644a2ca7c8c4d5cb0ce2b2	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 3fbfed0918fa4555b4831b73bb1706bd	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 87abe3fcac4b43ba923b74716343c6b3	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 4f84b91f235844a0ba5b2586b78ed10b	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 861329d3e9144a6d93f4449e0c159200	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] a7de4df1bf464f4b893c1594fa449e42	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 465ecfdf996a430483a459a193b92114	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 8727130573414437859b2b6a9f8e7935	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] aeab04b846cf45fd84c6e1438e3440d5	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] c8687a86f46f406aa638d773c16c4559	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 10fb31b2004a4b689e692ae993f975c8	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] a581f284f85f460a840be305f768d000	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 13703b9eb30b44489590cdb05c42a53d	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 90744b5d55244db283734db3165a5df0	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 3db50e487707477cb786058e8541e0c1	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 264fe2a094e440a18cf59d8442a8a381	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 0513a50b517141a3886f8df3040cb9db	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] c8ba6f503e234795908718992d7182c7	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] b4f3e917681241418e542aa541f41b98	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 2853fd2945954c3bab8b065eb49cd132	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] fadb4980ecc146e494761c4b08cb006f	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] d2827e9f0ba240339623fd3b2ad0ba09	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] c4cbb8c9698246efb223c267e5d393ae	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 875b3f3f76df488cb996962b65b97f3d	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] a64b4799242f471395ba71df1d98f6d0	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] c6c58a5b8a654e0dba46ce41cdeafc77	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 7501513e2b9b4085a629f122088630d1	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 2135e1e3e6c94d0eaf2806ddb8620470	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 9890528b70234f0b8abac69c66f18c99	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] dd9b715d00da4350bf487a28c997ebe2	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 88c4cb3d38b84f56a18739650f96c453	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] c6299baf6bc0440ba57ff7a18a0c9227	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 28617c27a85e40cd98830a8eb281daa8	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] 44b9aafe7390499292fd25476e184ada	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:17] bbbf4b7808714f7798a4f35ac811fcd9	 200 0ms GET /
-[38;5;6m INFO[0m [10:19:18] server shutting down
+[38;5;6m INFO[0m [12:53:02] 2e8d459bb9384b958dcdfcbfef2fb5b3	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 59db673a6a3b401787c1eb53ff7e0bff	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] ac43c8eb391c4fcf9ec215886132ebd1	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] fe9b01d9e411460e848638d061b30c49	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] caaaa3609cc241478c1176fac3072059	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 78086b80cae84ac2b4bc6a7e599ca65b	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 088e9c52476e4e80b2eede137b44a23e	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] bec09b208c144be9b259c33acd79ce13	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] cec52634f57a4ba7b3fec37880ef206a	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 992ed3d31bf24eb1986bdbde6fb5cb12	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] aee45dcfcc8b4c6f81ce53f0ba02fbea	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 79a871f3617e4aaf93e264188ed48519	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] e6e7bdb29bd740749a11f7e44f83d3ad	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] e4830fe5e25b472f80cca19f2cd96d05	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 831f845a532345959b6a510d440d9db1	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] c7b57a1c2d1746ca8fc643af1492de25	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] dc748576ec424a56a716cf8033067709	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] c7522bc2245d4d538017179c6b271e6e	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 2728a98b536247d49c08f962d300ab73	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 46c0ec7108e542e2bb7e22044030a876	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 6321fe2dd6f84656839cbf6fd48925a4	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 2e10270310014d63926c4039b1eb9712	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 467666e2898f45519461a4a80180fd55	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 6d06dd0498c4494eb43f1f9ee38cb541	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 99f74a2930484831a1416bbc1d9bc332	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 7428ddb89a2e4714a0b6bcdd7b8f637f	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 913e42bf8c2245a3ae7400d773b78cdf	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 9b26541265ac477a96fbe9a8ce92c973	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 86a5f69b2df94fafbf4be3b43158a766	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] d766c73d1e174f1491ae948f734744bc	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] f3b424ea567441ee9996d8e32895cfb7	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] c9805e73f01d46989ba43f06ad583214	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 035628b1ed8246c08592658cf14356e8	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 94990ae97af742b7b0dbb11ebcec4ff1	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] b4d44931a077413c9ddc4639c8cb4eb0	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 339c7941929045fcaf0f68d6768fdf69	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] f4cdf4edecfe48dbb702679acdb0fd61	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 9927849a45e6448186031203856143ca	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 2f23ed5de8a94c93a29c10ad2d751655	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] c891430d196c485ba9dc41bc9962182f	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] c6558b092de245649b491cb53489b068	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 3bdc2e1fc0e6483287f3bb3decd49c8d	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] f383d4747b6f42bda86aaafc9a95d413	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] adbb76c49d6847e18b6446808bad16fe	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 1293a3ad75254f59b677c5caf592482c	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] a16e2bc38d084622b5813af8d63e53e7	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 92363e8cf0ed4a0d810198c10575c6fc	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:02] 91771ccbbdd14a32a67e48eee9c029b0	 200 0ms GET /
+[38;5;6m INFO[0m [12:53:03] server shutting down
 received shutdown signalreceived shutdown signalreceived shutdown signal

@@ -1,9 +1,9 @@
 # zero-soak report (gate)
 
-generated: 2027-01-02 10:41:24 UTC · build: 67
+generated: 2027-01-02 13:14:39 UTC · build: 68
 framework: zero @ 0.5.5-rc2-release-targets (45267f61) · https://gitea.pi/ng/zero.git
 
-**FAIL** — 35 services, 34 pass, 1 fail, 0 missing.
+**PASS** — 35 services, 35 pass, 0 fail, 0 missing.
 
 
 ## Framework probes (hot-path micro-benchmark)
@@ -14,71 +14,49 @@ framework: zero @ 0.5.5-rc2-release-targets (45267f61) · https://gitea.pi/ng/ze
 | bytes / request | 13615 |
 | alloc leak | 0 bytes OK |
 | route-match allocs | 0 |
-| route match time | 550.39 ns |
+| route match time | 551.40 ns |
 
 _Dispatch/routing internals — not application throughput._
 
 | Service | Datasource | Status | Port | Backends | Chaos | Checks | RSS growth | Links | TLS |
 |---|---|---|---|---|---|---|---|---|---|
-| zero-opentsdb | timeseries/opentsdb | FAIL | 8080 | opentsdb | no | 3/3 | 2120 KiB | <a href="logs/zero-opentsdb.log">log</a> · <a href="logs/zero-opentsdb.vmrss.txt">rss</a> | — |
-| zero-arango | nosql/arangodb | PASS | 8080 | arango | no | 8/0 | 3220 KiB | <a href="logs/zero-arango.log">log</a> · <a href="logs/zero-arango.vmrss.txt">rss</a> | — |
-| zero-auth | — | PASS | 8080 | — | no | 3/0 | 3200 KiB | <a href="logs/zero-auth.log">log</a> · <a href="logs/zero-auth.vmrss.txt">rss</a> | — |
-| zero-autocrud | sql/sqlite | PASS | 8082 | — | no | 3/0 | 5044 KiB | <a href="logs/zero-autocrud.log">log</a> · <a href="logs/zero-autocrud.vmrss.txt">rss</a> | — |
-| zero-basic-secure | sql/postgres (TLS) | PASS | 8080 | postgres | yes | 5/0 | 11480 KiB | <a href="logs/zero-basic-secure.log">log</a> · <a href="logs/zero-basic-secure.vmrss.txt">rss</a> | 🔒 |
-| zero-circuitbreaker | — | PASS | 9090 | zero-auth-oauth | yes | 6/0 | 6168 KiB | <a href="logs/zero-circuitbreaker.log">log</a> · <a href="logs/zero-circuitbreaker.vmrss.txt">rss</a> | — |
-| zero-clickhouse | sql/clickhouse | PASS | 8080 | clickhouse | no | 6/0 | 5964 KiB | <a href="logs/zero-clickhouse.log">log</a> · <a href="logs/zero-clickhouse.vmrss.txt">rss</a> | — |
-| zero-couchbase | nosql/couchbase | PASS | 8080 | couchbase | no | 8/0 | 2792 KiB | <a href="logs/zero-couchbase.log">log</a> · <a href="logs/zero-couchbase.vmrss.txt">rss</a> | — |
-| zero-dgraph | graph/dgraph | PASS | 8080 | dgraph | no | 5/0 | 2460 KiB | <a href="logs/zero-dgraph.log">log</a> · <a href="logs/zero-dgraph.vmrss.txt">rss</a> | — |
-| zero-duckdb | sql/duckdb | PASS | 8083 | — | no | 3/0 | 6284 KiB | <a href="logs/zero-duckdb.log">log</a> · <a href="logs/zero-duckdb.vmrss.txt">rss</a> | — |
-| zero-gcs | filestore/gcs (emulator, emulator) | PASS | 8080 | gcs | no | 4/0 | 5176 KiB | <a href="logs/zero-gcs.log">log</a> · <a href="logs/zero-gcs.vmrss.txt">rss</a> | — |
+| zero-arango | nosql/arangodb | PASS | 8080 | arango | no | 8/0 | 3984 KiB | <a href="logs/zero-arango.log">log</a> · <a href="logs/zero-arango.vmrss.txt">rss</a> | — |
+| zero-auth | — | PASS | 8080 | — | no | 3/0 | 1580 KiB | <a href="logs/zero-auth.log">log</a> · <a href="logs/zero-auth.vmrss.txt">rss</a> | — |
+| zero-autocrud | sql/sqlite | PASS | 8082 | — | no | 3/0 | 5040 KiB | <a href="logs/zero-autocrud.log">log</a> · <a href="logs/zero-autocrud.vmrss.txt">rss</a> | — |
+| zero-basic-secure | sql/postgres (TLS) | PASS | 8080 | postgres | yes | 5/0 | 9976 KiB | <a href="logs/zero-basic-secure.log">log</a> · <a href="logs/zero-basic-secure.vmrss.txt">rss</a> | 🔒 |
+| zero-circuitbreaker | — | PASS | 9090 | zero-auth-oauth | yes | 6/0 | 6036 KiB | <a href="logs/zero-circuitbreaker.log">log</a> · <a href="logs/zero-circuitbreaker.vmrss.txt">rss</a> | — |
+| zero-clickhouse | sql/clickhouse | PASS | 8080 | clickhouse | no | 6/0 | 3624 KiB | <a href="logs/zero-clickhouse.log">log</a> · <a href="logs/zero-clickhouse.vmrss.txt">rss</a> | — |
+| zero-couchbase | nosql/couchbase | PASS | 8080 | couchbase | no | 8/0 | 4128 KiB | <a href="logs/zero-couchbase.log">log</a> · <a href="logs/zero-couchbase.vmrss.txt">rss</a> | — |
+| zero-dgraph | graph/dgraph | PASS | 8080 | dgraph | no | 5/0 | 1100 KiB | <a href="logs/zero-dgraph.log">log</a> · <a href="logs/zero-dgraph.vmrss.txt">rss</a> | — |
+| zero-duckdb | sql/duckdb | PASS | 8083 | — | no | 3/0 | 10812 KiB | <a href="logs/zero-duckdb.log">log</a> · <a href="logs/zero-duckdb.vmrss.txt">rss</a> | — |
+| zero-gcs | filestore/gcs (emulator, emulator) | PASS | 8080 | gcs | no | 4/0 | 5072 KiB | <a href="logs/zero-gcs.log">log</a> · <a href="logs/zero-gcs.vmrss.txt">rss</a> | — |
 | zero-graphql | sql/postgres | PASS | 8080 | postgres | yes | 6/0 | 2204 KiB | <a href="logs/zero-graphql.log">log</a> · <a href="logs/zero-graphql.vmrss.txt">rss</a> | — |
 | zero-hello-sqlite | sql/sqlite | PASS | 8084 | — | no | 3/0 | 6564 KiB | <a href="logs/zero-hello-sqlite.log">log</a> · <a href="logs/zero-hello-sqlite.vmrss.txt">rss</a> | — |
 | zero-kv | kv/memory | PASS | 8080 | — | no | 7/0 | 2300 KiB | <a href="logs/zero-kv.log">log</a> · <a href="logs/zero-kv.vmrss.txt">rss</a> | — |
-| zero-kv-nats | kv/nats | PASS | 8080 | nats | no | 7/0 | 3564 KiB | <a href="logs/zero-kv-nats.log">log</a> · <a href="logs/zero-kv-nats.vmrss.txt">rss</a> | — |
+| zero-kv-nats | kv/nats | PASS | 8080 | nats | no | 7/0 | 3368 KiB | <a href="logs/zero-kv-nats.log">log</a> · <a href="logs/zero-kv-nats.vmrss.txt">rss</a> | — |
 | zero-kv-redis | kv/redis | PASS | 8080 | redis | no | 7/0 | 2672 KiB | <a href="logs/zero-kv-redis.log">log</a> · <a href="logs/zero-kv-redis.vmrss.txt">rss</a> | — |
-| zero-kv-sqlite | kv/sqlite | PASS | 8080 | — | no | 7/0 | 3728 KiB | <a href="logs/zero-kv-sqlite.log">log</a> · <a href="logs/zero-kv-sqlite.vmrss.txt">rss</a> | — |
-| zero-meili | search/meilisearch | PASS | 8080 | meili | no | 7/0 | 7080 KiB | <a href="logs/zero-meili.log">log</a> · <a href="logs/zero-meili.vmrss.txt">rss</a> | — |
+| zero-kv-sqlite | kv/sqlite | PASS | 8080 | — | no | 7/0 | 3332 KiB | <a href="logs/zero-kv-sqlite.log">log</a> · <a href="logs/zero-kv-sqlite.vmrss.txt">rss</a> | — |
+| zero-meili | search/meilisearch | PASS | 8080 | meili | no | 7/0 | 6796 KiB | <a href="logs/zero-meili.log">log</a> · <a href="logs/zero-meili.vmrss.txt">rss</a> | — |
 | zero-mongodb-secure | nosql/mongodb (TLS) | PASS | 8080 | mongodb | no | 9/0 | 3180 KiB | <a href="logs/zero-mongodb-secure.log">log</a> · <a href="logs/zero-mongodb-secure.vmrss.txt">rss</a> | 🔒 |
-| zero-nosql-secure | nosql/cassandra (TLS) | PASS | 8080 | cassandra | no | 6/0 | 2908 KiB | <a href="logs/zero-nosql-secure.log">log</a> · <a href="logs/zero-nosql-secure.vmrss.txt">rss</a> | 🔒 |
-| zero-pubsub-gcp-subscriber | pubsub/gcp_pubsub (emulator, emulator) | PASS | 8080 | gcp | no | 6/0 | 2320 KiB | <a href="logs/zero-pubsub-gcp-subscriber.log">log</a> · <a href="logs/zero-pubsub-gcp-subscriber.vmrss.txt">rss</a> | — |
-| zero-pubsub-kafka-subscriber | pubsub/kafka | PASS | 8080 | kafka | no | 6/0 | 4644 KiB | <a href="logs/zero-pubsub-kafka-subscriber.log">log</a> · <a href="logs/zero-pubsub-kafka-subscriber.vmrss.txt">rss</a> | — |
-| zero-pubsub-mqtt-subscriber | pubsub/mqtt | PASS | 8080 | mosquitto | no | 6/0 | 2248 KiB | <a href="logs/zero-pubsub-mqtt-subscriber.log">log</a> · <a href="logs/zero-pubsub-mqtt-subscriber.vmrss.txt">rss</a> | — |
-| zero-pubsub-sqs-subscriber | pubsub/sqs (emulator, emulator) | PASS | 8080 | sqs | no | 6/0 | 4664 KiB | <a href="logs/zero-pubsub-sqs-subscriber.log">log</a> · <a href="logs/zero-pubsub-sqs-subscriber.vmrss.txt">rss</a> | — |
+| zero-nosql-secure | nosql/cassandra (TLS) | PASS | 8080 | cassandra | no | 6/0 | 2944 KiB | <a href="logs/zero-nosql-secure.log">log</a> · <a href="logs/zero-nosql-secure.vmrss.txt">rss</a> | 🔒 |
+| zero-opentsdb | timeseries/opentsdb | PASS | 8080 | opentsdb | no | 5/0 | 2456 KiB | <a href="logs/zero-opentsdb.log">log</a> · <a href="logs/zero-opentsdb.vmrss.txt">rss</a> | — |
+| zero-pubsub-gcp-subscriber | pubsub/gcp_pubsub (emulator, emulator) | PASS | 8080 | gcp | no | 6/0 | 4704 KiB | <a href="logs/zero-pubsub-gcp-subscriber.log">log</a> · <a href="logs/zero-pubsub-gcp-subscriber.vmrss.txt">rss</a> | — |
+| zero-pubsub-kafka-subscriber | pubsub/kafka | PASS | 8080 | kafka | no | 6/0 | 4628 KiB | <a href="logs/zero-pubsub-kafka-subscriber.log">log</a> · <a href="logs/zero-pubsub-kafka-subscriber.vmrss.txt">rss</a> | — |
+| zero-pubsub-mqtt-subscriber | pubsub/mqtt | PASS | 8080 | mosquitto | no | 6/0 | 4632 KiB | <a href="logs/zero-pubsub-mqtt-subscriber.log">log</a> · <a href="logs/zero-pubsub-mqtt-subscriber.vmrss.txt">rss</a> | — |
+| zero-pubsub-sqs-subscriber | pubsub/sqs (emulator, emulator) | PASS | 8080 | sqs | no | 6/0 | 4676 KiB | <a href="logs/zero-pubsub-sqs-subscriber.log">log</a> · <a href="logs/zero-pubsub-sqs-subscriber.vmrss.txt">rss</a> | — |
 | zero-pubsub-subscriber | pubsub/nats | PASS | 8080 | nats | no | 6/0 | 4624 KiB | <a href="logs/zero-pubsub-subscriber.log">log</a> · <a href="logs/zero-pubsub-subscriber.vmrss.txt">rss</a> | — |
-| zero-ratelimit | — | PASS | 8080 | postgres | yes | 6/0 | 2656 KiB | <a href="logs/zero-ratelimit.log">log</a> · <a href="logs/zero-ratelimit.vmrss.txt">rss</a> | — |
-| zero-redis | kv/redis | PASS | 8080 | redis | yes | 5/0 | 3008 KiB | <a href="logs/zero-redis.log">log</a> · <a href="logs/zero-redis.vmrss.txt">rss</a> | — |
-| zero-s3 | filestore/s3 | PASS | 8080 | rustfs | yes | 6/0 | 3592 KiB | <a href="logs/zero-s3.log">log</a> · <a href="logs/zero-s3.vmrss.txt">rss</a> | — |
-| zero-search | search/solr | PASS | 8080 | solr | no | 6/0 | 5860 KiB | <a href="logs/zero-search.log">log</a> · <a href="logs/zero-search.vmrss.txt">rss</a> | — |
-| zero-sql-secure | sql/mysql | PASS | 8080 | mysql | yes | 11/0 | 3920 KiB | <a href="logs/zero-sql-secure.log">log</a> · <a href="logs/zero-sql-secure.vmrss.txt">rss</a> | — |
-| zero-sqlite | sql/sqlite | PASS | 8081 | — | no | 3/0 | 4988 KiB | <a href="logs/zero-sqlite.log">log</a> · <a href="logs/zero-sqlite.vmrss.txt">rss</a> | — |
-| zero-timeseries | timeseries/influxdb | PASS | 8080 | influx | no | 5/0 | 2456 KiB | <a href="logs/zero-timeseries.log">log</a> · <a href="logs/zero-timeseries.vmrss.txt">rss</a> | — |
-| zero-vault-pg | sql/postgres | PASS | 8080 | postgres, vault | no | 5/0 | 3380 KiB | <a href="logs/zero-vault-pg.log">log</a> · <a href="logs/zero-vault-pg.vmrss.txt">rss</a> | — |
+| zero-ratelimit | — | PASS | 8080 | postgres | yes | 6/0 | 2660 KiB | <a href="logs/zero-ratelimit.log">log</a> · <a href="logs/zero-ratelimit.vmrss.txt">rss</a> | — |
+| zero-redis | kv/redis | PASS | 8080 | redis | yes | 5/0 | 1644 KiB | <a href="logs/zero-redis.log">log</a> · <a href="logs/zero-redis.vmrss.txt">rss</a> | — |
+| zero-s3 | filestore/s3 | PASS | 8080 | rustfs | yes | 6/0 | 3480 KiB | <a href="logs/zero-s3.log">log</a> · <a href="logs/zero-s3.vmrss.txt">rss</a> | — |
+| zero-search | search/solr | PASS | 8080 | solr | no | 6/0 | 4188 KiB | <a href="logs/zero-search.log">log</a> · <a href="logs/zero-search.vmrss.txt">rss</a> | — |
+| zero-sql-secure | sql/mysql | PASS | 8080 | mysql | yes | 11/0 | 3896 KiB | <a href="logs/zero-sql-secure.log">log</a> · <a href="logs/zero-sql-secure.vmrss.txt">rss</a> | — |
+| zero-sqlite | sql/sqlite | PASS | 8081 | — | no | 3/0 | 2596 KiB | <a href="logs/zero-sqlite.log">log</a> · <a href="logs/zero-sqlite.vmrss.txt">rss</a> | — |
+| zero-timeseries | timeseries/influxdb | PASS | 8080 | influx | no | 5/0 | 1096 KiB | <a href="logs/zero-timeseries.log">log</a> · <a href="logs/zero-timeseries.vmrss.txt">rss</a> | — |
+| zero-vault-pg | sql/postgres | PASS | 8080 | postgres, vault | no | 5/0 | 6076 KiB | <a href="logs/zero-vault-pg.log">log</a> · <a href="logs/zero-vault-pg.vmrss.txt">rss</a> | — |
 | zero-websocket | — | PASS | 8080 | — | no | 3/0 | 0 KiB | <a href="logs/zero-websocket.log">log</a> · <a href="logs/zero-websocket.vmrss.txt">rss</a> | — |
-| zero-ws-client | — | PASS | 8080 | — | no | 3/0 | 24 KiB | <a href="logs/zero-ws-client.log">log</a> · <a href="logs/zero-ws-client.vmrss.txt">rss</a> | 🔒 |
+| zero-ws-client | — | PASS | 8080 | — | no | 3/0 | 12 KiB | <a href="logs/zero-ws-client.log">log</a> · <a href="logs/zero-ws-client.vmrss.txt">rss</a> | 🔒 |
 
 ## Details
-
-### zero-opentsdb (FAIL)
-Datasource: timeseries/opentsdb
-
-**RSS**
-
-| Metric | Value |
-|---|---|
-| Baseline | 214076 KiB |
-| Overall RSS | 216196 KiB |
-| dRss (growth) | 2120 KiB |
-
-| Status | Check | Detail |
-|---|---|---|
-| FAIL | backend opentsdb not ready |  |
-| PASS | health up |  |
-| FAIL | opentsdb write point | status 500, expected [200]: {"error":"internal server error"} |
-| FAIL | opentsdb query points | status 500, expected [200]: {"error":"internal server error"} |
-| PASS | server survived load |  |
-| PASS | RSS plateau (no leak) |  |
-
-**Load applied:** loader=go-wrk, concurrency=5 (per route), duration_min=0.25, mode=gate
 
 ### zero-arango (PASS)
 Datasource: nosql/arangodb
@@ -87,9 +65,9 @@ Datasource: nosql/arangodb
 
 | Metric | Value |
 |---|---|
-| Baseline | 217484 KiB |
-| Overall RSS | 220704 KiB |
-| dRss (growth) | 3220 KiB |
+| Baseline | 215408 KiB |
+| Overall RSS | 219392 KiB |
+| dRss (growth) | 3984 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -111,9 +89,9 @@ Datasource: —
 
 | Metric | Value |
 |---|---|
-| Baseline | 212708 KiB |
-| Overall RSS | 215908 KiB |
-| dRss (growth) | 3200 KiB |
+| Baseline | 212704 KiB |
+| Overall RSS | 214284 KiB |
+| dRss (growth) | 1580 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -130,9 +108,9 @@ Datasource: sql/sqlite
 
 | Metric | Value |
 |---|---|
-| Baseline | 218588 KiB |
-| Overall RSS | 223632 KiB |
-| dRss (growth) | 5044 KiB |
+| Baseline | 218528 KiB |
+| Overall RSS | 223568 KiB |
+| dRss (growth) | 5040 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -149,9 +127,9 @@ Datasource: sql/postgres (TLS)
 
 | Metric | Value |
 |---|---|
-| Baseline | 212584 KiB |
-| Overall RSS | 224064 KiB |
-| dRss (growth) | 11480 KiB |
+| Baseline | 214160 KiB |
+| Overall RSS | 224136 KiB |
+| dRss (growth) | 9976 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -170,9 +148,9 @@ Datasource: —
 
 | Metric | Value |
 |---|---|
-| Baseline | 214212 KiB |
-| Overall RSS | 220380 KiB |
-| dRss (growth) | 6168 KiB |
+| Baseline | 214172 KiB |
+| Overall RSS | 220208 KiB |
+| dRss (growth) | 6036 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -192,9 +170,9 @@ Datasource: sql/clickhouse
 
 | Metric | Value |
 |---|---|
-| Baseline | 216184 KiB |
-| Overall RSS | 222148 KiB |
-| dRss (growth) | 5964 KiB |
+| Baseline | 216144 KiB |
+| Overall RSS | 219768 KiB |
+| dRss (growth) | 3624 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -214,9 +192,9 @@ Datasource: nosql/couchbase
 
 | Metric | Value |
 |---|---|
-| Baseline | 214984 KiB |
-| Overall RSS | 217776 KiB |
-| dRss (growth) | 2792 KiB |
+| Baseline | 214796 KiB |
+| Overall RSS | 218924 KiB |
+| dRss (growth) | 4128 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -238,9 +216,9 @@ Datasource: graph/dgraph
 
 | Metric | Value |
 |---|---|
-| Baseline | 214620 KiB |
-| Overall RSS | 217080 KiB |
-| dRss (growth) | 2460 KiB |
+| Baseline | 214528 KiB |
+| Overall RSS | 215628 KiB |
+| dRss (growth) | 1100 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -259,9 +237,9 @@ Datasource: sql/duckdb
 
 | Metric | Value |
 |---|---|
-| Baseline | 251200 KiB |
-| Overall RSS | 257484 KiB |
-| dRss (growth) | 6284 KiB |
+| Baseline | 248812 KiB |
+| Overall RSS | 259624 KiB |
+| dRss (growth) | 10812 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -278,9 +256,9 @@ Datasource: filestore/gcs (emulator, emulator)
 
 | Metric | Value |
 |---|---|
-| Baseline | 225824 KiB |
-| Overall RSS | 231000 KiB |
-| dRss (growth) | 5176 KiB |
+| Baseline | 225512 KiB |
+| Overall RSS | 230584 KiB |
+| dRss (growth) | 5072 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -298,8 +276,8 @@ Datasource: sql/postgres
 
 | Metric | Value |
 |---|---|
-| Baseline | 215708 KiB |
-| Overall RSS | 217912 KiB |
+| Baseline | 215392 KiB |
+| Overall RSS | 217596 KiB |
 | dRss (growth) | 2204 KiB |
 
 | Status | Check | Detail |
@@ -320,8 +298,8 @@ Datasource: sql/sqlite
 
 | Metric | Value |
 |---|---|
-| Baseline | 240376 KiB |
-| Overall RSS | 246940 KiB |
+| Baseline | 240488 KiB |
+| Overall RSS | 247052 KiB |
 | dRss (growth) | 6564 KiB |
 
 | Status | Check | Detail |
@@ -339,8 +317,8 @@ Datasource: kv/memory
 
 | Metric | Value |
 |---|---|
-| Baseline | 213284 KiB |
-| Overall RSS | 215584 KiB |
+| Baseline | 213164 KiB |
+| Overall RSS | 215464 KiB |
 | dRss (growth) | 2300 KiB |
 
 | Status | Check | Detail |
@@ -362,9 +340,9 @@ Datasource: kv/nats
 
 | Metric | Value |
 |---|---|
-| Baseline | 275320 KiB |
-| Overall RSS | 278884 KiB |
-| dRss (growth) | 3564 KiB |
+| Baseline | 277284 KiB |
+| Overall RSS | 280652 KiB |
+| dRss (growth) | 3368 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -385,8 +363,8 @@ Datasource: kv/redis
 
 | Metric | Value |
 |---|---|
-| Baseline | 213656 KiB |
-| Overall RSS | 216328 KiB |
+| Baseline | 213628 KiB |
+| Overall RSS | 216300 KiB |
 | dRss (growth) | 2672 KiB |
 
 | Status | Check | Detail |
@@ -408,9 +386,9 @@ Datasource: kv/sqlite
 
 | Metric | Value |
 |---|---|
-| Baseline | 219484 KiB |
-| Overall RSS | 223212 KiB |
-| dRss (growth) | 3728 KiB |
+| Baseline | 219064 KiB |
+| Overall RSS | 222396 KiB |
+| dRss (growth) | 3332 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -431,9 +409,9 @@ Datasource: search/meilisearch
 
 | Metric | Value |
 |---|---|
-| Baseline | 214680 KiB |
-| Overall RSS | 221760 KiB |
-| dRss (growth) | 7080 KiB |
+| Baseline | 214616 KiB |
+| Overall RSS | 221412 KiB |
+| dRss (growth) | 6796 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -454,8 +432,8 @@ Datasource: nosql/mongodb (TLS)
 
 | Metric | Value |
 |---|---|
-| Baseline | 219012 KiB |
-| Overall RSS | 222192 KiB |
+| Baseline | 218964 KiB |
+| Overall RSS | 222144 KiB |
 | dRss (growth) | 3180 KiB |
 
 | Status | Check | Detail |
@@ -479,9 +457,9 @@ Datasource: nosql/cassandra (TLS)
 
 | Metric | Value |
 |---|---|
-| Baseline | 218836 KiB |
-| Overall RSS | 221744 KiB |
-| dRss (growth) | 2908 KiB |
+| Baseline | 218780 KiB |
+| Overall RSS | 221724 KiB |
+| dRss (growth) | 2944 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -494,6 +472,27 @@ Datasource: nosql/cassandra (TLS)
 
 **Load applied:** loader=go-wrk, concurrency=5 (per route), duration_min=0.25, mode=gate
 
+### zero-opentsdb (PASS)
+Datasource: timeseries/opentsdb
+
+**RSS**
+
+| Metric | Value |
+|---|---|
+| Baseline | 214188 KiB |
+| Overall RSS | 216644 KiB |
+| dRss (growth) | 2456 KiB |
+
+| Status | Check | Detail |
+|---|---|---|
+| PASS | health up |  |
+| PASS | opentsdb write point | status=200 |
+| PASS | opentsdb query points | status=200 |
+| PASS | server survived load |  |
+| PASS | RSS plateau (no leak) |  |
+
+**Load applied:** loader=go-wrk, concurrency=5 (per route), duration_min=0.25, mode=gate
+
 ### zero-pubsub-gcp-subscriber (PASS)
 Datasource: pubsub/gcp_pubsub (emulator, emulator)
 
@@ -501,9 +500,9 @@ Datasource: pubsub/gcp_pubsub (emulator, emulator)
 
 | Metric | Value |
 |---|---|
-| Baseline | 206056 KiB |
-| Overall RSS | 208376 KiB |
-| dRss (growth) | 2320 KiB |
+| Baseline | 205388 KiB |
+| Overall RSS | 210092 KiB |
+| dRss (growth) | 4704 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -523,9 +522,9 @@ Datasource: pubsub/kafka
 
 | Metric | Value |
 |---|---|
-| Baseline | 211568 KiB |
+| Baseline | 211584 KiB |
 | Overall RSS | 216212 KiB |
-| dRss (growth) | 4644 KiB |
+| dRss (growth) | 4628 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -545,9 +544,9 @@ Datasource: pubsub/mqtt
 
 | Metric | Value |
 |---|---|
-| Baseline | 207192 KiB |
-| Overall RSS | 209440 KiB |
-| dRss (growth) | 2248 KiB |
+| Baseline | 205124 KiB |
+| Overall RSS | 209756 KiB |
+| dRss (growth) | 4632 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -567,9 +566,9 @@ Datasource: pubsub/sqs (emulator, emulator)
 
 | Metric | Value |
 |---|---|
-| Baseline | 206256 KiB |
-| Overall RSS | 210920 KiB |
-| dRss (growth) | 4664 KiB |
+| Baseline | 205580 KiB |
+| Overall RSS | 210256 KiB |
+| dRss (growth) | 4676 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -589,8 +588,8 @@ Datasource: pubsub/nats
 
 | Metric | Value |
 |---|---|
-| Baseline | 261472 KiB |
-| Overall RSS | 266096 KiB |
+| Baseline | 261516 KiB |
+| Overall RSS | 266140 KiB |
 | dRss (growth) | 4624 KiB |
 
 | Status | Check | Detail |
@@ -611,9 +610,9 @@ Datasource: —
 
 | Metric | Value |
 |---|---|
-| Baseline | 215884 KiB |
-| Overall RSS | 218540 KiB |
-| dRss (growth) | 2656 KiB |
+| Baseline | 215984 KiB |
+| Overall RSS | 218644 KiB |
+| dRss (growth) | 2660 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -633,9 +632,9 @@ Datasource: kv/redis
 
 | Metric | Value |
 |---|---|
-| Baseline | 212764 KiB |
-| Overall RSS | 215772 KiB |
-| dRss (growth) | 3008 KiB |
+| Baseline | 212972 KiB |
+| Overall RSS | 214616 KiB |
+| dRss (growth) | 1644 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -654,9 +653,9 @@ Datasource: filestore/s3
 
 | Metric | Value |
 |---|---|
-| Baseline | 212060 KiB |
-| Overall RSS | 215652 KiB |
-| dRss (growth) | 3592 KiB |
+| Baseline | 212520 KiB |
+| Overall RSS | 216000 KiB |
+| dRss (growth) | 3480 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -677,9 +676,9 @@ Datasource: search/solr
 
 | Metric | Value |
 |---|---|
-| Baseline | 214888 KiB |
-| Overall RSS | 220748 KiB |
-| dRss (growth) | 5860 KiB |
+| Baseline | 215028 KiB |
+| Overall RSS | 219216 KiB |
+| dRss (growth) | 4188 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -699,9 +698,9 @@ Datasource: sql/mysql
 
 | Metric | Value |
 |---|---|
-| Baseline | 215140 KiB |
-| Overall RSS | 219060 KiB |
-| dRss (growth) | 3920 KiB |
+| Baseline | 215092 KiB |
+| Overall RSS | 218988 KiB |
+| dRss (growth) | 3896 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -726,9 +725,9 @@ Datasource: sql/sqlite
 
 | Metric | Value |
 |---|---|
-| Baseline | 219152 KiB |
-| Overall RSS | 224140 KiB |
-| dRss (growth) | 4988 KiB |
+| Baseline | 219412 KiB |
+| Overall RSS | 222008 KiB |
+| dRss (growth) | 2596 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -745,9 +744,9 @@ Datasource: timeseries/influxdb
 
 | Metric | Value |
 |---|---|
-| Baseline | 214688 KiB |
-| Overall RSS | 217144 KiB |
-| dRss (growth) | 2456 KiB |
+| Baseline | 214624 KiB |
+| Overall RSS | 215720 KiB |
+| dRss (growth) | 1096 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -766,9 +765,9 @@ Datasource: sql/postgres
 
 | Metric | Value |
 |---|---|
-| Baseline | 230008 KiB |
-| Overall RSS | 233388 KiB |
-| dRss (growth) | 3380 KiB |
+| Baseline | 232056 KiB |
+| Overall RSS | 238132 KiB |
+| dRss (growth) | 6076 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -787,8 +786,8 @@ Datasource: —
 
 | Metric | Value |
 |---|---|
-| Baseline | 225872 KiB |
-| Overall RSS | 225872 KiB |
+| Baseline | 225816 KiB |
+| Overall RSS | 225816 KiB |
 | dRss (growth) | 0 KiB |
 
 | Status | Check | Detail |
@@ -806,9 +805,9 @@ Datasource: —
 
 | Metric | Value |
 |---|---|
-| Baseline | 218992 KiB |
-| Overall RSS | 219016 KiB |
-| dRss (growth) | 24 KiB |
+| Baseline | 218932 KiB |
+| Overall RSS | 218944 KiB |
+| dRss (growth) | 12 KiB |
 
 | Status | Check | Detail |
 |---|---|---|
@@ -825,7 +824,7 @@ Datasource: —
 
 | backing | allocs/req | bytes/req | latency/req ns | alloc-time/req ns | dispatch-only/req ns | leaked |
 |---|---|---|---|---|---|---|
-| fallback | 20.00 | 13615 | 60499.2 | 4235.4 | 56263.8 | 0 bytes OK |
+| fallback | 20.00 | 13615 | 60821.3 | 4217.1 | 56604.2 | 0 bytes OK |
 
 top call-sites (alloc-probe-fallback.json):
 
@@ -843,5 +842,5 @@ top call-sites (alloc-probe-fallback.json):
 - registration allocs: 9
 - registration bytes: 625680
 - bytes/route: 625.7
-- route match time: 550.39 ns/req
+- route match time: 551.40 ns/req
 - match-time allocs: 0

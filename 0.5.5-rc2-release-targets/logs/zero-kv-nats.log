@@ -1,54 +1,54 @@
-[38;5;6m INFO[0m [10:36:01] Loaded config from file: ./configs/.env
-[38;5;6m INFO[0m [10:36:01] config overriden ./configs/.dev.env file not found.
-[38;5;6m INFO[0m [10:36:01] connected to sqlite at '/drone/src/zero/examples/zero-kv/data/kv.db' (pool size 4)
-[38;5;6m INFO[0m [10:36:01] connected to redis at '172.24.0.4:6379' on database 0
-[38;5;6m INFO[0m [10:36:01] connected to local file store
-[38;5;8mDEBUG[0m [10:36:01] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
-[38;5;8mDEBUG[0m [10:36:01] time-series is disabled, as INFLUXDB_URL is not provided.
-[38;5;8mDEBUG[0m [10:36:01] opentsdb is disabled, as OPENTSDB_URL is not provided.
-[38;5;8mDEBUG[0m [10:36:01] search is disabled, as SOLR_URL is not provided.
-[38;5;8mDEBUG[0m [10:36:01] nosql is disabled, as CONTACT_POINTS are not provided.
-[38;5;8mDEBUG[0m [10:36:01] arangodb is disabled, as ARANGO_HOST is not provided.
-[38;5;8mDEBUG[0m [10:36:01] graph is disabled, as DGRAPH_URL is not provided.
-[38;5;6m INFO[0m [10:36:01] connected to NATS at 'nats://nats:4222'
-[38;5;6m INFO[0m [10:36:01] container is created
-[38;5;6m INFO[0m [10:36:01] zero-kv app pid 16106
-[38;5;6m INFO[0m [10:36:01] no authentication mode found and disabled.
-[38;5;6m INFO[0m [10:36:01] registered static files from directory ./static
-[38;5;6m INFO[0m [10:36:01] starting nats subscriptions
-[38;5;8mDEBUG[0m [10:36:01] metrics server is initialized
-[38;5;8mDEBUG[0m [10:36:01] metrics server started
-[38;5;6m INFO[0m [10:36:01] Starting server on port: 8080
-[38;5;6m INFO[0m [10:36:02] 4c4ebc2528cc4be29d002ffadef0738b	 200 0ms GET /.well-known/health
-[38;5;6m INFO[0m [10:36:02] 79eff27919744af1a38928ad4376c8d4	 200 0ms PUT /kv/natskv/soak-1798886162-16192
-[38;5;6m INFO[0m [10:36:02] 4f96eb3c34d44232b0a7234394178747	 200 0ms GET /kv/natskv/soak-1798886162-16192
-[38;5;6m INFO[0m [10:36:02] 59938bfc64fc4889b179692a6671da4b	 200 0ms DELETE /kv/natskv/soak-1798886162-16192
-[38;5;6m INFO[0m [10:36:02] 47b0c9ff2a2b484b8f115d019945e86a	 404 0ms GET /kv/natskv/soak-1798886162-16192
-[38;5;6m INFO[0m [10:36:02] 257cb278a2234e7cb92cdc5c58e84d17	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:02] 8416284dfa4a4a069459a07239b283c0	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:02] 319eff19adb544a7aeaa853fe6085ce4	 404 1ms GET /kv/natskv/soak
-[38;5;6m INFO[0m [10:36:02] 7698127687544080955983b91a0b40bf	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:02] 94e1b1993bfe489da0b61e113376a139	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:02] 3252efedd00249f99cd63851453f20ac	 404 2ms GET /kv/natskv/soak
-[38;5;6m INFO[0m [10:36:02] 1d651014173146bc8b90db00fb692fb2	 404 3ms GET /kv/natskv/soak
-[38;5;6m INFO[0m [10:36:02] d8e5c990b2fe4d6ba3a7a0df5cc065ef	 404 3ms GET /kv/natskv/soak
-[38;5;6m INFO[0m [10:36:02] 22eacb5dbdf84b1dab9a833562212e33	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:02] 809b37581a854e418cced2936311484b	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:02] e787f685135f4d2db08086a628de4ae8	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:02] d289c4d419354c6697394749800bcec1	 404 2ms GET /kv/natskv/soak
-[38;5;6m INFO[0m [10:36:02] 3a1184cce5ed42e68d8014c067a21ea9	 404 2ms GET /kv/natskv/soak
-[38;5;6m INFO[0m [10:36:02] 7f344b21838a4d2aa7df0082adfb0680	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:02] c3e0f8bd62eb4a118504e195c1db9587	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:02] b0c2f7b84b954fa4b62ec47837bcf7d4	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:02] 83e96d3deed1449fa3fbe8b569d4d91b	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:02] 6be6caada7c042f2b478af0c27c91d57	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:02] c63d1d91d62a4cf790c3e037029190b2	 404 1ms GET /kv/natskv/soak
-[38;5;6m INFO[0m [10:36:02] 2f12be6fa4c743c6b8c2c6a5db5c54ea	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:02] 9a8d9c19f06647a7977a34166e345d41	 404 2ms GET /kv/natskv/soak
-[38;5;6m INFO[0m [10:36:02] 3b453aa5cfc64f7392878fb7b1a3b4af	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:02] cc35ae82e294459ca5f2d7d5440b8447	 200 0ms GET /
-[38;5;6m INFO[0m [10:36:02] a2c5b5c8f13946359dcf56e0fe2f6091	 404 1ms GET /kv/natskv/soak
-... [190868 lines of load/request noise omitted] ...
+[38;5;6m INFO[0m [13:09:47] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [13:09:47] config overriden ./configs/.dev.env file not found.
+[38;5;8mDEBUG[0m [13:09:47] database is disabled, as dialect is not provided.
+[38;5;8mDEBUG[0m [13:09:47] redis is disabled, as redis host is not provided.
+[38;5;6m INFO[0m [13:09:47] connected to local file store
+[38;5;6m INFO[0m [13:09:47] connected to sqlite at '/drone/src/zero/examples/zero-kv/data/kv.db' (pool size 4)
+[38;5;8mDEBUG[0m [13:09:47] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [13:09:47] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [13:09:47] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [13:09:47] search is disabled, as SOLR_URL is not provided.
+[38;5;8mDEBUG[0m [13:09:47] nosql is disabled, as CONTACT_POINTS are not provided.
+[38;5;8mDEBUG[0m [13:09:47] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [13:09:47] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;6m INFO[0m [13:09:47] connected to NATS at 'nats://nats:4222'
+[38;5;6m INFO[0m [13:09:47] container is created
+[38;5;6m INFO[0m [13:09:47] zero-kv app pid 15635
+[38;5;6m INFO[0m [13:09:47] no authentication mode found and disabled.
+[38;5;6m INFO[0m [13:09:47] registered static files from directory ./static
+[38;5;6m INFO[0m [13:09:47] starting nats subscriptions
+[38;5;8mDEBUG[0m [13:09:47] metrics server is initialized
+[38;5;8mDEBUG[0m [13:09:47] metrics server started
+[38;5;6m INFO[0m [13:09:47] Starting server on port: 8080
+[38;5;6m INFO[0m [13:09:48] cc7d142f79694b2e812658a8241c1389	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [13:09:48] 807aeb79c82c42b1854d371f7be4a783	 200 0ms PUT /kv/natskv/soak-1798895388-15720
+[38;5;6m INFO[0m [13:09:48] 8ade41c13f2c4a22b66af67e60b5df8e	 200 0ms GET /kv/natskv/soak-1798895388-15720
+[38;5;6m INFO[0m [13:09:48] 924e794a3cc842f4a89029c7ea5da75f	 200 0ms DELETE /kv/natskv/soak-1798895388-15720
+[38;5;6m INFO[0m [13:09:48] f651fc9e08e844488766d196a85e17c0	 404 0ms GET /kv/natskv/soak-1798895388-15720
+[38;5;6m INFO[0m [13:09:48] 2250efa24626476a811f269ac46ef885	 200 0ms GET /
+[38;5;6m INFO[0m [13:09:48] c7ea17f1c70243d9b3f5503e12692059	 200 0ms GET /
+[38;5;6m INFO[0m [13:09:48] a1726ddd2ca44fe5ac36d14b4cf3fca3	 200 0ms GET /
+[38;5;6m INFO[0m [13:09:48] 24f8fed3308342e3b35aef876b70391e	 200 0ms GET /
+[38;5;6m INFO[0m [13:09:48] cda55320d6944ccbb27b09f2e2b9b0b9	 200 0ms GET /
+[38;5;6m INFO[0m [13:09:48] e64bbbb7a6f54ec6b3e7c6c944c3d683	 200 0ms GET /
+[38;5;6m INFO[0m [13:09:48] a28a86480647457dbe596cbe9e12073e	 200 0ms GET /
+[38;5;6m INFO[0m [13:09:48] a6f7acd4ad154c57a132aab0d1582fc4	 200 0ms GET /
+[38;5;6m INFO[0m [13:09:48] c926fda3963f4c918d4952743a9540d2	 200 0ms GET /
+[38;5;6m INFO[0m [13:09:48] f410b9b066524e24811e7f104cf149f3	 200 0ms GET /
+[38;5;6m INFO[0m [13:09:48] 744741d66b8a4e95b4093af9ef50331e	 200 0ms GET /
+[38;5;6m INFO[0m [13:09:48] a4488fb9b85e42d48cfdf089f39d27ce	 200 0ms GET /
+[38;5;6m INFO[0m [13:09:48] 4c5dca81d6b24d5d915858717046d1f8	 200 0ms GET /
+[38;5;6m INFO[0m [13:09:48] 6fcefb232c8b4ca184ca05521b8d6ad3	 200 0ms GET /
+[38;5;6m INFO[0m [13:09:48] 39cf374ac638424e942d44bf9b9b2782	 200 0ms GET /
+[38;5;6m INFO[0m [13:09:48] 9d13e65e775a4f32ab664974cb82f9ed	 200 0ms GET /
+[38;5;6m INFO[0m [13:09:48] 33338980914d43aeb7484391aee5c7bd	 200 0ms GET /
+[38;5;6m INFO[0m [13:09:48] 940279b49c524072a1753622e8233b53	 200 0ms GET /
+[38;5;6m INFO[0m [13:09:48] 30ccc7bce60040c9b413d48e48d1dbe3	 200 0ms GET /
+[38;5;6m INFO[0m [13:09:48] 51948d5f317a4b45affd5a1e37ad62eb	 200 0ms GET /
+[38;5;6m INFO[0m [13:09:48] 974e5efb1ce34fdea9621ac5d40486b9	 200 0ms GET /
+[38;5;6m INFO[0m [13:09:48] 6ec1731f517d4a7da81896b603573450	 200 0ms GET /
+[38;5;6m INFO[0m [13:09:48] 505adde61c6b468192bcfc0be71c71e6	 200 0ms GET /
+... [185338 lines of load/request noise omitted] ...
 ...
 /opt/zig-x86_64-linux-0.17.0/lib/std/array_list.zig:484:67: 0x1524a4e in ensureTotalCapacityPrecise (std.zig)
                 const new_memory = try self.allocator.alignedAlloc(T, alignment, new_capacity);
@@ -60,7 +60,7 @@
             return self.ensureTotalCapacity(try addOrOom(self.items.len, additional_count));
                                            ^
 (additional stack frames may have been skipped...)
-memory address 0x7f6305100a00 leaked: 
+memory address 0x7f8569100a00 leaked: 
 /opt/zig-x86_64-linux-0.17.0/lib/std/mem/Allocator.zig:147:26: 0x11d0192 in rawAlloc (std.zig)
     return a.vtable.alloc(a.ptr, len, alignment, ret_addr);
                          ^
@@ -80,7 +80,7 @@ memory address 0x7f6305100a00 leaked:
             return self.ensureTotalCapacity(try addOrOom(self.items.len, additional_count));
                                            ^
 (additional stack frames may have been skipped...)
-memory address 0x7f63043e1800 leaked: 
+memory address 0x7f8568421800 leaked: 
 /opt/zig-x86_64-linux-0.17.0/lib/std/mem/Allocator.zig:147:26: 0x11d0192 in rawAlloc (std.zig)
     return a.vtable.alloc(a.ptr, len, alignment, ret_addr);
                          ^
