@@ -1,40 +1,102 @@
-[38;5;6m INFO[0m [09:47:45] Loaded config from file: ./configs/.env
-[38;5;6m INFO[0m [09:47:45] config loaded from: ./configs/.dev.env
-[38;5;8mDEBUG[0m [09:47:45] database is disabled, as dialect is not provided.
-[38;5;8mDEBUG[0m [09:47:45] redis is disabled, as redis host is not provided.
-[38;5;6m INFO[0m [09:47:45] connected to local file store
-[38;5;8mDEBUG[0m [09:47:45] sqlite is disabled, as sqlite path is not provided.
-[38;5;8mDEBUG[0m [09:47:45] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
-[38;5;8mDEBUG[0m [09:47:45] time-series is disabled, as INFLUXDB_URL is not provided.
-[38;5;8mDEBUG[0m [09:47:45] opentsdb is disabled, as OPENTSDB_URL is not provided.
-[38;5;8mDEBUG[0m [09:47:45] search is disabled, as SOLR_URL is not provided.
-[38;5;6m INFO[0m [09:47:45] connected to couchbase at '172.24.0.26:8093' (bucket 'demo') via N1QL/HTTP
-[38;5;8mDEBUG[0m [09:47:45] arangodb is disabled, as ARANGO_HOST is not provided.
-[38;5;8mDEBUG[0m [09:47:45] graph is disabled, as DGRAPH_URL is not provided.
-[38;5;8mDEBUG[0m [09:47:45] pubsub is disabled, as pubsub mode is not provided.
-[38;5;6m INFO[0m [09:47:45] container is created
-[38;5;6m INFO[0m [09:47:45] nosql-example-overriden app pid 21231
-[38;5;6m INFO[0m [09:47:45] no authentication mode found and disabled.
-[38;5;160mERROR[0m [09:47:45] migration execution error
-[38;5;6m INFO[0m [09:47:45] error.CouchbaseQueryFailed
-CouchbaseQueryFailed/drone/src/zero/src/datasource/nosql/couchbase.zig:82:13: 0x1695d1c in runN1ql (zero.zig)
-            return error.CouchbaseQueryFailed;
-            ^
-/drone/src/zero/src/datasource/nosql/couchbase.zig:126:13: 0x1714d29 in put (zero.zig)
-        _ = try self.runN1ql(ctx, statement);
-            ^
-/drone/src/zero/src/datasource/nosql/nosqlInterface.zig:226:13: 0x171625c in put (zero.zig)
-            return e;
-            ^
-/drone/src/zero/src/migration/NoSQL.zig:15:5: 0x178c2b6 in checkAndCreateMigrationTable (zero.zig)
-    try n.put(ctx, "CREATE TABLE IF NOT EXISTS zero_migrations (" ++
-    ^
-/drone/src/zero/src/migration/migration.zig:89:9: 0x17b0639 in run (zero.zig)
-        try nosqlMigrator.checkAndCreateMigrationTable(ctx);
-        ^
-/drone/src/zero/src/app.zig:1153:13: 0x13ad8fc in runMigrations (zero.zig)
-            return err;
-            ^
-/drone/src/zero/examples/zero-nosql/src/main.zig:21:5: 0x13bd2a6 in main (main.zig)
-    try app.runMigrations();
-    ^
+[38;5;6m INFO[0m [10:39:11] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [10:39:11] config loaded from: ./configs/.dev.env
+[38;5;8mDEBUG[0m [10:39:11] database is disabled, as dialect is not provided.
+[38;5;8mDEBUG[0m [10:39:11] redis is disabled, as redis host is not provided.
+[38;5;6m INFO[0m [10:39:12] connected to local file store
+[38;5;8mDEBUG[0m [10:39:12] sqlite is disabled, as sqlite path is not provided.
+[38;5;8mDEBUG[0m [10:39:12] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [10:39:12] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [10:39:12] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [10:39:12] search is disabled, as SOLR_URL is not provided.
+[38;5;6m INFO[0m [10:39:12] connected to couchbase at '172.24.0.10:8093' (bucket 'demo') via N1QL/HTTP
+[38;5;8mDEBUG[0m [10:39:12] arangodb is disabled, as ARANGO_HOST is not provided.
+[38;5;8mDEBUG[0m [10:39:12] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [10:39:12] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [10:39:12] container is created
+[38;5;6m INFO[0m [10:39:12] nosql-example-overriden app pid 21682
+[38;5;6m INFO[0m [10:39:12] no authentication mode found and disabled.
+[38;5;8mDEBUG[0m [10:39:12] 1790080271: migration is skipped  
+[38;5;6m INFO[0m [10:39:14] 1790080272: migration completed  
+[38;5;6m INFO[0m [10:39:14] registered static files from directory ./static
+[38;5;8mDEBUG[0m [10:39:14] metrics server is initialized
+[38;5;8mDEBUG[0m [10:39:14] metrics server started
+[38;5;6m INFO[0m [10:39:14] Starting server on port: 8080
+[38;5;6m INFO[0m [10:39:14] e80a709d977643529cf65c1ca61f22fa	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [10:39:15] 94a13cfca774494d9e0c2ff57923547f	 200 44ms PUT /users/soak-1798886355-21769
+[38;5;6m INFO[0m [10:39:15] 594ce3bb3d574b51b1e9d83cbfd21dbb	 200 42ms GET /users/soak-1798886355-21769
+[38;5;6m INFO[0m [10:39:15] 4662d15bf95d4766bedb81b417ba14e6	 200 96ms GET /users
+[38;5;6m INFO[0m [10:39:15] 1d660b359bab45369aae336170fb4550	 200 2ms DELETE /users/soak-1798886355-21769
+[38;5;6m INFO[0m [10:39:15] cfffbc319db344ef883881b858e735e5	 404 44ms GET /users/soak-1798886355-21769
+[38;5;6m INFO[0m [10:39:15] 309a27edbfc5441ca07d5156d8ace9ec	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:15] b0c09a37362a4eea82426cadd86500c7	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:15] 5aed0fc496ad4c0da6d4ac39d834c52c	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:15] 005e1ebe838b4b0b90e4238537967481	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:15] 4b136dd5ae694148947cc6f485ae6b76	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:15] abea879327b0429a95cbb69f7a292992	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:15] 0e8980ead0404c56be785e403f258df9	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:15] 082c0bf46dad406e97aca95ad67c5306	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:15] 26eb4f70d38a4334af073fafafc2f43f	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:15] 723f89a26b9b4d319d2b74ba8e878724	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:15] e8b6ef79f43a4f49a7a67a1ed0d9fd1d	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:15] 8975ddb10f1445b08152b312854b6371	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:15] b018b53f52c24b2ea706f54977d93cae	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:15] d0566428ecd34c259f84a5e3712c6406	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:15] e9d8c17266464e78b7f96e0ec3f88268	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:15] 25a3527b558442c1b6d7f3997d1f7812	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:15] dae8adc42127423697ac1b47e3956b12	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:15] 2bb4b4a730cd457dae9c6c1127aad94d	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:15] 5caf3532f8dd4834837a65987837a919	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:15] f1287bad7c054b5291ea055e86947db4	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:15] a1fa39b821e943d3aa5120e1b9eb3766	 200 0ms GET /
+... [161406 lines of load/request noise omitted] ...
+...
+/opt/zig-x86_64-linux-0.17.0/lib/std/array_hash_map.zig:319:44: 0x167259b in getOrPutContextAdapted__func_2538 (std.zig)
+            self.ensureTotalCapacityContext(gpa, self.entries.len + 1, ctx) catch |err| {
+                                           ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/array_hash_map.zig:307:56: 0x1672285 in getOrPutContext (std.zig)
+            const gop = try self.getOrPutContextAdapted(gpa, key, ctx, ctx);
+                                                       ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/array_hash_map.zig:304:40: 0x170e915 in getOrPut (std.zig)
+            return self.getOrPutContext(gpa, key, undefined);
+                                       ^
+(additional stack frames may have been skipped...)
+memory address 0x7fb398f81400 leaked: 
+/opt/zig-x86_64-linux-0.17.0/lib/std/multi_array_list.zig:545:51: 0x1679758 in setCapacity (std.zig)
+            const new_bytes = try gpa.alignedAlloc(u8, sizes.big_align, capacityInBytes(new_capacity));
+                                                  ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/multi_array_list.zig:519:36: 0x1679209 in ensureTotalCapacity (std.zig)
+            return self.setCapacity(gpa, growCapacity(new_capacity));
+                                   ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/array_hash_map.zig:421:49: 0x16772a4 in ensureTotalCapacityContext (std.zig)
+            try self.entries.ensureTotalCapacity(gpa, new_capacity);
+                                                ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/array_hash_map.zig:319:44: 0x167259b in getOrPutContextAdapted__func_2538 (std.zig)
+            self.ensureTotalCapacityContext(gpa, self.entries.len + 1, ctx) catch |err| {
+                                           ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/array_hash_map.zig:307:56: 0x1672285 in getOrPutContext (std.zig)
+            const gop = try self.getOrPutContextAdapted(gpa, key, ctx, ctx);
+                                                       ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/array_hash_map.zig:304:40: 0x170e915 in getOrPut (std.zig)
+            return self.getOrPutContext(gpa, key, undefined);
+                                       ^
+(additional stack frames may have been skipped...)
+memory address 0x7fb398f81800 leaked: 
+/opt/zig-x86_64-linux-0.17.0/lib/std/multi_array_list.zig:545:51: 0x1679758 in setCapacity (std.zig)
+            const new_bytes = try gpa.alignedAlloc(u8, sizes.big_align, capacityInBytes(new_capacity));
+                                                  ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/multi_array_list.zig:519:36: 0x1679209 in ensureTotalCapacity (std.zig)
+            return self.setCapacity(gpa, growCapacity(new_capacity));
+                                   ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/array_hash_map.zig:421:49: 0x16772a4 in ensureTotalCapacityContext (std.zig)
+            try self.entries.ensureTotalCapacity(gpa, new_capacity);
+                                                ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/array_hash_map.zig:319:44: 0x167259b in getOrPutContextAdapted__func_2538 (std.zig)
+            self.ensureTotalCapacityContext(gpa, self.entries.len + 1, ctx) catch |err| {
+                                           ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/array_hash_map.zig:307:56: 0x1672285 in getOrPutContext (std.zig)
+            const gop = try self.getOrPutContextAdapted(gpa, key, ctx, ctx);
+                                                       ^
+/opt/zig-x86_64-linux-0.17.0/lib/std/array_hash_map.zig:304:40: 0x170e915 in getOrPut (std.zig)
+            return self.getOrPutContext(gpa, key, undefined);
+                                       ^
+(additional stack frames may have been skipped...)

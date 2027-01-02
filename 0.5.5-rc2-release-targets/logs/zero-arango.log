@@ -1,37 +1,102 @@
-[38;5;6m INFO[0m [09:47:47] Loaded config from file: ./configs/.env
-[38;5;6m INFO[0m [09:47:47] config loaded from: ./configs/.dev.env
-[38;5;8mDEBUG[0m [09:47:47] database is disabled, as dialect is not provided.
-[38;5;8mDEBUG[0m [09:47:47] redis is disabled, as redis host is not provided.
-[38;5;6m INFO[0m [09:47:47] connected to local file store
-[38;5;8mDEBUG[0m [09:47:47] sqlite is disabled, as sqlite path is not provided.
-[38;5;8mDEBUG[0m [09:47:47] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
-[38;5;8mDEBUG[0m [09:47:47] time-series is disabled, as INFLUXDB_URL is not provided.
-[38;5;8mDEBUG[0m [09:47:47] opentsdb is disabled, as OPENTSDB_URL is not provided.
-[38;5;8mDEBUG[0m [09:47:47] search is disabled, as SOLR_URL is not provided.
-[38;5;6m INFO[0m [09:47:47] connected to couchbase at '172.24.0.26:8093' (bucket 'demo') via N1QL/HTTP
-[38;5;6m INFO[0m [09:47:47] connected to arangodb at 'http://arango:8529' (db '_system')
-[38;5;8mDEBUG[0m [09:47:47] graph is disabled, as DGRAPH_URL is not provided.
-[38;5;8mDEBUG[0m [09:47:47] pubsub is disabled, as pubsub mode is not provided.
-[38;5;6m INFO[0m [09:47:47] container is created
-[38;5;6m INFO[0m [09:47:47] nosql-example-overriden app pid 21605
-[38;5;6m INFO[0m [09:47:47] no authentication mode found and disabled.
-[38;5;160mERROR[0m [09:47:47] migration execution error
-[38;5;6m INFO[0m [09:47:47] error.ArangoDBPutFailed
-ArangoDBPutFailed/drone/src/zero/src/datasource/nosql/arangodb.zig:83:13: 0x171593e in put (zero.zig)
-            return error.ArangoDBPutFailed;
-            ^
-/drone/src/zero/src/datasource/nosql/nosqlInterface.zig:226:13: 0x171625c in put (zero.zig)
-            return e;
-            ^
-/drone/src/zero/src/migration/NoSQL.zig:15:5: 0x178c2b6 in checkAndCreateMigrationTable (zero.zig)
-    try n.put(ctx, "CREATE TABLE IF NOT EXISTS zero_migrations (" ++
-    ^
-/drone/src/zero/src/migration/migration.zig:89:9: 0x17b0639 in run (zero.zig)
-        try nosqlMigrator.checkAndCreateMigrationTable(ctx);
-        ^
-/drone/src/zero/src/app.zig:1153:13: 0x13ad8fc in runMigrations (zero.zig)
-            return err;
-            ^
-/drone/src/zero/examples/zero-nosql/src/main.zig:21:5: 0x13bd2a6 in main (main.zig)
-    try app.runMigrations();
-    ^
+[38;5;6m INFO[0m [10:39:34] Loaded config from file: ./configs/.env
+[38;5;6m INFO[0m [10:39:34] config loaded from: ./configs/.dev.env
+[38;5;8mDEBUG[0m [10:39:34] database is disabled, as dialect is not provided.
+[38;5;8mDEBUG[0m [10:39:34] redis is disabled, as redis host is not provided.
+[38;5;6m INFO[0m [10:39:34] connected to local file store
+[38;5;8mDEBUG[0m [10:39:34] sqlite is disabled, as sqlite path is not provided.
+[38;5;8mDEBUG[0m [10:39:34] clickhouse is disabled, as CLICKHOUSE_URL is not provided.
+[38;5;8mDEBUG[0m [10:39:34] time-series is disabled, as INFLUXDB_URL is not provided.
+[38;5;8mDEBUG[0m [10:39:34] opentsdb is disabled, as OPENTSDB_URL is not provided.
+[38;5;8mDEBUG[0m [10:39:34] search is disabled, as SOLR_URL is not provided.
+[38;5;6m INFO[0m [10:39:34] connected to couchbase at '172.24.0.10:8093' (bucket 'demo') via N1QL/HTTP
+[38;5;6m INFO[0m [10:39:34] connected to arangodb at 'http://arango:8529' (db '_system')
+[38;5;8mDEBUG[0m [10:39:34] graph is disabled, as DGRAPH_URL is not provided.
+[38;5;8mDEBUG[0m [10:39:34] pubsub is disabled, as pubsub mode is not provided.
+[38;5;6m INFO[0m [10:39:34] container is created
+[38;5;6m INFO[0m [10:39:34] nosql-example-overriden app pid 22211
+[38;5;6m INFO[0m [10:39:34] no authentication mode found and disabled.
+[38;5;8mDEBUG[0m [10:39:34] 1790080271: migration is skipped  
+[38;5;8mDEBUG[0m [10:39:34] 1790080272: migration is skipped  
+[38;5;6m INFO[0m [10:39:34] registered static files from directory ./static
+[38;5;8mDEBUG[0m [10:39:34] metrics server is initialized
+[38;5;8mDEBUG[0m [10:39:34] metrics server started
+[38;5;6m INFO[0m [10:39:34] Starting server on port: 8080
+[38;5;6m INFO[0m [10:39:35] 0d1679e53a5d41faaa5f698509d56ca3	 200 0ms GET /.well-known/health
+[38;5;6m INFO[0m [10:39:35] a2332437fdc24dbdb8444fa2d79590e2	 200 4ms PUT /users/soak-1798886375-22292
+[38;5;6m INFO[0m [10:39:35] c77984bc35f64ba7989c7627dfaae588	 200 2ms GET /users/soak-1798886375-22292
+[38;5;6m INFO[0m [10:39:35] 9506b747cb17437d95d36060ab6c7b64	 200 48ms GET /users
+[38;5;6m INFO[0m [10:39:35] 0aeb902a591840bbbce97ef67f81c5e0	 200 43ms DELETE /users/soak-1798886375-22292
+[38;5;6m INFO[0m [10:39:35] 049ef50052994a2a95b5e113abd114ce	 404 2ms GET /users/soak-1798886375-22292
+[38;5;6m INFO[0m [10:39:35] 2f5d07c5afb344ef9d47dbdaa5d97f72	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:35] cb8c1acb2b6b441f81ffab5077762647	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:35] 1e06bf099b1240f9b210af61517d2e7a	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:35] 5f9a7922607942388d650094deb68090	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:35] 4a866835c08f4994acbd748093b4ea9d	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:35] 41085c3c55c842db8b88bceb82c1a69c	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:35] b79fc170ead0412d8c906c289a74101e	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:35] 08e9606654ee4184bed45f91b505e824	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:35] 0c8aafc76b31462da1ee1ab508189160	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:35] ae8127a71bb249ada15260759c893e63	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:35] 09efed5480ec449cb9259db1e46cd42a	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:35] 203421a25121466aa5da37f807bd4c61	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:35] c5b5da90431246db8763f96c0b5a3611	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:35] 17d6e28741474bcd94d4e4bb6d52618e	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:35] 54b76cc76f3b44afa422e5aa3dcb0e2a	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:35] 33411f26f94e4f5abcb2b4fd8c0df66d	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:35] 675da0318d9b4a8a863df45917157983	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:35] c25d74c228744569aac794b01688cc8a	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:35] d6b9a08a66a64c0cb9a477242728a16c	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:35] 477a575172214f6cbc7d396500422f6a	 200 0ms GET /
+[38;5;6m INFO[0m [10:39:35] c1c563f8848e43d9b0219b73e4495db9	 200 0ms GET /
+... [40064 lines of load/request noise omitted] ...
+...
+/drone/src/zero/src/containers/container.zig:570:30: 0x194cd7a in create (zero.zig)
+    try nosql.loadNoSQLArango(c);
+                             ^
+/drone/src/zero/src/app.zig:160:44: 0x13a2674 in initBase (zero.zig)
+    const container = root.container.create(.{
+                                           ^
+/drone/src/zero/src/app.zig:237:29: 0x13adba3 in new (zero.zig)
+    const app = try initBase(allocator, io, em);
+                            ^
+(additional stack frames may have been skipped...)
+memory address 0x7f35adac0200 leaked: 
+/drone/src/zero/src/datasource/nosql/nosqlInterface.zig:147:54: 0x1927f88 in build (zero.zig)
+        const handle = try container.allocator.create(NoSQL);
+                                                     ^
+/drone/src/zero/src/containers/nosql.zig:72:44: 0x1929239 in loadNoSQL (zero.zig)
+        const handle = try root.NoSQL.build(c, .couchbase, .{
+                                           ^
+/drone/src/zero/src/containers/container.zig:568:24: 0x194cccd in create (zero.zig)
+    try nosql.loadNoSQL(c);
+                       ^
+/drone/src/zero/src/app.zig:160:44: 0x13a2674 in initBase (zero.zig)
+    const container = root.container.create(.{
+                                           ^
+/drone/src/zero/src/app.zig:237:29: 0x13adba3 in new (zero.zig)
+    const app = try initBase(allocator, io, em);
+                            ^
+/drone/src/zero/examples/zero-nosql/src/main.zig:16:28: 0x13be160 in main (main.zig)
+    const app = try App.new(allocator, init.io, init.environ_map);
+                           ^
+(additional stack frames may have been skipped...)
+memory address 0x7f35adb00800 leaked: 
+/drone/src/zero/src/datasource/nosql/couchbase.zig:33:42: 0x1925103 in create (zero.zig)
+        const self = try allocator.create(Couchbase);
+                                         ^
+/drone/src/zero/src/datasource/nosql/nosqlInterface.zig:108:53: 0x192797b in build (zero.zig)
+                const cb = try root.Couchbase.create(container.allocator, .{
+                                                    ^
+/drone/src/zero/src/containers/nosql.zig:72:44: 0x1929239 in loadNoSQL (zero.zig)
+        const handle = try root.NoSQL.build(c, .couchbase, .{
+                                           ^
+/drone/src/zero/src/containers/container.zig:568:24: 0x194cccd in create (zero.zig)
+    try nosql.loadNoSQL(c);
+                       ^
+/drone/src/zero/src/app.zig:160:44: 0x13a2674 in initBase (zero.zig)
+    const container = root.container.create(.{
+                                           ^
+/drone/src/zero/src/app.zig:237:29: 0x13adba3 in new (zero.zig)
+    const app = try initBase(allocator, io, em);
+                            ^
+(additional stack frames may have been skipped...)
